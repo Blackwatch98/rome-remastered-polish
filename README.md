@@ -24,11 +24,11 @@ W repozytorium jest wersja testowa dla podstawowego Rome. Zawiera tłumaczenie z
 
 | Gra lub dodatek | Przetłumaczone | Sprawdzone w grze | Status |
 | --- | ---: | ---: | --- |
-| Rome (gra podstawowa) | 1569/4733 (33,15%) | 1493/4733 (31,54%) | Tylko obszary z ustalonym pełnym zakresem |
+| Rome (gra podstawowa) | 1678/4733 (35,45%) | 1602/4733 (33,85%) | Tylko obszary z ustalonym pełnym zakresem |
 | Barbarian Invasion | 102/102 (100%) | 102/102 (100%) | W ustalonym zakresie dyplomacji Hunów i nomadów |
 | Alexander | — | — | W kolejce |
 
-Pliki źródłowe moda zawierają razem **3440 unikalnych kluczy liczonych w obrębie każdego pliku**. To 2380 w `en.strings`, 33 w `battle_descriptions.txt`, 42 w `expanded_bi.txt`, 190 w `shortcut.txt` i 795 w `export_units.txt`. Ta liczba obejmuje także rozpoczęte obszary i uwzględnia sytuacje, w których ten sam napis ma klucze w kilku plikach lub wariantach platformowych.
+Pliki źródłowe moda zawierają razem **3549 unikalnych kluczy liczonych w obrębie każdego pliku**. To 2489 w `en.strings`, 33 w `battle_descriptions.txt`, 42 w `expanded_bi.txt`, 190 w `shortcut.txt` i 795 w `export_units.txt`. Ta liczba obejmuje także rozpoczęte obszary i uwzględnia sytuacje, w których ten sam napis ma klucze w kilku plikach lub wariantach platformowych.
 
 ### Rome (gra podstawowa)
 
@@ -58,7 +58,7 @@ Pliki źródłowe moda zawierają razem **3440 unikalnych kluczy liczonych w obr
 | Nazwy akcji i kategorii skrótów | 190/190 (100%) | 190/190 (100%) | `shortcut.txt`, 203 wpisy z uwzględnieniem powtórzonych kluczy. |
 | Nazwy jednostek | 265/265 (100%) | 265/265 (100%) | Wszystkie klucze nazw jednostek i okrętów z `export_units.txt` |
 | Opisy jednostek | 530/530 (100%) | 530/530 (100%) | Wszystkie klucze krótkich i pełnych opisów jednostek oraz okrętów z `export_units.txt`, w tym dwanaście znaczników braku pełnego opisu. Dla 72 kluczy dodano polskie nadpisania Feral w `en.strings`. |
-| Budynki i ulepszenia | 0/3164 (0%) | 0/3164 (0%) | `export_buildings.txt` |
+| Budynki i ulepszenia | 109/3164 (3,45%) | 109/3164 (3,45%) | Naprawa, rozbiórka, awans osady, siedziby zarządców. Przejrzano 123 klucze z `export_buildings.txt`, w tym 14 ostrzeżeń technicznych. Tłumaczenia zapisano w `en.strings`. |
 | Kwestie dyplomatyczne | 306/306 (100%) | 306/306 (100%) | Po 51 kwestii rzymskich, barbarzyńskich, kartagińskich, greckich, egipskich i wschodnich. Nadpisania kluczy z `diplomacy.txt` są w `en.strings`. Sprawdzono też w grze 15 dodatkowych kwestii Feral spoza tabeli. Surowy plik zawiera również 102 klucze Hunów i nomadów, przypisane w konfiguracji do Barbarian Invasion. |
 | Interfejs dyplomacji | 173 | 173 | Teksty ofert, żądań, deklaracji, statusów i podpowiedzi. Pełny zakres w ustalaniu. |
 | Regiony i osady kampanii imperialnej | 207/207 (100%) | 131/207 (63,29%) | Przejrzano wszystkie nazwy z `imperial_campaign_regions_and_settlement_names.txt`. W `en.strings` jest 136 nadpisań. Pozostałe 71 nazw zachowano w oryginale. |
