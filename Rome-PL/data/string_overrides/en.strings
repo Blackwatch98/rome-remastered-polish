@@ -3350,3 +3350,35 @@
 "Rome.Override.bardic_circle_barbarian_desc" = "Opowieści bardów przypominają starym wojownikom o ich chwale, zagrzewają młodych do walki i przypominają wszystkim, że należą do wielkiego ludu! W dobrym towarzystwie i przy mocnym piwie troski odchodzą w niepamięć, a opowieści bardów bawią zebranych i pozwalają zapomnieć o chłodzie długich zimowych nocy. Można się tu prześcigać w opowiadaniu o bohaterskich czynach, wymyślać coraz dosadniejsze obelgi pod adresem obcych, śmiać się i pić aż do świtu!";
 "Rome.Override.bardic_circle_barbarian_desc_short" = "Opowieści bardów przypominają starym wojownikom o ich chwale, zagrzewają młodych do walki i przypominają wszystkim, że należą do wielkiego ludu!";
 "Rome.Override.taverns_name" = "Karczmy — zwiększają zadowolenie ludności";
+
+/* Świątynie Aresa i Hebeleyzisa */
+"Rome.Override.temple_of_battle_shrine" = "Kapliczka boga wojny";
+"Rome.Override.temple_of_battle_shrine_barbarian" = "Kapliczka Hebeleyzisa";
+"Rome.Override.temple_of_battle_shrine_barbarian_desc" = "Tę kapliczkę poświęcono Hebeleyzisowi, dackiemu bogu nieba i piorunów, który zagrzewa wojowników do walki. Hebeleyzis z wielką zapalczywością razi wrogów, więc jest bogiem godnym wojowniczego ludu.\n\nLudzie cieszą się i czują spokój, wiedząc, że bogom oddaje się cześć.\n\nKapliczkę można rozbudować, gdy osada się rozrośnie i zyska na znaczeniu.";
+"Rome.Override.temple_of_battle_shrine_barbarian_desc_short" = "Tę kapliczkę poświęcono Hebeleyzisowi, dackiemu bogu nieba i piorunów, który zagrzewa wojowników do walki.";
+"Rome.Override.temple_of_battle_shrine_greek" = "Kapliczka Aresa";
+"Rome.Override.temple_of_battle_shrine_greek_desc" = "Tę kapliczkę poświęcono Aresowi, greckiemu bogu wojny. Aresowi daleko do rzymskiego Marsa pod względem heroizmu, ale sprzyja zwycięzcom. Na wojnie ceni podstęp i zdradę równie wysoko jak bohaterskie czyny!\n\nLudzie cieszą się i czują spokój, wiedząc, że bogom oddaje się cześć.\n\nKapliczkę można rozbudować, gdy osada się rozrośnie i zyska na znaczeniu.";
+"Rome.Override.temple_of_battle_shrine_greek_desc_short" = "Tę kapliczkę poświęcono Aresowi, greckiemu bogu wojny. Aresowi daleko do rzymskiego Marsa pod względem heroizmu, ale sprzyja zwycięzcom.";
+"Rome.Override.temple_of_battle_temple" = "Świątynia wojny";
+"Rome.Override.temple_of_battle_temple_barbarian" = "Święty gaj Hebeleyzisa";
+"Rome.Override.temple_of_battle_temple_barbarian_desc" = "Ten święty gaj poświęcono Hebeleyzisowi, dackiemu bogu nieba i piorunów, który zagrzewa wojowników do walki. Hebeleyzis z wielką zapalczywością razi wrogów, więc jest bogiem godnym wojowniczego ludu.\n\nLudzie cieszą się i czują spokój, wiedząc, że bogom oddaje się należną cześć.\n\nŚwięty gaj można rozbudować, gdy osada się rozrośnie i zyska na znaczeniu.";
+"Rome.Override.temple_of_battle_temple_barbarian_desc_short" = "Ten święty gaj poświęcono Hebeleyzisowi, dackiemu bogu nieba i piorunów, który zagrzewa wojowników do walki.";
+"Rome.Override.temple_of_battle_temple_greek" = "Świątynia Aresa";
+"Rome.Override.temple_of_battle_temple_greek_desc" = "Tę świątynię poświęcono Aresowi, greckiemu bogu wojny. Aresowi daleko do rzymskiego Marsa pod względem heroizmu, ale sprzyja zwycięzcom. Na wojnie ceni podstęp i zdradę równie wysoko jak bohaterskie czyny!\n\nLudzie cieszą się i czują spokój, wiedząc, że bogom oddaje się należną cześć.\n\nŚwiątynię można rozbudować, gdy osada się rozrośnie i zyska na znaczeniu.";
+"Rome.Override.temple_of_battle_temple_greek_desc_short" = "Tę świątynię poświęcono Aresowi, greckiemu bogu wojny. Aresowi daleko do rzymskiego Marsa pod względem heroizmu, ale sprzyja zwycięzcom.";
+"Rome.Override.temple_of_battle_large_temple" = "Wielka świątynia wojny";
+"Rome.Override.temple_of_battle_large_temple_barbarian" = "Święty krąg Hebeleyzisa";
+"Rome.Override.temple_of_battle_large_temple_barbarian_desc" = "Ten święty krąg poświęcono Hebeleyzisowi, dackiemu bogu nieba i piorunów, który zagrzewa wojowników do walki. Hebeleyzis z wielką zapalczywością razi wrogów, więc jest bogiem godnym wojowniczego ludu.\n\nLudzie cieszą się i czują spokój, wiedząc, że bogom oddaje się cześć z przepychem.";
+"Rome.Override.temple_of_battle_large_temple_barbarian_desc_short" = "Ten święty krąg poświęcono Hebeleyzisowi, dackiemu bogu nieba i piorunów, który zagrzewa wojowników do walki.";
+"Rome.Override.temple_of_battle_large_temple_greek" = "Wielka świątynia Aresa";
+"Rome.Override.temple_of_battle_large_temple_greek_desc" = "Tę wielką świątynię poświęcono Aresowi, greckiemu bogu wojny. Aresowi daleko do rzymskiego Marsa pod względem heroizmu, ale sprzyja zwycięzcom. Na wojnie ceni podstęp i zdradę równie wysoko jak bohaterskie czyny!\n\nLudzie cieszą się i czują spokój, wiedząc, że bogom oddaje się cześć z przepychem.\n\nŚwiątynię można rozbudować, gdy osada się rozrośnie i zyska na znaczeniu.";
+"Rome.Override.temple_of_battle_large_temple_greek_desc_short" = "Tę wielką świątynię poświęcono Aresowi, greckiemu bogu wojny. Aresowi daleko do rzymskiego Marsa pod względem heroizmu, ale sprzyja zwycięzcom.";
+"Rome.Override.temple_of_battle_awesome_temple" = "Wspaniała świątynia wojny";
+"Rome.Override.temple_of_battle_awesome_temple_greek" = "Wspaniała świątynia Aresa";
+"Rome.Override.temple_of_battle_awesome_temple_greek_desc" = "Tę wspaniałą świątynię poświęcono Aresowi, greckiemu bogu wojny. Aresowi daleko do rzymskiego Marsa pod względem heroizmu, ale sprzyja zwycięzcom. Na wojnie ceni podstęp i zdradę równie wysoko jak bohaterskie czyny!\n\nLudzie cieszą się i czują spokój, wiedząc, że bogom oddaje się cześć z takim rozmachem.\n\nŚwiątynię można rozbudować do panteonu, gdy osada się rozrośnie i zyska na znaczeniu.";
+"Rome.Override.temple_of_battle_awesome_temple_greek_desc_short" = "Tę wspaniałą świątynię poświęcono Aresowi, greckiemu bogu wojny. Aresowi daleko do rzymskiego Marsa pod względem heroizmu, ale sprzyja zwycięzcom.";
+"Rome.Override.temple_of_battle_pantheon" = "Panteon wojny";
+"Rome.Override.temple_of_battle_pantheon_greek" = "Panteon";
+"Rome.Override.temple_of_battle_pantheon_greek_desc" = "Panteon służy czci wszystkich bogów. Pierwotnie poświęcono go Aresowi, greckiemu bogu wojny. Aresowi daleko do rzymskiego Marsa pod względem heroizmu, ale sprzyja zwycięzcom. Na wojnie ceni podstęp i zdradę równie wysoko jak bohaterskie czyny!\n\nLudzie cieszą się i czują spokój, wiedząc, że bogom oddaje się cześć z takim rozmachem.";
+"Rome.Override.temple_of_battle_pantheon_greek_desc_short" = "Panteon służy czci wszystkich bogów. Pierwotnie poświęcono go Aresowi, greckiemu bogu wojny.";
+"Rome.Override.temple_of_battle_name" = "Świątynie — ich działanie zależy od czczonego bóstwa";
