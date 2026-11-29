@@ -22,11 +22,11 @@ Planowane tłumaczenie obejmuje:
 
 | Gra lub dodatek | Opracowane | Sprawdzone w grze | Status |
 | --- | ---: | ---: | --- |
-| Rome (gra podstawowa) | 5151 | 5147 | Suma wpisów z tabeli podstawowego Rome, także z rozpoczętych obszarów |
+| Rome (gra podstawowa) | 5474 | 5470 | Suma wpisów z tabeli podstawowego Rome, także z rozpoczętych obszarów |
 | Barbarian Invasion | 104 | 104 | Dyplomacja Hunów i nomadów |
 | Alexander | 0 | 0 | Zinwentaryzowana kolejka dodatku jest poniżej |
 
-Pliki źródłowe moda zawierają razem **5277 unikalnych kluczy liczonych w obrębie każdego pliku**. To 4217 w `en.strings`, 33 w `battle_descriptions.txt`, 42 w `expanded_bi.txt`, 190 w `shortcut.txt` i 795 w `export_units.txt`. Ta liczba obejmuje także rozpoczęte obszary i uwzględnia sytuacje, w których ten sam napis ma klucze w kilku plikach lub wariantach platformowych.
+Pliki źródłowe moda zawierają razem **5600 unikalnych kluczy liczonych w obrębie każdego pliku**. To 4540 w `en.strings`, 33 w `battle_descriptions.txt`, 42 w `expanded_bi.txt`, 190 w `shortcut.txt` i 795 w `export_units.txt`. Ta liczba obejmuje także rozpoczęte obszary i uwzględnia sytuacje, w których ten sam napis ma klucze w kilku plikach lub wariantach platformowych.
 
 ### Rome (gra podstawowa)
 
@@ -48,6 +48,7 @@ Pliki źródłowe moda zawierają razem **5277 unikalnych kluczy liczonych w obr
 | Menu pauzy — dotychczasowa partia | 17/17 (100%) | 17/17 (100%) | Wznowienie, powrót do menu głównego, poddanie, remis i ponowne rozpoczęcie bitwy. |
 | Potwierdzanie zmian ustawień — dotychczasowa partia | 4/4 (100%) | 4/4 (100%) | Zatwierdzanie zmian, anulowanie oraz ograniczenie zmiany rozdzielczości z menu pauzy. |
 | Wspólne przyciski i okna dialogowe — dotychczasowa partia | 35/35 (100%) | 35/35 (100%) | Przyciski, potwierdzenia, błędy nazwy pliku oraz okna wyboru wersji ustawień i zmiany rozdzielczości. W grze potwierdzono działanie etykiety „Resetuj porady”. Etykietę OK zachowano w oryginale poza licznikiem. |
+| Menu gry wieloosobowej i komunikaty sieciowe — nowa partia | 323/323 (100%) | 323/323 (100%) | Lobby, czat, konfiguracja sesji, filtry, problemy z połączeniem i synchronizacją oraz podpowiedzi dla sojuszników. Wcześniej sprawdzony wpis „Denary drużyny” pozostaje ujęty w liczniku bitwy niestandardowej. |
 | Potwierdzenie wyjścia | 11 | 11 | Potwierdzenie zakończenia gry, przyciski i opcja ponownego otwarcia okna startowego, wraz z wariantami platformowymi. |
 
 #### Bitwy i kampania
@@ -100,7 +101,7 @@ Liczniki poniżej obejmują wskazane pliki lub rodziny kluczy. Liczba opracowany
 | Obszar | Opracowane | Sprawdzone w grze | Zakres |
 | --- | ---: | ---: | --- |
 | Klasyczne ustawienia grafiki | 34/105 (32%) | 34/105 (32%) | Etykiety i komunikaty z rodzin UI_VIDEO, ST_VIDEO, ST_GFX i ST_SCREEN. Potwierdzić dostępność sprzętowego T&L i trybu 32-bitowego. Starsze opcje dźwięku są ujęte w wierszu „Ustawienia dźwięku”. |
-| Menu gry wieloosobowej i komunikaty sieciowe | 1/282 (0,4%) | 0/282 (0%) | 191 kluczy menu Steam z rodzin UI_MP, UI_NW i UI_FEST_NW oraz 91 wpisów Feral dotyczących lobby, synchronizacji i głosowania nad szybkością. |
+| Menu gry wieloosobowej i komunikaty sieciowe | 324/324 (100%) | 324/324 (100%) | 272 unikalne klucze z rodzin menu Steam i Feral oraz 57 dodatkowych okien i podpowiedzi. Pięć oznaczeń, m.in. MB i nazwy gier, zachowano poza licznikiem tłumaczeń. |
 | Interfejs kampanii i dyplomacji | 155/3277 (5%) | 99/3277 (3%) | Klucze z strat.txt, expanded.txt i expanded_bi.txt. Przypisane testy obejmują m.in. ekrany kampanii, dyplomacji i obsługi osad. |
 | Interfejs bitwy | 52/440 (12%) | 23/440 (5%) | Klucze z battle.txt i building_battle.txt. Przypisane testy obejmują m.in. karty i typy jednostek. Sprawdzić użycie etykiet obiektów na mapie. |
 | Podpowiedzi sterowania i interfejsu | 1/241 (0,4%) | 0/241 (0%) | Klucze z cursor_action_tooltips.txt i tooltips.txt. |
@@ -126,11 +127,11 @@ Liczniki poniżej obejmują wskazane pliki lub rodziny kluczy. Liczba opracowany
 <details>
 <summary>Inwentaryzacja kluczy w plikach Rome</summary>
 
-W 43 angielskich plikach z `data/text` jest **23 895 poprawnych kluczy liczonych osobno w każdym pliku**. Dla **4026** znaleziono ten sam klucz w odpowiadającym pliku moda lub bezpośrednie nadpisanie `Rome.Override.<klucz>` w `en.strings`. Pozostałe **19 869** kluczy ujęto w kolumnie **Bez bezpośredniego pokrycia**. Kolumna obejmuje również wpisy techniczne, aliasy, nazwy już zatwierdzone i teksty dostępne pod innymi kluczami Feral. Procent całego spolszczenia będzie można ustalić po sprawdzeniu tych przypadków w grze.
+W 43 angielskich plikach z `data/text` jest **23 895 poprawnych kluczy liczonych osobno w każdym pliku**. Dla **4245** znaleziono ten sam klucz w odpowiadającym pliku moda lub bezpośrednie nadpisanie `Rome.Override.<klucz>` w `en.strings`. Pozostałe **19 650** kluczy ujęto w kolumnie **Bez bezpośredniego pokrycia**. Kolumna obejmuje również wpisy techniczne, aliasy, nazwy już zatwierdzone i teksty dostępne pod innymi kluczami Feral. Procent całego spolszczenia będzie można ustalić po sprawdzeniu tych przypadków w grze.
 
 | Grupa | Klucze | Bez bezpośredniego pokrycia | Zakres pozostałych prac |
 | --- | ---: | ---: | --- |
-| Menu, ustawienia i wspólne okna | 1432 | 878 | `menu_english_stm.txt`, `shared.txt`. Do przeglądu pozostałe wspólne okna dialogowe, menu gry wieloosobowej i komunikaty sieciowe. W klasycznej tabeli grafiki sprawdzić dostępność starszych opcji, np. sprzętowego T&L i 32-bitowego koloru. W klasycznej tabeli dźwięku sprawdzić dostępność opcji DirectSound, EAX, Dolby Surround i wyboru sterownika. |
+| Menu, ustawienia i wspólne okna | 1432 | 659 | `menu_english_stm.txt`, `shared.txt`. Do przeglądu pozostałe wspólne okna dialogowe. W klasycznej tabeli grafiki sprawdzić dostępność starszych opcji, np. sprzętowego T&L i 32-bitowego koloru. W klasycznej tabeli dźwięku sprawdzić dostępność opcji DirectSound, EAX, Dolby Surround i wyboru sterownika. |
 | Interfejs kampanii i dyplomacji | 3277 | 3122 | `strat.txt`, `expanded.txt`, `expanded_bi.txt`. Zarządzanie osadą, rekrutacja i kolejki, finanse, handel, agenci i kupcy, armie i floty, Senat, listy, filtry mapy, raporty, rozstrzyganie bitew i pozostałe okna dyplomacji. `expanded_bi.txt` występuje również w podstawowym Rome. |
 | Interfejs bitwy | 440 | 388 | `battle.txt`, `building_battle.txt`. Rozstawienie i rozkazy, formacje, posiłki, oblężenia, pauza, wynik i statystyki bitwy oraz etykiety obiektów na mapie. Sprawdzić wpisy techniczne obiektów. |
 | Podpowiedzi sterowania i interfejsu | 241 | 240 | `cursor_action_tooltips.txt`, `tooltips.txt`. Akcje kursora, przyciski, informacje kontekstowe i skróty pokazywane w podpowiedziach. |
@@ -173,8 +174,8 @@ Poniższe liczby dotyczą `en.lproj/Localizable_Game.strings` i obejmują klucze
 
 | Grupa kluczy Feral | Klucze | Bez tego samego klucza w modzie | Co sprawdzić i dokończyć |
 | --- | ---: | ---: | --- |
-| `Rome.InGame` | 3656 | 3071 | Gra wieloosobowa i sieciowa (dołączanie, lobby, czat, filtry, gotowość, utrata połączenia, turnieje), zapisy i powtórki, pauza, komunikaty zwycięstwa i porażki, handel i kupcy, panele kampanii, ustawienia, samouczek i pierwsze uruchomienia ekranów. |
-| `Rome.Override` | 2551 | 1748 | Zmiany Feral w tekstach klasycznych, w tym porady i samouczek, wydarzenia, cechy, interfejs i kwestie zależne od platformy. Porównać wartość z angielskim `data/text` i sprawdzić, który wariant wyświetla gra. |
+| `Rome.InGame` | 3656 | 2980 | Gra wieloosobowa i sieciowa (dołączanie, lobby, czat, filtry, gotowość, utrata połączenia, turnieje), zapisy i powtórki, pauza, komunikaty zwycięstwa i porażki, handel i kupcy, panele kampanii, ustawienia, samouczek i pierwsze uruchomienia ekranów. |
+| `Rome.Override` | 2551 | 1713 | Zmiany Feral w tekstach klasycznych, w tym porady i samouczek, wydarzenia, cechy, interfejs i kwestie zależne od platformy. Porównać wartość z angielskim `data/text` i sprawdzić, który wariant wyświetla gra. |
 | `Rome.Annotations` | 503 | 502 | Opisy punktów w nakładkach pomocy do mapy, bitew, osad, jednostek, agentów i dyplomacji. Sprawdzić dostępność podpowiedzi sterowania na PC. |
 | `Rome.LoadingTips` | 64 | 64 | Wskazówki na ekranach wczytywania kampanii i bitew, z wariantami Windows. |
 | `Rome.Startup` | 35 | 34 | Wybór gry i dodatku, opcje startowe, błędy i ostrzeżenia, wybór moda, konflikt modów i publikacja w Warsztacie. |
