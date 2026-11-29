@@ -16,23 +16,21 @@ Planowane tłumaczenie obejmuje:
 
 ## 🚧 Status projektu
 
-**W przygotowaniu – etap początkowy.**
-
-W repozytorium jest wersja testowa dla podstawowego Rome. Zawiera tłumaczenie zidentyfikowanych pozycji menu głównego i jego podmenu.
+**W trakcie tłumaczenia i testów w grze.** Wersja testowa obejmuje m.in. menu, ustawienia, bitwy, jednostki, dyplomację, regiony, osady i budynki.
 
 ## Postęp tłumaczenia
 
-| Gra lub dodatek | Przetłumaczone | Sprawdzone w grze | Status |
+| Gra lub dodatek | Opracowane | Sprawdzone w grze | Status |
 | --- | ---: | ---: | --- |
-| Rome (gra podstawowa) | 2944/4733 (62,20%) | 2944/4733 (62,20%) | Tylko obszary z ustalonym pełnym zakresem |
-| Barbarian Invasion | 102/102 (100%) | 102/102 (100%) | W ustalonym zakresie dyplomacji Hunów i nomadów |
+| Rome (gra podstawowa) | 4941 | 4937 | Suma wpisów z tabeli podstawowego Rome, także z rozpoczętych obszarów |
+| Barbarian Invasion | 104 | 104 | Dyplomacja Hunów i nomadów |
 | Alexander | — | — | W kolejce |
 
-Pliki źródłowe moda zawierają razem **4818 unikalnych kluczy liczonych w obrębie każdego pliku**. To 3758 w `en.strings`, 33 w `battle_descriptions.txt`, 42 w `expanded_bi.txt`, 190 w `shortcut.txt` i 795 w `export_units.txt`. Ta liczba obejmuje także rozpoczęte obszary i uwzględnia sytuacje, w których ten sam napis ma klucze w kilku plikach lub wariantach platformowych.
+Pliki źródłowe moda zawierają razem **5067 unikalnych kluczy liczonych w obrębie każdego pliku**. To 4007 w `en.strings`, 33 w `battle_descriptions.txt`, 42 w `expanded_bi.txt`, 190 w `shortcut.txt` i 795 w `export_units.txt`. Ta liczba obejmuje także rozpoczęte obszary i uwzględnia sytuacje, w których ten sam napis ma klucze w kilku plikach lub wariantach platformowych.
 
 ### Rome (gra podstawowa)
 
-| Obszar w podstawowym Rome | Przetłumaczone | Sprawdzone w grze | Zakres |
+| Obszar w podstawowym Rome | Opracowane | Sprawdzone w grze | Zakres |
 | --- | ---: | ---: | --- |
 | Menu główne i podmenu: nawigacja | 37/37 (100%) | 37/37 (100%) | Klucze `Rome.InGame.UI_FERAL_LP_*` w `Localizable_Game.strings`, poza etykietami kampanii BI i Alexander |
 | Menu główne i podmenu: ekrany szczegółowe i okna dialogowe | 6 | 6 | Zidentyfikowane wpisy ustawień kampanii. Pełny zakres w ustalaniu. |
@@ -58,8 +56,10 @@ Pliki źródłowe moda zawierają razem **4818 unikalnych kluczy liczonych w obr
 | Nazwy akcji i kategorii skrótów | 190/190 (100%) | 190/190 (100%) | `shortcut.txt`, 203 wpisy z uwzględnieniem powtórzonych kluczy. |
 | Nazwy jednostek | 265/265 (100%) | 265/265 (100%) | Wszystkie klucze nazw jednostek i okrętów z `export_units.txt` |
 | Opisy jednostek | 530/530 (100%) | 530/530 (100%) | Wszystkie klucze krótkich i pełnych opisów jednostek oraz okrętów z `export_units.txt`, w tym dwanaście znaczników braku pełnego opisu. Dla 72 kluczy dodano polskie nadpisania Feral w `en.strings`. |
-| Budynki i ulepszenia | 1375/3164 (43,46%) | 1375/3164 (43,46%) | Naprawa, rozbiórka, awans osady, siedziby zarządców, budynki porządkowe, mury, koszary, budynki kawalerii, strzeleckie i oblężnicze, kuźnie, targi, fora, szlaki karawanowe, porty, gospodarstwa, kopalnie, drogi, kanalizacja, łaźnie, wodociągi, budynki edukacyjne, amfiteatry, teatry, karczmy oraz świątynie Aresa, Hebeleyzisa, Teutatesa, Vahagana, Hefajstosa, Wulkana, Zalmoksisa, Nike, Andrasty, Marsa, Heraklesa, Donara, Demeter, Tanit, Bendis, Ceres, Izydy, Frei, Asklepiosa, Imhotepa, Junony, Brigantii, Artemidy, Abnoby, Zeusa, Baala, Seta, Esusa, Horusa, Saturna, Papaja, Ateny, Jowisza i Armazda. Przejrzano 2477 kluczy z `export_buildings.txt`, w tym 1102 wpisy techniczne zachowane w oryginale. Tłumaczenia zapisano w `en.strings`. Sprawdzono też trzy dodatkowe wpisy Remastered dotyczące stajni kawalerii i nazwy dużych kopalń. |
-| Kwestie dyplomatyczne | 306/306 (100%) | 306/306 (100%) | Po 51 kwestii rzymskich, barbarzyńskich, kartagińskich, greckich, egipskich i wschodnich. Nadpisania kluczy z `diplomacy.txt` są w `en.strings`. Sprawdzono też w grze 15 dodatkowych kwestii Feral spoza tabeli. Surowy plik zawiera również 102 klucze Hunów i nomadów, przypisane w konfiguracji do Barbarian Invasion. |
+| Budynki i ulepszenia | 1624/1624 (100%) | 1624/1624 (100%) | Naprawa, rozbiórka, awans osady, siedziby zarządców, budynki porządkowe, mury, koszary, budynki kawalerii, strzeleckie i oblężnicze, kuźnie, targi, fora, szlaki karawanowe, porty, gospodarstwa, kopalnie, drogi, kanalizacja, łaźnie, wodociągi, budynki edukacyjne, amfiteatry, teatry, karczmy oraz świątynie Aresa, Hebeleyzisa, Teutatesa, Vahagana, Hefajstosa, Wulkana, Zalmoksisa, Nike, Andrasty, Marsa, Heraklesa, Donara, Demeter, Tanit, Bendis, Ceres, Izydy, Frei, Asklepiosa, Imhotepa, Junony, Brigantii, Artemidy, Abnoby, Zeusa, Baala, Seta, Esusa, Horusa, Saturna, Papaja, Ateny, Jowisza, Armazda, Zaratusztry, Hermesa, Merkurego, Melkarta, Brytanii, Neptuna, Epony, Kolaksaisa, Wodana, Anahit, Bachusa, Dionizosa, Ozyrysa, Afrodyty i Api. Przejrzano wszystkie 3164 klucze z `export_buildings.txt`, w tym 1540 wpisów technicznych zachowanych w oryginale. Tłumaczenia zapisano w `en.strings`. |
+| Budynki i ulepszenia w Remastered | 3 | 3 | Dodatkowe klucze dotyczące stajni kawalerii i nazwy dużych kopalń. |
+| Kwestie dyplomatyczne | 306/306 (100%) | 306/306 (100%) | Po 51 kwestii rzymskich, barbarzyńskich, kartagińskich, greckich, egipskich i wschodnich. Nadpisania kluczy z `diplomacy.txt` są w `en.strings`. Surowy plik zawiera również 102 klucze Hunów i nomadów, przypisane w konfiguracji do Barbarian Invasion. |
+| Kwestie dyplomatyczne w Remastered | 13 | 13 | Dodatkowe kwestie Feral używane w podstawowym Rome. |
 | Interfejs dyplomacji | 173 | 173 | Teksty ofert, żądań, deklaracji, statusów i podpowiedzi. Pełny zakres w ustalaniu. |
 | Regiony i osady kampanii imperialnej | 207/207 (100%) | 207/207 (100%) | Przejrzano wszystkie nazwy z `imperial_campaign_regions_and_settlement_names.txt`. W `en.strings` jest 136 nadpisań. Pozostałe 71 nazw zachowano w oryginale. |
 | Wydarzenia kampanii | — | — | `event_strings.txt`, `event_titles.txt`, `historic_events.txt`, `major_events.txt` |
@@ -67,16 +67,17 @@ Pliki źródłowe moda zawierają razem **4818 unikalnych kluczy liczonych w obr
 | Interfejs kampanii, bitew i ustawień | — | — | Pozostałe klucze Feral oraz m.in. `expanded*.txt`, `strat.txt`, `battle.txt` i `tooltips.txt` |
 | Samouczki, porady i napisy | — | — | `export_prologue*.txt`, `export_advice*.txt` i pliki `*subtitles.txt` |
 
-Liczymy unikalne klucze w ustalonym zakresie. Procenty liczymy względem wszystkich wpisów w danym zakresie. Przy niepełnym zakresie podajemy liczby bez procentu i poza sumą zbiorczą. Po zmianie tekstu lub jego wyświetlania sprawdź dany wpis ponownie, zanim zaliczysz go do drugiej kolumny. Kreska oznacza obszar, dla którego trzeba jeszcze ustalić komplet kluczy.
+Opracowane wpisy obejmują tłumaczenia i teksty świadomie zachowane, np. nazwy własne. Podsumowanie sumuje wszystkie wiersze z podaną liczbą dla danej gry lub dodatku, także wiersze bez procentu. Przykładowo ekrany szczegółowe i okna dialogowe menu, ustawienia, twórcy, wczytywanie, wyjście, szybka bitwa i bitwa niestandardowa dają razem 1125 opracowanych i sprawdzonych wpisów w sumie podstawowego Rome. Liczymy klucze w obrębie opisanych grup, więc osobne wersje tego samego tekstu mogą zwiększać sumę. Procenty podajemy tylko dla obszarów o ustalonym zakresie wpisów wymagających opracowania. Wpisy techniczne budynków są poza mianownikiem. Kreska oznacza brak ustalonej liczby opracowanych wpisów. Po zmianie tekstu lub sposobu wyświetlania wpis wymaga ponownego sprawdzenia w grze.
 
 Liczby pochodzą z angielskich plików podstawowego Rome. Klucze nawigacji menu policzyliśmy osobno. Przy ekranach szczegółowych i oknach dialogowych nadal ustalamy pełną listę wpisów. Pełny zakres Barbarian Invasion i Alexander ustalimy osobno na podstawie plików każdego dodatku.
 
 ### Barbarian Invasion
 
-| Obszar | Przetłumaczone | Sprawdzone w grze | Zakres |
+| Obszar | Opracowane | Sprawdzone w grze | Zakres |
 | --- | ---: | ---: | --- |
 | Dyplomacja Hunów | 51/51 (100%) | 51/51 (100%) | Klucze `DRT_HUN_*` z `diplomacy.txt` |
 | Dyplomacja nomadów | 51/51 (100%) | 51/51 (100%) | Klucze `DRT_NOMAD_*` z `diplomacy.txt` |
+| Kwestie dyplomatyczne w Remastered | 2 | 2 | Po jednej dodatkowej kwestii Feral dla Hunów i nomadów. |
 
 Obie grupy zapisano w `en.strings`. Pełny zakres tłumaczenia dodatku pozostaje do ustalenia.
 
@@ -86,7 +87,7 @@ Celem jest polski tekst widoczny dla gracza w podstawowym Rome na Steam, od okna
 
 #### Inwentaryzacja głównych tabel tekstu
 
-Punkt odniesienia to angielska instalacja Steam, kompilacja `8081527`. W głównym katalogu `data/text` znaleźliśmy **23 896 kluczy liczonych osobno w każdym z 43 plików**. Po połączeniu powtarzających się kluczy zostaje **23 294**. Z grup `Rome.InGame`, `Rome.Override`, `Rome.Annotations` i `Rome.LoadingTips` w `Localizable_Game.strings` pochodzi kolejnych **7582** kluczy po odjęciu jawnie oznaczonych wpisów dodatków i wariantów konsolowych lub mobilnych. **2117** identyfikatorów występuje w obu źródłach, co daje **28 759** identyfikatorów w inwentaryzacji. W plikach moda znajdują się odpowiedniki **2574 z nich (8,95%)**. To pokrycie zebranych kluczy. Ustalenie, które wpisy są używane w grze i które wymagają przekładu, może zmienić mianownik.
+Punkt odniesienia to angielska instalacja Steam, kompilacja `8081527`. W głównym katalogu `data/text` znaleźliśmy **23 896 kluczy liczonych osobno w każdym z 43 plików**. Po połączeniu powtarzających się kluczy zostaje **23 294**. Z grup `Rome.InGame`, `Rome.Override`, `Rome.Annotations` i `Rome.LoadingTips` w `Localizable_Game.strings` pochodzi kolejnych **7582** kluczy po odjęciu jawnie oznaczonych wpisów dodatków i wariantów konsolowych lub mobilnych. **2117** identyfikatorów występuje w obu źródłach, co daje **28 759** identyfikatorów w inwentaryzacji. Inwentaryzacja obejmuje także klucze techniczne. Ustalenie, które wpisy pojawiają się w grze i wymagają opracowania, pozwoli obliczyć procent postępu dla całej gry.
 
 | Obszar | Klucze w plikach `data/text` | Tabele źródłowe |
 | --- | ---: | --- |
