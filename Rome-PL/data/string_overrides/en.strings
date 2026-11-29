@@ -3341,3 +3341,12 @@
 "Rome.Override.theatre" = "Teatr";
 "Rome.Override.theatre_greek_desc" = "Teatr zaprojektowano tak pomysłowo, że każdy widz może dobrze słyszeć aktorów i cieszyć się przedstawieniem. Budowla jest znakomitym przykładem greckiego kunsztu w matematyce i architekturze. Nawet szept aktora dociera do każdego zakątka widowni.\n\nNa cóż zdałby się ten kunszt bez dowcipu i dramatyzmu, którymi greccy autorzy nasycają swoje sztuki? Któż poza bełkoczącym barbarzyńcą nie bawiłby się tu znakomicie?";
 "Rome.Override.theatre_greek_desc_short" = "Teatr zaprojektowano tak pomysłowo, że każdy widz może dobrze słyszeć aktorów i cieszyć się przedstawieniem. Grecki dowcip i sztuka dramatyczna zawsze bawią publiczność.";
+
+/* Karczmy i kręgi bardów */
+"Rome.Override.tavern" = "Karczma";
+"Rome.Override.tavern_barbarian_desc" = "Pijcie, pijcie, pijcie! Życie jest krótkie! Ogień w karczmie grzeje! Tyle bohaterskich historii czeka na opowiedzenie! Niech wszyscy usłyszą, jak wspaniale jest należeć do naszego ludu! Karczma to miejsce, gdzie każdy może się zabawić i utopić troski w piwie i miodzie. Kto wychodzi bez uśmiechu na twarzy i bez potrzeby ulżenia pęcherzowi, ten nie pił jak prawdziwy wojownik!\n\nKarczmę można zastąpić kręgiem bardów, gdy osada się rozrośnie i zyska na znaczeniu.";
+"Rome.Override.tavern_barbarian_desc_short" = "Pijcie, pijcie, pijcie! Życie jest krótkie! Ogień w karczmie grzeje! Tyle bohaterskich historii czeka na opowiedzenie! Niech wszyscy usłyszą, jak wspaniale jest należeć do naszego ludu!";
+"Rome.Override.bardic_circle" = "Krąg bardów";
+"Rome.Override.bardic_circle_barbarian_desc" = "Opowieści bardów przypominają starym wojownikom o ich chwale, zagrzewają młodych do walki i przypominają wszystkim, że należą do wielkiego ludu! W dobrym towarzystwie i przy mocnym piwie troski odchodzą w niepamięć, a opowieści bardów bawią zebranych i pozwalają zapomnieć o chłodzie długich zimowych nocy. Można się tu prześcigać w opowiadaniu o bohaterskich czynach, wymyślać coraz dosadniejsze obelgi pod adresem obcych, śmiać się i pić aż do świtu!";
+"Rome.Override.bardic_circle_barbarian_desc_short" = "Opowieści bardów przypominają starym wojownikom o ich chwale, zagrzewają młodych do walki i przypominają wszystkim, że należą do wielkiego ludu!";
+"Rome.Override.taverns_name" = "Karczmy — zwiększają zadowolenie ludności";
