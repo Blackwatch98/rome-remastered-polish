@@ -22,7 +22,7 @@ Planowane tłumaczenie obejmuje:
 
 | Gra lub dodatek | Opracowane | Sprawdzone w grze | Status |
 | --- | ---: | ---: | --- |
-| Rome (gra podstawowa) | 5151 | 4938 | Suma wpisów z tabeli podstawowego Rome, także z rozpoczętych obszarów |
+| Rome (gra podstawowa) | 5151 | 5147 | Suma wpisów z tabeli podstawowego Rome, także z rozpoczętych obszarów |
 | Barbarian Invasion | 104 | 104 | Dyplomacja Hunów i nomadów |
 | Alexander | 0 | 0 | Zinwentaryzowana kolejka dodatku jest poniżej |
 
@@ -38,16 +38,16 @@ Pliki źródłowe moda zawierają razem **5277 unikalnych kluczy liczonych w obr
 | Menu główne i podmenu: ekrany szczegółowe i okna dialogowe | 6 | 6 | Zidentyfikowane wpisy ustawień kampanii. Pełny zakres w ustalaniu. |
 | Ustawienia grafiki (podstawowe) | 53 | 53 | Zidentyfikowane wpisy pierwszego ekranu dostępnego z menu głównego. Pełny zakres w ustalaniu. |
 | Ustawienia grafiki (zaawansowane) | 138 | 138 | Zidentyfikowane etykiety, opcje i podpowiedzi, w tym warianty platformowe. Pełny zakres w ustalaniu. |
-| Grafika i ekran — dodatkowe komunikaty | 19/19 (100%) | 0/19 (0%) | Potwierdzenie trybu wyświetlania, rozmiar interfejsu, jakość grafiki oraz ponowne wczytanie mapy lub uruchomienie gry. Przejrzano także 11 oznaczeń takich jak FXAA i SSAO, które zachowano w oryginale. |
-| Ustawienia dźwięku | 89/103 (86%) | 74/103 (72%) | 15 tłumaczeń czeka na test w grze. W mianowniku uwzględniono 14 starszych wpisów, m.in. DirectSound i EAX, do tłumaczenia po potwierdzeniu ich dostępności na Steam. Oznaczenia 5.1, Mono i Stereo zachowano w oryginale poza licznikiem. |
-| Ustawienia sterowania | 158/158 (100%) | 146/158 (92%) | Zidentyfikowane etykiety przypisywania klawiszy, akcje, zapisy i wczytywanie zestawów oraz okno sterowania w samouczku. 12 tłumaczeń czeka na test. Oznaczenia Cmd i Ctrl zachowano w oryginale poza licznikiem. |
-| Ustawienia rozgrywki | 159/159 (100%) | 105/159 (66%) | Zidentyfikowane etykiety, opcje i podpowiedzi kamery, zasad bitew i kampanii, wspomagania wyboru oraz powiadomień. 54 tłumaczenia czekają na test, w tym starsze opcje wymagające potwierdzenia dostępności na Steam. Etykietę RADAR zachowano w oryginale poza licznikiem. |
+| Grafika i ekran — dodatkowe komunikaty | 19/19 (100%) | 19/19 (100%) | Potwierdzenie trybu wyświetlania, rozmiar interfejsu, jakość grafiki oraz ponowne wczytanie mapy lub uruchomienie gry. Przejrzano także 11 oznaczeń takich jak FXAA i SSAO, które zachowano w oryginale. |
+| Ustawienia dźwięku | 89/103 (86%) | 89/103 (86%) | W mianowniku uwzględniono 14 starszych wpisów, m.in. DirectSound i EAX, do tłumaczenia po potwierdzeniu ich dostępności na Steam. Oznaczenia 5.1, Mono i Stereo zachowano w oryginale poza licznikiem. |
+| Ustawienia sterowania | 158/158 (100%) | 158/158 (100%) | Zidentyfikowane etykiety przypisywania klawiszy, akcje, zapisy i wczytywanie zestawów oraz okno sterowania w samouczku. Oznaczenia Cmd i Ctrl zachowano w oryginale poza licznikiem. |
+| Ustawienia rozgrywki | 159/159 (100%) | 159/159 (100%) | Zidentyfikowane etykiety, opcje i podpowiedzi kamery, zasad bitew i kampanii, wspomagania wyboru oraz powiadomień. Etykietę RADAR zachowano w oryginale poza licznikiem. |
 | Twórcy | 5 | 5 | Nagłówek, etykieta i podpowiedzi menu oraz wzmianka na panelu pomocy. |
 | Wczytywanie gry | 57 | 57 | Okna wczytywania kampanii, bitew i powtórek, sortowanie oraz komunikaty o zapisach. Pełny zakres w ustalaniu. |
-| Zapisy kampanii i powtórek — dotychczasowa partia | 54/54 (100%) | 0/54 (0%) | Zapisywanie, zapisy automatyczne, nadpisywanie plików, chmura Steam i ostrzeżenia o niezgodności modów lub wersji. |
-| Menu pauzy — dotychczasowa partia | 17/17 (100%) | 0/17 (0%) | Wznowienie, powrót do menu głównego, poddanie, remis i ponowne rozpoczęcie bitwy. |
-| Potwierdzanie zmian ustawień — dotychczasowa partia | 4/4 (100%) | 0/4 (0%) | Zatwierdzanie zmian, anulowanie oraz ograniczenie zmiany rozdzielczości z menu pauzy. |
-| Wspólne przyciski i okna dialogowe — dotychczasowa partia | 35/35 (100%) | 1/35 (3%) | Przyciski, potwierdzenia, błędy nazwy pliku oraz okna wyboru wersji ustawień i zmiany rozdzielczości. W grze potwierdzono działanie etykiety „Resetuj porady”. Pozostałe 34 tłumaczenia czekają na test. Etykietę OK zachowano w oryginale poza licznikiem. |
+| Zapisy kampanii i powtórek — dotychczasowa partia | 54/54 (100%) | 54/54 (100%) | Zapisywanie, zapisy automatyczne, nadpisywanie plików, chmura Steam i ostrzeżenia o niezgodności modów lub wersji. |
+| Menu pauzy — dotychczasowa partia | 17/17 (100%) | 17/17 (100%) | Wznowienie, powrót do menu głównego, poddanie, remis i ponowne rozpoczęcie bitwy. |
+| Potwierdzanie zmian ustawień — dotychczasowa partia | 4/4 (100%) | 4/4 (100%) | Zatwierdzanie zmian, anulowanie oraz ograniczenie zmiany rozdzielczości z menu pauzy. |
+| Wspólne przyciski i okna dialogowe — dotychczasowa partia | 35/35 (100%) | 35/35 (100%) | Przyciski, potwierdzenia, błędy nazwy pliku oraz okna wyboru wersji ustawień i zmiany rozdzielczości. W grze potwierdzono działanie etykiety „Resetuj porady”. Etykietę OK zachowano w oryginale poza licznikiem. |
 | Potwierdzenie wyjścia | 11 | 11 | Potwierdzenie zakończenia gry, przyciski i opcja ponownego otwarcia okna startowego, wraz z wariantami platformowymi. |
 
 #### Bitwy i kampania
@@ -99,7 +99,7 @@ Liczniki poniżej obejmują wskazane pliki lub rodziny kluczy. Liczba opracowany
 
 | Obszar | Opracowane | Sprawdzone w grze | Zakres |
 | --- | ---: | ---: | --- |
-| Klasyczne ustawienia grafiki | 34/105 (32%) | 26/105 (25%) | Etykiety i komunikaty z rodzin UI_VIDEO, ST_VIDEO, ST_GFX i ST_SCREEN. Testy 26 wpisów przypisano do wcześniej sprawdzonych ustawień grafiki. Potwierdzić dostępność sprzętowego T&L i trybu 32-bitowego. Starsze opcje dźwięku są ujęte w wierszu „Ustawienia dźwięku”. |
+| Klasyczne ustawienia grafiki | 34/105 (32%) | 34/105 (32%) | Etykiety i komunikaty z rodzin UI_VIDEO, ST_VIDEO, ST_GFX i ST_SCREEN. Potwierdzić dostępność sprzętowego T&L i trybu 32-bitowego. Starsze opcje dźwięku są ujęte w wierszu „Ustawienia dźwięku”. |
 | Menu gry wieloosobowej i komunikaty sieciowe | 1/282 (0,4%) | 0/282 (0%) | 191 kluczy menu Steam z rodzin UI_MP, UI_NW i UI_FEST_NW oraz 91 wpisów Feral dotyczących lobby, synchronizacji i głosowania nad szybkością. |
 | Interfejs kampanii i dyplomacji | 155/3277 (5%) | 99/3277 (3%) | Klucze z strat.txt, expanded.txt i expanded_bi.txt. Przypisane testy obejmują m.in. ekrany kampanii, dyplomacji i obsługi osad. |
 | Interfejs bitwy | 52/440 (12%) | 23/440 (5%) | Klucze z battle.txt i building_battle.txt. Przypisane testy obejmują m.in. karty i typy jednostek. Sprawdzić użycie etykiet obiektów na mapie. |
@@ -130,7 +130,7 @@ W 43 angielskich plikach z `data/text` jest **23 895 poprawnych kluczy liczonych
 
 | Grupa | Klucze | Bez bezpośredniego pokrycia | Zakres pozostałych prac |
 | --- | ---: | ---: | --- |
-| Menu, ustawienia i wspólne okna | 1432 | 878 | `menu_english_stm.txt`, `shared.txt`. Do przeglądu pozostałe wspólne okna dialogowe, menu gry wieloosobowej i komunikaty sieciowe. Sprawdzić nową partię wspólnych przycisków i okien. W klasycznej tabeli grafiki sprawdzić dostępność starszych opcji, np. sprzętowego T&L i 32-bitowego koloru. W klasycznej tabeli dźwięku sprawdzić dostępność opcji DirectSound, EAX, Dolby Surround i wyboru sterownika. W grze sprawdzić nowe teksty zapisu, powtórek, pauzy, zmiany trybu wyświetlania i wczytywania mapy po zmianie ustawień oraz ustawień dźwięku, sterowania i rozgrywki. Porównać ustawienia z menu głównego, kampanii i bitwy. |
+| Menu, ustawienia i wspólne okna | 1432 | 878 | `menu_english_stm.txt`, `shared.txt`. Do przeglądu pozostałe wspólne okna dialogowe, menu gry wieloosobowej i komunikaty sieciowe. W klasycznej tabeli grafiki sprawdzić dostępność starszych opcji, np. sprzętowego T&L i 32-bitowego koloru. W klasycznej tabeli dźwięku sprawdzić dostępność opcji DirectSound, EAX, Dolby Surround i wyboru sterownika. |
 | Interfejs kampanii i dyplomacji | 3277 | 3122 | `strat.txt`, `expanded.txt`, `expanded_bi.txt`. Zarządzanie osadą, rekrutacja i kolejki, finanse, handel, agenci i kupcy, armie i floty, Senat, listy, filtry mapy, raporty, rozstrzyganie bitew i pozostałe okna dyplomacji. `expanded_bi.txt` występuje również w podstawowym Rome. |
 | Interfejs bitwy | 440 | 388 | `battle.txt`, `building_battle.txt`. Rozstawienie i rozkazy, formacje, posiłki, oblężenia, pauza, wynik i statystyki bitwy oraz etykiety obiektów na mapie. Sprawdzić wpisy techniczne obiektów. |
 | Podpowiedzi sterowania i interfejsu | 241 | 240 | `cursor_action_tooltips.txt`, `tooltips.txt`. Akcje kursora, przyciski, informacje kontekstowe i skróty pokazywane w podpowiedziach. |
