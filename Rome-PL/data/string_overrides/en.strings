@@ -3701,3 +3701,35 @@
 "Rome.Override.temple_of_healing_pantheon_roman_desc" = "Panteon służy czci wszystkich bogów. Pierwotnie poświęcono go Junonie, królowej nieba oraz żonie i siostrze Jowisza. Jest szczególną opiekunką małżeństw i kobiet. Czczono ją także jako boginię wojny.\n\nLudzie cieszą się i czują spokój, wiedząc, że wszystkim bogom oddaje się cześć w tak wspaniałej budowli.";
 "Rome.Override.temple_of_healing_pantheon_roman_desc_short" = "Panteon służy czci wszystkich bogów. Pierwotnie poświęcono go Junonie, królowej nieba oraz żonie i siostrze Jowisza.";
 "Rome.Override.temple_of_healing_name" = "Świątynie — ich działanie zależy od czczonego bóstwa";
+
+/* Świątynie Artemidy i Abnoby */
+"Rome.Override.temple_of_hunting_shrine" = "Kapliczka łowów";
+"Rome.Override.temple_of_hunting_shrine_barbarian" = "Kapliczka Abnoby";
+"Rome.Override.temple_of_hunting_shrine_barbarian_desc" = "Tę kapliczkę poświęcono Abnobie, galijskiej bogini łowów. Jej krwawy kult dobrze pasuje do wojowniczego ludu.\n\nLudzie cieszą się i czują spokój, wiedząc, że bogom oddaje się cześć.\n\nKapliczkę można rozbudować, gdy osada się rozrośnie i zyska na znaczeniu.";
+"Rome.Override.temple_of_hunting_shrine_barbarian_desc_short" = "Tę kapliczkę poświęcono Abnobie, galijskiej bogini łowów. Jej krwawy kult dobrze pasuje do wojowniczego ludu.";
+"Rome.Override.temple_of_hunting_shrine_greek" = "Kapliczka Artemidy";
+"Rome.Override.temple_of_hunting_shrine_greek_desc" = "Tę kapliczkę poświęcono Artemidzie, bogini łowów. Jest potężna i nieustępliwa. Potrafi walczyć o to, co uważa za słuszne. Opiekuje się również dziećmi i zwierzętami, choć sama jest wieczną dziewicą i nigdy nie została matką.\n\nLudzie cieszą się i czują spokój, wiedząc, że bogom oddaje się cześć.\n\nKapliczkę można rozbudować, gdy osada się rozrośnie i zyska na znaczeniu.";
+"Rome.Override.temple_of_hunting_shrine_greek_desc_short" = "Tę kapliczkę poświęcono Artemidzie, bogini łowów. Jest potężna i nieustępliwa. Potrafi walczyć o to, co uważa za słuszne.";
+"Rome.Override.temple_of_hunting_temple" = "Świątynia łowów";
+"Rome.Override.temple_of_hunting_temple_barbarian" = "Święty gaj Abnoby";
+"Rome.Override.temple_of_hunting_temple_barbarian_desc" = "Ten święty gaj poświęcono Abnobie, galijskiej bogini łowów. Jej krwawy kult dobrze pasuje do wojowniczego ludu.\n\nLudzie cieszą się i czują spokój, wiedząc, że bogom oddaje się należną cześć.\n\nŚwięty gaj można rozbudować, gdy osada się rozrośnie i zyska na znaczeniu.";
+"Rome.Override.temple_of_hunting_temple_barbarian_desc_short" = "Ten święty gaj poświęcono Abnobie, galijskiej bogini łowów. Jej krwawy kult dobrze pasuje do wojowniczego ludu.";
+"Rome.Override.temple_of_hunting_temple_greek" = "Świątynia Artemidy";
+"Rome.Override.temple_of_hunting_temple_greek_desc" = "Tę świątynię poświęcono Artemidzie, bogini łowów. Jest potężna i nieustępliwa. Potrafi walczyć o to, co uważa za słuszne. Opiekuje się również dziećmi i zwierzętami, choć sama jest wieczną dziewicą i nigdy nie została matką.\n\nLudzie cieszą się i czują spokój, wiedząc, że bogom oddaje się należną cześć.\n\nŚwiątynię można rozbudować, gdy osada się rozrośnie i zyska na znaczeniu.";
+"Rome.Override.temple_of_hunting_temple_greek_desc_short" = "Tę świątynię poświęcono Artemidzie, bogini łowów. Jest potężna i nieustępliwa. Potrafi walczyć o to, co uważa za słuszne.";
+"Rome.Override.temple_of_hunting_large_temple" = "Wielka świątynia łowów";
+"Rome.Override.temple_of_hunting_large_temple_barbarian" = "Święty krąg Abnoby";
+"Rome.Override.temple_of_hunting_large_temple_barbarian_desc" = "Ten święty krąg poświęcono Abnobie, galijskiej bogini łowów. Jej krwawy kult dobrze pasuje do wojowniczego ludu.\n\nLudzie cieszą się i czują spokój, wiedząc, że bogom oddaje się cześć z przepychem.";
+"Rome.Override.temple_of_hunting_large_temple_barbarian_desc_short" = "Ten święty krąg poświęcono Abnobie, galijskiej bogini łowów. Jej krwawy kult dobrze pasuje do wojowniczego ludu.";
+"Rome.Override.temple_of_hunting_large_temple_greek" = "Wielka świątynia Artemidy";
+"Rome.Override.temple_of_hunting_large_temple_greek_desc" = "Tę wielką świątynię poświęcono Artemidzie, bogini łowów. Jest potężna i nieustępliwa. Potrafi walczyć o to, co uważa za słuszne. Opiekuje się również dziećmi i zwierzętami, choć sama jest wieczną dziewicą i nigdy nie została matką.\n\nLudzie cieszą się i czują spokój, wiedząc, że bogom oddaje się cześć z przepychem.\n\nŚwiątynię można rozbudować, gdy osada się rozrośnie i zyska na znaczeniu.";
+"Rome.Override.temple_of_hunting_large_temple_greek_desc_short" = "Tę wielką świątynię poświęcono Artemidzie, bogini łowów. Jest potężna i nieustępliwa. Potrafi walczyć o to, co uważa za słuszne.";
+"Rome.Override.temple_of_hunting_awesome_temple" = "Wspaniała świątynia łowów";
+"Rome.Override.temple_of_hunting_awesome_temple_greek" = "Wspaniała świątynia Artemidy";
+"Rome.Override.temple_of_hunting_awesome_temple_greek_desc" = "Tę wspaniałą świątynię poświęcono Artemidzie, bogini łowów. Jest potężna i nieustępliwa. Potrafi walczyć o to, co uważa za słuszne. Opiekuje się również dziećmi i zwierzętami, choć sama jest wieczną dziewicą i nigdy nie została matką.\n\nLudzie cieszą się i czują spokój, wiedząc, że bogom oddaje się cześć z takim rozmachem.\n\nŚwiątynię można rozbudować do panteonu, gdy osada się rozrośnie i zyska na znaczeniu.";
+"Rome.Override.temple_of_hunting_awesome_temple_greek_desc_short" = "Tę wspaniałą świątynię poświęcono Artemidzie, bogini łowów. Jest potężna i nieustępliwa. Potrafi walczyć o to, co uważa za słuszne.";
+"Rome.Override.temple_of_hunting_pantheon" = "Panteon łowów";
+"Rome.Override.temple_of_hunting_pantheon_greek" = "Panteon";
+"Rome.Override.temple_of_hunting_pantheon_greek_desc" = "Panteon służy czci wszystkich bogów. Pierwotnie poświęcono go Artemidzie, bogini łowów. Opiekuje się również dziećmi i zwierzętami, choć sama jest wieczną dziewicą i nigdy nie została matką.\n\nLudzie cieszą się i czują spokój, wiedząc, że wszystkim bogom oddaje się cześć w tak wspaniałej budowli.";
+"Rome.Override.temple_of_hunting_pantheon_greek_desc_short" = "Panteon służy czci wszystkich bogów. Pierwotnie poświęcono go Artemidzie, bogini łowów.";
+"Rome.Override.temple_of_hunting_name" = "Świątynie — ich działanie zależy od czczonego bóstwa";
