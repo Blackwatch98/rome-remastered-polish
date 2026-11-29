@@ -3457,3 +3457,35 @@
 "Rome.Override.temple_of_forge_awesome_temple_roman" = "Wspaniała świątynia Wulkana";
 "Rome.Override.temple_of_forge_awesome_temple_roman_desc" = "Tę wspaniałą świątynię poświęcono Wulkanowi, kowalowi bogów, bogu ognia i patronowi śmiertelnych kowali. Jego warsztaty leżą pod Etną. Wulkan darzy szczególną przychylnością zbrojmistrzów.\n\nLudzie cieszą się i czują spokój, wiedząc, że bogom oddaje się cześć z takim rozmachem.\n\nŚwiątynię można rozbudować, gdy osada się rozrośnie i zyska na znaczeniu.";
 "Rome.Override.temple_of_forge_awesome_temple_roman_desc_short" = "Tę wspaniałą świątynię poświęcono Wulkanowi, kowalowi bogów, bogu ognia i patronowi śmiertelnych kowali. Jego warsztaty leżą pod Etną.";
+
+/* Świątynie Nike i Andrasty */
+"Rome.Override.temple_of_victory_shrine" = "Kapliczka zwycięstwa";
+"Rome.Override.temple_of_victory_shrine_barbarian" = "Kapliczka Andrasty";
+"Rome.Override.temple_of_victory_shrine_barbarian_desc" = "Tę kapliczkę poświęcono Andraście, zwanej Niezwyciężoną, brytyjskiej bogini wojny i patronce plemienia Icenów. Zdarzało się składać jej ofiary z ludzi.\n\nLudzie cieszą się i czują spokój, wiedząc, że bogom oddaje się cześć.\n\nKapliczkę można rozbudować, gdy osada się rozrośnie i zyska na znaczeniu.";
+"Rome.Override.temple_of_victory_shrine_barbarian_desc_short" = "Tę kapliczkę poświęcono Andraście, zwanej Niezwyciężoną, brytyjskiej bogini wojny i patronce plemienia Icenów. Zdarzało się składać jej ofiary z ludzi.";
+"Rome.Override.temple_of_victory_shrine_greek" = "Kapliczka Nike";
+"Rome.Override.temple_of_victory_shrine_greek_desc" = "Tę kapliczkę poświęcono Nike, skrzydlatej bogini zwycięstwa. Trudno się dziwić, że tak wojowniczy lud jak Grecy oddaje jej cześć! Jest córką Pallasa, jednego z olbrzymów, i Styksu. Jej rodzeństwo to Zelos (Rywalizacja), Kratos (Siła) i Bia (Przemoc).\n\nLudzie cieszą się i czują spokój, wiedząc, że bogom oddaje się cześć.\n\nKapliczkę można rozbudować, gdy osada się rozrośnie i zyska na znaczeniu.";
+"Rome.Override.temple_of_victory_shrine_greek_desc_short" = "Tę kapliczkę poświęcono Nike, skrzydlatej bogini zwycięstwa. Trudno się dziwić, że tak wojowniczy lud jak Grecy oddaje jej cześć!";
+"Rome.Override.temple_of_victory_temple" = "Świątynia zwycięstwa";
+"Rome.Override.temple_of_victory_temple_barbarian" = "Święty gaj Andrasty";
+"Rome.Override.temple_of_victory_temple_barbarian_desc" = "Ten święty gaj poświęcono Andraście, zwanej Niezwyciężoną, brytyjskiej bogini wojny i patronce plemienia Icenów. Zdarzało się składać jej ofiary z ludzi.\n\nLudzie cieszą się i czują spokój, wiedząc, że bogom oddaje się należną cześć.\n\nŚwięty gaj można rozbudować, gdy osada się rozrośnie i zyska na znaczeniu.";
+"Rome.Override.temple_of_victory_temple_barbarian_desc_short" = "Ten święty gaj poświęcono Andraście, zwanej Niezwyciężoną, brytyjskiej bogini wojny i patronce plemienia Icenów. Zdarzało się składać jej ofiary z ludzi.";
+"Rome.Override.temple_of_victory_temple_greek" = "Świątynia Nike";
+"Rome.Override.temple_of_victory_temple_greek_desc" = "Tę świątynię poświęcono Nike, skrzydlatej bogini zwycięstwa. Trudno się dziwić, że tak wojowniczy lud jak Grecy oddaje jej cześć! Jest córką Pallasa, jednego z olbrzymów, i Styksu. Jej rodzeństwo to Zelos (Rywalizacja), Kratos (Siła) i Bia (Przemoc).\n\nLudzie cieszą się i czują spokój, wiedząc, że bogom oddaje się należną cześć.\n\nŚwiątynię można rozbudować, gdy osada się rozrośnie i zyska na znaczeniu.";
+"Rome.Override.temple_of_victory_temple_greek_desc_short" = "Tę świątynię poświęcono Nike, skrzydlatej bogini zwycięstwa. Trudno się dziwić, że tak wojowniczy lud jak Grecy oddaje jej cześć!";
+"Rome.Override.temple_of_victory_large_temple" = "Wielka świątynia zwycięstwa";
+"Rome.Override.temple_of_victory_large_temple_barbarian" = "Święty krąg Andrasty";
+"Rome.Override.temple_of_victory_large_temple_barbarian_desc" = "Ten święty krąg poświęcono Andraście, zwanej Niezwyciężoną, brytyjskiej bogini wojny i patronce plemienia Icenów. Zdarzało się składać jej ofiary z ludzi.\n\nLudzie cieszą się i czują spokój, wiedząc, że bogom oddaje się cześć z przepychem.";
+"Rome.Override.temple_of_victory_large_temple_barbarian_desc_short" = "Ten święty krąg poświęcono Andraście, zwanej Niezwyciężoną, brytyjskiej bogini wojny i patronce plemienia Icenów. Zdarzało się składać jej ofiary z ludzi.";
+"Rome.Override.temple_of_victory_large_temple_greek" = "Wielka świątynia Nike";
+"Rome.Override.temple_of_victory_large_temple_greek_desc" = "Tę wielką świątynię poświęcono Nike, skrzydlatej bogini zwycięstwa. Trudno się dziwić, że tak wojowniczy lud jak Grecy oddaje jej cześć! Jest córką Pallasa, jednego z olbrzymów, i Styksu. Jej rodzeństwo to Zelos (Rywalizacja), Kratos (Siła) i Bia (Przemoc).\n\nLudzie cieszą się i czują spokój, wiedząc, że bogom oddaje się cześć z przepychem.\n\nŚwiątynię można rozbudować, gdy osada się rozrośnie i zyska na znaczeniu.";
+"Rome.Override.temple_of_victory_large_temple_greek_desc_short" = "Tę wielką świątynię poświęcono Nike, skrzydlatej bogini zwycięstwa. Trudno się dziwić, że tak wojowniczy lud jak Grecy oddaje jej cześć!";
+"Rome.Override.temple_of_victory_awesome_temple" = "Wspaniała świątynia zwycięstwa";
+"Rome.Override.temple_of_victory_awesome_temple_greek" = "Wspaniała świątynia Nike";
+"Rome.Override.temple_of_victory_awesome_temple_greek_desc" = "Tę wspaniałą świątynię poświęcono Nike, skrzydlatej bogini zwycięstwa. Trudno się dziwić, że tak wojowniczy lud jak Grecy oddaje jej cześć! Jest córką Pallasa, jednego z olbrzymów, i Styksu. Jej rodzeństwo to Zelos (Rywalizacja), Kratos (Siła) i Bia (Przemoc).\n\nLudzie cieszą się i czują spokój, wiedząc, że bogom oddaje się cześć z takim rozmachem.\n\nŚwiątynię można rozbudować, gdy osada się rozrośnie i zyska na znaczeniu.";
+"Rome.Override.temple_of_victory_awesome_temple_greek_desc_short" = "Tę wspaniałą świątynię poświęcono Nike, skrzydlatej bogini zwycięstwa. Trudno się dziwić, że tak wojowniczy lud jak Grecy oddaje jej cześć!";
+"Rome.Override.temple_of_victory_pantheon" = "Panteon zwycięstwa";
+"Rome.Override.temple_of_victory_pantheon_greek" = "Panteon";
+"Rome.Override.temple_of_victory_pantheon_greek_desc" = "Panteon służy czci wszystkich bogów. Pierwotnie poświęcono go Nike, skrzydlatej bogini zwycięstwa. Trudno się dziwić, że tak wojowniczy lud jak Grecy oddaje jej cześć! Jest córką Pallasa, jednego z olbrzymów, i Styksu. Jej rodzeństwo to Zelos (Rywalizacja), Kratos (Siła) i Bia (Przemoc).\n\nLudzie cieszą się i czują spokój, wiedząc, że bogom oddaje się cześć z takim rozmachem.";
+"Rome.Override.temple_of_victory_pantheon_greek_desc_short" = "Panteon służy czci wszystkich bogów. Pierwotnie poświęcono go Nike, skrzydlatej bogini zwycięstwa. Trudno się dziwić, że tak wojowniczy lud jak Grecy oddaje jej cześć!";
+"Rome.Override.temple_of_victory_name" = "Świątynie — ich działanie zależy od czczonego bóstwa";
