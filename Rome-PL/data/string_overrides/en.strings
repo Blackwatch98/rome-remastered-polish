@@ -94,6 +94,29 @@
 "Rome.Override.UI_VIDEO_INFO_RESOLUTION" = "ZMIEŃ ROZDZIELCZOŚĆ MAPY KAMPANII.";
 "Rome.Override.UI_VIDEO_RESOLUTION" = "Rozdzielczość";
 
+/* Tryb wyświetlania i jakość grafiki */
+"Rome.InGame.UI_OPTIONS_DISPLAY_MODE_CONFIRM" = "Czy chcesz zachować ten tryb wyświetlania? Przywrócenie poprzednich ustawień za %d s.";
+"Rome.InGame.UI_VIDEO_DETAIL_ULTRA" = "Bardzo wysoka";
+"Rome.InGame.NewFeatures_UIScaleTitle" = "Rozmiar interfejsu";
+"Rome.InGame.NewFeatures_UIScale" = "Ustawienie „Rozmiar interfejsu” pozwala zmienić wielkość elementów interfejsu. Znajdziesz je w ustawieniach grafiki, do których możesz przejść z menu pauzy lub menu głównego.\n\nIm większy interfejs, tym więcej miejsca zajmuje na ekranie. Może jednak ułatwić odczytywanie tekstu i dostrzeganie ikon. Zmniejszenie interfejsu daje odwrotny efekt.\n\nWiększy interfejs może ułatwić grę na ekranie o niższej rozdzielczości lub osobom słabiej widzącym. Mniejszy interfejs sprawdza się na dużych ekranach o wysokiej rozdzielczości.";
+"Rome.Override.UI_OPTIONS_INFO_VIDEO" = "ZMIEŃ USTAWIENIA GRAFIKI I WYDAJNOŚCI.";
+"Rome.Override.UI_VIDEO_RESET_INFO" = "WYKRYJ AUTOMATYCZNIE NAJLEPSZE USTAWIENIA WYDAJNOŚCI.";
+"Rome.Override.ST_GFX_OPTIONS" = "Ustawienia grafiki";
+"Rome.Override.ST_SCREENMODE" = "Rozdzielczość";
+"Rome.Override.ST_SCREEN_RES_CHANGE_TIME_LEFT" = "Przywrócenie poprzednich ustawień za (s):";
+"Rome.Override.ST_VIDEO_DETAIL_NONE" = "Brak";
+"Rome.Override.ST_VIDEO_DETAIL_LOW" = "Niska";
+"Rome.Override.ST_VIDEO_DETAIL_MEDIUM" = "Średnia";
+"Rome.Override.ST_VIDEO_DETAIL_HIGH" = "Wysoka";
+"Rome.Override.ST_CANNOT_CHANGE_VIDEO_WHEN_NOT_PAUSED" = "W trybie wieloosobowym ustawienia grafiki można zmienić tylko podczas pauzy.";
+
+/* Ponowne wczytanie mapy i uruchomienie gry */
+"Rome.InGame.UI_FERAL_OPTIONS_RELAUNCH_NOW" = "Wczytać ponownie mapę kampanii?";
+"Rome.InGame.UI_FERAL_OPTIONS_RELAUNCH_NOW_TEXT" = "Aby zastosować poniższe ustawienia, trzeba ponownie wczytać mapę kampanii:";
+"Rome.InGame.UI_FERAL_OPTIONS_RELAUNCH_REQUIRED" = "Wymagane ponowne uruchomienie";
+"Rome.InGame.UI_FERAL_OPTIONS_RELAUNCH_REQUIRED_TEXT" = "Poniższe ustawienia zostaną zastosowane po ponownym uruchomieniu gry:";
+"Rome.InGame.UI_FERAL_OPTIONS_RELAUNCH_REQUIRED_WARNING" = "Jeśli teraz nie wczytasz mapy kampanii ponownie, ustawienia zostaną zastosowane przy następnym wczytaniu.";
+
 /* Ustawienia grafiki: kolorystyka */
 "Rome.InGame.UI_VIDEO_UNIT_COLOUR_SCHEME" = "Kolorystyka jednostek";
 "Rome.InGame.UI_VIDEO_COLOUR_SCHEME_MODERN" = "Realistyczna";
@@ -322,6 +345,25 @@
 "Rome.Override.OSX.UI_AUDIO_RESET_INFO" = "Przywróć ustawienia domyślne.";
 "Rome.Override.UI_AUDIO_RESET_INFO" = "PRZYWRÓĆ USTAWIENIA DOMYŚLNE.";
 
+/* Głośność, wyciszenie i napisy */
+"Rome.Override.UI_AUDIO_TITLE" = "USTAWIENIA DŹWIĘKU";
+"Rome.Override.UI_OPTIONS_INFO_AUDIO" = "ZMIEŃ USTAWIENIA DŹWIĘKU.";
+"Rome.Override.UI_AUDIO_MASTER_VOLUME" = "GŁOŚNOŚĆ OGÓLNA";
+"Rome.Override.UI_AUDIO_MUTE" = "WYCISZ DŹWIĘK";
+"Rome.Override.UI_AUDIO_INFO_MUTE" = "WŁĄCZ LUB WYŁĄCZ DŹWIĘK.";
+"Rome.Override.UI_AUDIO_ENGLISH" = "ANGIELSKI";
+"Rome.Override.UI_AUDIO_INFO_ENGLISH" = "ODTWARZAJ WSZYSTKIE WYPOWIEDZI PO ANGIELSKU.";
+"Rome.Override.UI_AUDIO_INFO_SUBTITLES" = "WYŚWIETLAJ NAPISY DO WSZYSTKICH WYPOWIEDZI.";
+"Rome.Override.UI_AUDIO_APPLY_INFO" = "ZASTOSUJ ZMIANY.";
+"Rome.Override.ST_SOUND_OPTIONS" = "Ustawienia dźwięku";
+"Rome.Override.ST_SOUND_MAIN_VOL" = "Głośność ogólna";
+"Rome.Override.ST_SOUND_SUBTITLES" = "Napisy";
+"Rome.Override.ST_SOUND_ENGLISH" = "Angielski";
+"Rome.InGame.ResetAudioTooltip" = "Przywróć domyślne ustawienia głośności.";
+
+/* Błąd uruchamiania dźwięku */
+"Rome.InGame.AudioInitFailed" = "Nie udało się uruchomić dźwięku w grze #{game_name}.\nKarta dźwiękowa nie jest obsługiwana albo brakuje aktualnych sterowników dźwięku.\nGra będzie działać bez dźwięku.";
+
 /* Ustawienia sterowania */
 "Rome.InGame.UI_SETTINGS_CONTROLS" = "USTAWIENIA STEROWANIA";
 "Rome.InGame.moderntw" = "Nowe Total War";
@@ -472,6 +514,22 @@
 "Rome.Override.WIN.show_help" = "Otwórz wiki";
 "Rome.Override.show_help" = "Pokaż okno pomocy";
 
+/* Ustawienia sterowania i zestawy skrótów */
+"Rome.Override.UI_ASSIGN_KEYS_TITLE" = "USTAWIENIA STEROWANIA";
+"Rome.Override.UI_OPTIONS_ASSIGN_KEYS" = "USTAWIENIA STEROWANIA";
+"Rome.Override.UI_OPTIONS_INFO_ASSIGN" = "ZMIEŃ PRZYPISANIA KLAWISZY.";
+"Rome.Override.UI_SAVE_ASSIGN_KEYS_DELETE" = "USUŃ ZESTAW SKRÓTÓW";
+"Rome.Override.UI_SAVE_ASSIGN_KEYS_LOAD" = "WCZYTAJ ZESTAW SKRÓTÓW";
+"Rome.Override.UI_SAVE_ASSIGN_KEYS_SAVE" = "ZAPISZ ZESTAW SKRÓTÓW";
+"Rome.Override.UI_SAVE_ASSIGN_KEYS_LIST_TOOLTIP" = "WYBIERZ Z LISTY WCZEŚNIEJ ZAPISANY ZESTAW SKRÓTÓW.";
+"Rome.Override.UI_CONFIRM_LOAD_KEYS" = "Wczytanie zestawu zastąpi bieżące przypisania klawiszy. Czy chcesz kontynuować?";
+"Rome.Override.UI_KEYS_LOADED_CONFIRMATION" = "Wczytano zestaw skrótów.";
+"Rome.Override.ST_KEYBOARD_SHORTCUTS" = "Skróty klawiszowe";
+
+/* Wybór sterowania w samouczku */
+"Rome.InGame.UI_FERAL_TUTORIAL_CONTROLS_TITLE" = "Czy chcesz kontynuować?";
+"Rome.InGame.UI_FERAL_TUTORIAL_CONTROLS_INFO" = "Samouczek wymaga zalecanej średniej liczebności jednostek i domyślnego sterowania Remastered. Po zamknięciu tego okna nie będzie już można zmienić liczebności jednostek. Sterowanie będzie można dostosować po ukończeniu samouczka.";
+
 /* Ustawienia rozgrywki */
 "Rome.InGame.UI_FERAL_OPTIONS_CAMERA_TEXT" = "Kamera";
 "Rome.InGame.UI_FERAL_OPTIONS_GAMEPLAY_SUBHEADER" = "Rozgrywka";
@@ -579,6 +637,66 @@
 "Rome.Override.UI_OPTIONS_GAME" = "USTAWIENIA ROZGRYWKI";
 "Rome.InGame.UI_OPTIONS_RESTRICT_CAMERA_INFO" = "Poruszaj kamerą swobodnie po polu bitwy lub ogranicz jej ruch do najbliższego otoczenia armii albo samego generała.";
 
+/* Kamera i ustawienia rozgrywki */
+"Rome.InGame.CameraSettings" = "Ustawienia kamery";
+"Rome.Override.UI_OPTIONS_CAMERA" = "USTAWIENIA KAMERY";
+"Rome.Override.UI_OPTIONS_INFO_CAMERA" = "ZMIEŃ USTAWIENIA KAMERY.";
+"Rome.Override.UI_OPTIONS_INFO_GAME" = "ZMIEŃ USTAWIENIA ROZGRYWKI.";
+"Rome.Override.UI_GAME_OPTIONS_TITLE" = "USTAWIENIA KAMERY";
+"Rome.Override.UI_GAME_OPTIONS_DEFAULT_CAMERA" = "KAMERA TOTAL WAR";
+"Rome.Override.UI_GAME_INFO_GENERAL_CAMERA" = "OGRANICZ RUCH KAMERY DO ODDZIAŁU GENERAŁA.";
+"Rome.Override.ST_GAME_OPTIONS" = "Ustawienia rozgrywki";
+"Rome.Override.ST_GAME_OPTIONS_TITLE" = "Ustawienia rozgrywki";
+"Rome.Override.ST_GAME_OPTIONS_RESTRICT" = "Ograniczenie ruchu kamery";
+"Rome.Override.ST_GAME_OPTIONS_DEFAULT_CAMERA" = "Kamera Total War";
+"Rome.Override.ST_GAME_OPTIONS_GENERAL_CAMERA" = "Kamera generała";
+"Rome.Override.ST_GAME_OPTIONS_RTS_CAMERA" = "Kamera RTS";
+"Rome.Override.ST_GAME_OPTIONS_CAMERA_MODE" = "Tryb kamery";
+"Rome.Override.ST_GAME_OPTIONS_ROTATE_CAMERA" = "Szybkość obrotu kamery";
+"Rome.Override.ST_GAME_OPTIONS_MOVE_CAMERA" = "Szybkość ruchu kamery";
+"Rome.InGame.UI_SETTING_NOT_CHANGEABLE" = "Twój sprzęt nie obsługuje tego ustawienia, więc nie można go zmienić.";
+
+/* Zasady bitew i kampanii */
+"Rome.InGame.ST_GAME_OPTIONS_TIME_LIMIT_TOOLTIP" = "Wyłącz limit czasu bitew w kampanii.";
+"Rome.Override.ST_GAME_OPTIONS_TIME_LIMIT" = "Bitwy w kampanii bez limitu czasu";
+"Rome.Override.UI_GAME_OPTIONS_ICON_BAR" = "PASEK IKON";
+"Rome.Override.UI_GAME_OPTIONS_REALISM" = "USTAWIENIA REALIZMU";
+"Rome.Override.UI_GAME_OPTIONS_SUPPLY" = "ZAOPATRZENIE";
+"Rome.Override.UI_GAME_OPTIONS_CAMPAIGN_SETTINGS" = "USTAWIENIA KAMPANII";
+"Rome.Override.UI_GAME_OPTIONS_REVOLTS" = "BUNTY";
+"Rome.Override.UI_GAME_OPTIONS_BARBARIANS" = "HORDA BARBARZYŃCÓW";
+"Rome.Override.UI_GAME_OPTIONS_DISASTERS" = "KLĘSKI ŻYWIOŁOWE";
+"Rome.Override.UI_GAME_OPTIONS_FOG_OF_WAR" = "MGŁA WOJNY";
+"Rome.Override.UI_GAME_OPTIONS_RANDOM_HARVEST" = "LOSOWE PLONY";
+"Rome.Override.UI_GAME_OPTIONS_CHARACTER_AGING" = "STARZENIE SIĘ POSTACI";
+"Rome.Override.UI_GAME_INFO_ICON_BAR" = "WŁĄCZ LUB WYŁĄCZ PASEK IKON.";
+"Rome.Override.UI_GAME_INFO_RADAR" = "WŁĄCZ LUB WYŁĄCZ RADAR.";
+"Rome.Override.UI_GAME_INFO_MORALE" = "WŁĄCZ LUB WYŁĄCZ WPŁYW MORALE NA WALKĘ.";
+"Rome.Override.UI_GAME_INFO_FATIGUE" = "WŁĄCZ LUB WYŁĄCZ WPŁYW ZMĘCZENIA NA WALKĘ.";
+"Rome.Override.UI_GAME_INFO_LIMITED_AMMO" = "OGRANICZ ZAPAS AMUNICJI JEDNOSTEK STRZELECKICH.";
+"Rome.Override.UI_GAME_INFO_REVOLTS" = "WŁĄCZ ZDARZENIA ZWIĄZANE Z BUNTAMI W OSADACH.";
+"Rome.Override.UI_GAME_INFO_BARBARIAN" = "WŁĄCZ ZDARZENIA ZWIĄZANE Z HORDAMI BARBARZYŃCÓW.";
+"Rome.Override.UI_GAME_INFO_DISASTERS" = "WŁĄCZ ZDARZENIA ZWIĄZANE Z KLĘSKAMI ŻYWIOŁOWYMI.";
+"Rome.Override.UI_GAME_INFO_FOG_OF_WAR" = "WŁĄCZ MGŁĘ WOJNY, ABY NIEODKRYTE OBSZARY POZOSTAŁY UKRYTE.";
+"Rome.Override.UI_GAME_INFO_RANDOM_HARVEST" = "WŁĄCZ LOSOWĄ WIELKOŚĆ PLONÓW.";
+"Rome.Override.UI_GAME_INFO_CHARACTER_AGING" = "WŁĄCZ STARZENIE SIĘ I ŚMIERĆ POSTACI.";
+"Rome.Override.ST_GAME_OPTIONS_REVOLTS" = "Bunty";
+"Rome.Override.ST_GAME_OPTIONS_BARBARIANS" = "Horda barbarzyńców";
+"Rome.Override.ST_GAME_OPTIONS_DISASTERS" = "Klęski żywiołowe";
+"Rome.Override.ST_GAME_OPTIONS_RANDOM_HARVEST" = "Losowe plony";
+"Rome.Override.ST_GAME_OPTIONS_CHARACTER_AGING" = "Starzenie się postaci";
+"Rome.Override.ST_GAME_OPTIONS_CAMPAIGN_SETTINGS" = "Ustawienia kampanii";
+"Rome.Override.ST_GAME_OPTIONS_REALISM" = "Ustawienia realizmu";
+
+/* Wspomaganie wyboru i powiadomienia */
+"Rome.InGame.SelectionAssistDisableString" = "Czy chcesz wyłączyć wspomaganie wyboru? Możesz je ponownie włączyć w ustawieniach dostępnych z menu pauzy.";
+"Rome.InGame.SelectionAssistOptionsCheck" = "Włącz wspomaganie wyboru";
+"Rome.InGame.SelectionAssistTitle" = "Potwierdź wybór";
+"Rome.InGame.SelectionAssistTooltip" = "- Gdy jednostki, agenci lub osady znajdują się blisko siebie na mapie kampanii, pojawi się okno „Potwierdź wybór”. Wybierz postać lub osadę, a przyciskami zakładek na dole ekranu wyświetlisz szczegóły.\n- Wspomaganie wyboru możesz włączyć lub wyłączyć w ustawieniach dostępnych z menu pauzy. Wyłącz tę funkcję, jeśli wolisz wybierać obiekty ręcznie.";
+"Rome.InGame.UI_SETTINGS_CHECKLIST_ALERT_INFO" = "Wybierz, które alerty chcesz otrzymywać.";
+"Rome.InGame.UI_SETTINGS_CHECKLIST_NEWS_INFO" = "Wybierz, które powiadomienia o wiadomościach chcesz otrzymywać.";
+"Rome.InGame.UI_SETTINGS_CHECKLIST_REPORT_INFO" = "Wybierz, które powiadomienia o raportach chcesz otrzymywać.";
+
 /* Twórcy */
 "Rome.Override.UI_MAIN_MENU_CREDITS" = "TWÓRCY";
 "Rome.Override.UI_MAIN_MENU_CREDITS_INFO" = "ZOBACZ LISTĘ TWÓRCÓW";
@@ -644,6 +762,126 @@
 "Rome.Override.UI_LOAD_GAME_LOAD_INFO" = "WCZYTAJ WYBRANY ZAPIS.";
 "Rome.Override.UI_LOAD_GAME_NAME" = "SORTUJ WEDŁUG NAZWY";
 "Rome.Override.UI_LOAD_GAME_TITLE" = "WCZYTAJ GRĘ";
+
+/* Zapisy kampanii, zapisy automatyczne i powtórki */
+"Rome.InGame.Autosave" = "Zapis automatyczny";
+"Rome.InGame.AutosaveEnd" = "Koniec";
+"Rome.InGame.AutosaveStart" = "Początek";
+"Rome.InGame.DeleteSaveDataPrompt" = "Zostaną usunięte:\n- zapisy gry\n- bitwy niestandardowe\n- powtórki bitew\nCzy na pewno chcesz je usunąć?";
+"Rome.InGame.ReplayActiveMods" = "Mody aktywne podczas tej bitwy:";
+"Rome.InGame.ReplayDifferentMods" = "Podczas tej bitwy aktywny był inny zestaw modów!";
+"Rome.InGame.ReplayNamePrompt" = "Wpisz nazwę powtórki.";
+"Rome.InGame.LNX.ReplaySaveLoadTitle" = "Zapisz powtórkę";
+"Rome.InGame.OSX.ReplaySaveLoadTitle" = "Zapisz powtórkę";
+"Rome.InGame.WIN.ReplaySaveLoadTitle" = "Zapisz powtórkę";
+"Rome.InGame.ReplaySaveLoadTitle" = "Zapisz powtórkę";
+"Rome.InGame.ResumeBattleAutosaveDialog" = "Bitwa nie została zakończona. Czy chcesz ją kontynuować?\n\nUWAGA: Jeśli teraz jej nie wznowisz, później nie będzie to możliwe.";
+"Rome.InGame.ResumeCampaignAutosaveDialog" = "Kampania nie została zakończona. Czy chcesz ją kontynuować?\n\nUWAGA: Jeśli teraz jej nie wznowisz, później nie będzie to możliwe.";
+"Rome.InGame.SaveActiveMods" = "Mody aktywne podczas tworzenia tego zapisu:";
+"Rome.InGame.SaveButton" = "Zapisz";
+"Rome.InGame.SaveCampaign" = "ZAPISZ KAMPANIĘ";
+"Rome.InGame.SaveDifferentMods" = "Podczas tworzenia tego zapisu aktywny był inny zestaw modów!";
+"Rome.InGame.SaveGame" = "Zapisz grę";
+"Rome.InGame.SaveLoadButton" = "Wczytaj lub zapisz grę";
+"Rome.InGame.SaveLoadCampaign" = "ZAPIS I WCZYTYWANIE KAMPANII";
+"Rome.InGame.SaveLoadTitle" = "Zapis i wczytywanie gry";
+"Rome.InGame.LNX.TextBoxPrompt" = "Wpisz nazwę zapisu.";
+"Rome.InGame.OSX.TextBoxPrompt" = "Wpisz nazwę zapisu.";
+"Rome.InGame.WIN.TextBoxPrompt" = "Wpisz nazwę zapisu.";
+"Rome.InGame.TextBoxPrompt" = "Dotknij, aby wpisać nazwę zapisu.";
+"Rome.InGame.UI_CAMPAIGN_SAVE_TOOLTIP" = "Zapisz bieżącą grę.";
+"Rome.InGame.UI_FERAL_STEAMCLOUD_SAVE_TOOLTIP" = "Zapisz w chmurze Steam.";
+"Rome.InGame.UI_LOADSAVE_CAMPAIGN_TITLE" = "ZAPIS I WCZYTYWANIE KAMPANII";
+"Rome.InGame.UI_SAVE_BATTLE_REPLAY" = "ZAPISZ POWTÓRKĘ BITWY";
+"Rome.InGame.UI_SAVE_STEAMCLOUD" = "Zapisz w chmurze Steam";
+"Rome.InGame.UI_SETTINGS_LOAD_SAVE" = "Wczytaj zapis";
+"Rome.Override.UI_MAIN_MENU_CONTINUE_INFO" = "KONTYNUUJ OD OSTATNIEGO ZAPISU.";
+"Rome.Override.UI_MAIN_MENU_LOAD_GAME_INFO" = "WCZYTAJ WCZEŚNIEJSZY ZAPIS GRY.";
+"Rome.Override.UI_CONFIRM_OVERWRITE_FILE" = "Ten plik już istnieje. Czy chcesz go nadpisać?";
+"Rome.Override.UI_ERROR_CANNOT_SAVE" = "Nie można zapisać gry. Na dysku może brakować miejsca, dysk może być zabezpieczony przed zapisem lub folder zapisu może nie istnieć.";
+"Rome.Override.UI_FEST_REPLAY_INCOMPATIBLE_EXE" = "UWAGA: Ta powtórka pochodzi z bitwy rozegranej w innej wersji gry. Jej przebieg prawdopodobnie będzie się różnić od oryginalnej bitwy.";
+"Rome.Override.UI_FEST_REPLAY_INCOMPATIBLE_DATA" = "UWAGA: Ta powtórka pochodzi z bitwy rozegranej z inną wersją danych gry. Jej przebieg prawdopodobnie będzie się różnić od oryginalnej bitwy.";
+"Rome.Override.ST_AUTOSAVE" = "Zapis automatyczny";
+"Rome.Override.ST_DELETE" = "Usuń";
+"Rome.Override.ST_FILE_SAVE_RESULT_FAIL" = "Nieznany błąd zapisu.";
+"Rome.Override.ST_FILE_SAVE_RESULT_FAIL_NO_CREATE" = "Nie udało się utworzyć pliku zapisu.";
+"Rome.Override.ST_FILE_SAVE_RESULT_FAIL_NO_HEADER" = "Nie udało się utworzyć nagłówka pliku zapisu.";
+"Rome.Override.ST_FILE_SAVE_RESULT_FAIL_NO_SPACE" = "Brak miejsca na dysku.";
+"Rome.Override.ST_LOAD_FAILED" = "Nie udało się wczytać pliku.";
+"Rome.Override.ST_OVERWRITE_EXPLANATION" = "Ten plik już istnieje i zostanie nadpisany. Czy chcesz kontynuować?";
+"Rome.Override.ST_REPLAY" = "Powtórka";
+"Rome.Override.ST_SAVE" = "Zapisz grę";
+"Rome.Override.ST_SAVE_FAILED" = "Nie udało się zapisać gry.";
+"Rome.Override.ST_SAVE_SUCCESS" = "Zapisano grę.";
+"Rome.Override.LNX.ST_SAVE_REPLAY" = "Zapisz powtórkę";
+"Rome.Override.OSX.ST_SAVE_REPLAY" = "Zapisz powtórkę";
+"Rome.Override.WIN.ST_SAVE_REPLAY" = "Zapisz powtórkę";
+"Rome.Override.ST_SAVE_REPLAY" = "Zapisz powtórkę bitwy";
+"Rome.Override.ST_SAVE_REPLAY_SHORT" = "Zapisz powtórkę";
+
+/* Menu pauzy w kampanii i bitwie */
+"Rome.InGame.PauseMenuTitle" = "Menu pauzy";
+"Rome.InGame.Pause_Menu_Admit_Defeat" = "Poddaj się";
+"Rome.InGame.Pause_Menu_Battle_Offer_Draw" = "Ta bitwa najpewniej zakończy się remisem. Jeśli teraz ją opuścisz, przyjmiesz ten wynik. Czy wolisz walczyć dalej?";
+"Rome.InGame.Pause_Menu_Battle_Quit_Auto_Resolve" = "Jeśli teraz opuścisz bitwę, gra rozstrzygnie ją automatycznie.";
+"Rome.InGame.Pause_Menu_Battle_Quit_Draw" = "Jeśli teraz opuścisz bitwę, zakończy się ona remisem.";
+"Rome.InGame.Pause_Menu_Concede_Battle" = "Czy na pewno chcesz się poddać?";
+"Rome.InGame.Pause_Menu_Exit_Battle" = "Opuść bitwę";
+"Rome.InGame.Pause_Menu_Leave_Battle_After_Victory" = "Ta bitwa jest już wygrana. Czy chcesz opuścić pole bitwy?";
+"Rome.InGame.Pause_Menu_Quit_Game_Tip" = "Wskazówka: Więcej informacji i porad znajdziesz w rozdziale „Bitwy i taktyka” w instrukcji gry.";
+"Rome.InGame.Pause_Menu_Quit_to_Main" = "Czy chcesz wrócić do menu głównego?";
+"Rome.InGame.Pause_Menu_Quit_to_Main_Title" = "Wróć do menu głównego";
+"Rome.InGame.Pause_Menu_Restart_Battle" = "Czy chcesz rozpocząć tę bitwę od nowa?";
+"Rome.InGame.Pause_Menu_Restart_Battle_Title" = "Rozpocznij bitwę od nowa";
+"Rome.InGame.Pause_Menu_Return_To_Battle_Title" = "Wróć do bitwy";
+"Rome.InGame.Tooltip_PauseBattle" = "Wstrzymaj bitwę";
+"Rome.InGame.Tooltip_PauseButtonTitle" = "Menu pauzy";
+"Rome.InGame.Tooltip_ResumeBattle" = "Wznów bitwę";
+
+/* Potwierdzanie zmian ustawień */
+"Rome.InGame.UI_CONFIRM_SETTINGS_INFO" = "Potwierdź zmiany.";
+"Rome.InGame.UI_VIDEO_INFO_RESOLUTION_PAUSE_MENU" = "Rozdzielczość możesz zmienić w ustawieniach grafiki otwieranych z menu głównego.";
+"Rome.Override.ST_CANCEL_CHANGES" = "Anuluj zmiany";
+"Rome.Override.ST_CONFIRM_SCREEN_RES" = "Czy chcesz zachować te ustawienia wyświetlania?";
+
+/* Wspólne przyciski i etykiety */
+"Rome.InGame.Confirm" = "Potwierdź";
+"Rome.InGame.UI_MAIN_MENU_BACK" = "Wróć";
+"Rome.InGame.CloseButtonTooltip" = "Zamknij ekran.";
+"Rome.InGame.Tooltip_ClosePanel" = "Zamknij";
+"Rome.InGame.NoFurtherInfo" = "Brak dodatkowych informacji";
+"Rome.InGame.UI_CANCEL_SETTINGS" = "Anuluj";
+"Rome.InGame.UI_CANCEL_SETTINGS_INFO" = "Anuluj zmiany.";
+"Rome.InGame.UI_RESET_TO_DEFAULT" = "Przywróć domyślne";
+"Rome.Override.UI_MAIN_MENU_CONTINUE" = "KONTYNUUJ KAMPANIĘ";
+"Rome.Override.ST_ACCEPT" = "Zaakceptuj";
+"Rome.Override.ST_DECLINE" = "Odrzuć";
+"Rome.Override.ST_ACCEPT_CHANGES" = "Zaakceptuj zmiany";
+"Rome.Override.ST_CONTINUE" = "Kontynuuj";
+"Rome.Override.ST_EXIT_MENU" = "Wyjdź z menu";
+"Rome.Override.ST_BACK" = "...Wróć";
+"Rome.Override.ST_RESET_ADVICE" = "Resetuj porady";
+"Rome.Override.ST_YES" = "Tak";
+"Rome.Override.ST_NO" = "Nie";
+"Rome.Override.LNX.UI_YES" = "Tak";
+"Rome.Override.OSX.UI_YES" = "Tak";
+"Rome.Override.WIN.UI_YES" = "Tak";
+"Rome.Override.UI_YES" = "TAK";
+"Rome.Override.LNX.UI_NO" = "Nie";
+"Rome.Override.OSX.UI_NO" = "Nie";
+"Rome.Override.WIN.UI_NO" = "Nie";
+"Rome.Override.UI_NO" = "NIE";
+
+/* Potwierdzenia, komunikaty i ostrzeżenia */
+"Rome.InGame.ConfirmDialogTitle" = "Czy na pewno?";
+"Rome.Override.ST_CONFIRM_QUIT" = "Czy na pewno chcesz zakończyć grę?";
+"Rome.Override.UI_ERROR_INVALID_FILENAME" = "Nazwa pliku zawiera niedozwolone znaki. Użyj tylko liter i cyfr.";
+"Rome.Override.UI_ERROR_NO_FILENAME" = "Wpisz nazwę pliku.";
+"Rome.InGame.UI_FERAL_FIRST_TIME_VERSION_TITLE" = "Jak chcesz grać w Total War: ROME REMASTERED?";
+"Rome.InGame.UI_FERAL_FIRST_TIME_VERSION_DETAIL" = "Wybierz ustawienia klasyczne lub ustawienia remastera.";
+"Rome.InGame.UI_LOW_RES_TEXT_TITLE" = "Zmienić rozdzielczość?";
+"Rome.InGame.UI_LOW_RES_TEXT_BODY" = "Przy niższej rozdzielczości tekst może być trudniejszy do odczytania. Jeśli liczba klatek na sekundę jest niska, zalecamy zmniejszenie wartości opcji „Skalowanie rozdzielczości”.\n\nCzy chcesz zmienić rozdzielczość?";
+"Rome.InGame.UI_LOW_RES_TEXT_WARNING" = "Przy niższej rozdzielczości tekst może być trudniejszy do odczytania.";
 
 /* Wyjście z gry i opcje startowe */
 "Rome.InGame.Pause_Menu_Quit_Game" = "Czy na pewno chcesz zakończyć grę i wrócić do pulpitu?";
