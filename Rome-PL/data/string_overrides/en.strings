@@ -3246,3 +3246,32 @@
 "Rome.Override.roads_greek_desc_short" = "Drogi mają kluczowe znaczenie dla obrony kraju. Pozwalają armii szybko dotrzeć tam, gdzie pojawia się zagrożenie.";
 "Rome.Override.roads_roman_desc" = "Te boczne drogi przystosowano do użytku wojskowego tylko tam, gdzie było to konieczne. Przeważnie są to stare trakty, wydeptane i wyjeżdżone przez pokolenia.\n\nInżynierowie wojskowi nieco poprawiają dawne szlaki. Stawiają proste mosty, wzmacniają podmokłe odcinki kamiennym podłożem i usuwają zarastającą drogę roślinność. Daleko im do doskonałości, ale bez nich byłoby gorzej.";
 "Rome.Override.roads_roman_desc_short" = "Drogi mają kluczowe znaczenie dla obrony kraju. Pozwalają armii szybko dotrzeć tam, gdzie pojawia się zagrożenie.";
+
+/* Kanalizacja, łaźnie i wodociągi */
+"Rome.Override.sewers" = "Kanalizacja";
+"Rome.Override.sewers_carthage_desc" = "Kanalizacja skutecznie usuwa nieczystości i odpady z osady, dzięki czemu jest w niej czyściej. Jedną z miar cywilizacji mogłaby być przecież odległość między nosem człowieka a miejscem, do którego trafiają jego odchody! Kanalizacja pozwala więc cywilizacji zrobić krok naprzód.";
+"Rome.Override.sewers_carthage_desc_short" = "Kanalizacja skutecznie usuwa nieczystości i odpady z osady. Dzięki temu jest w niej czyściej, a mieszkańcy rzadziej chorują.";
+"Rome.Override.sewers_egyptian_desc" = "Kanalizacja skutecznie usuwa nieczystości i odpady z osady, dzięki czemu jest w niej czyściej. Jedną z miar cywilizacji mogłaby być przecież odległość między nosem człowieka a miejscem, do którego trafiają jego odchody! Kanalizacja pozwala więc cywilizacji zrobić krok naprzód.";
+"Rome.Override.sewers_egyptian_desc_short" = "Kanalizacja skutecznie usuwa nieczystości i odpady z osady. Dzięki temu jest w niej czyściej, a mieszkańcy rzadziej chorują.";
+"Rome.Override.sewers_greek_desc" = "Kanalizacja skutecznie usuwa nieczystości i odpady z osady, dzięki czemu jest w niej czyściej. Jedną z miar cywilizacji mogłaby być przecież odległość między nosem człowieka a miejscem, do którego trafiają jego odchody! Kanalizacja pozwala więc cywilizacji zrobić krok naprzód.";
+"Rome.Override.sewers_greek_desc_short" = "Kanalizacja skutecznie usuwa nieczystości i odpady z osady. Dzięki temu jest w niej czyściej, a mieszkańcy rzadziej chorują.";
+"Rome.Override.sewers_roman_desc" = "Kanalizacja skutecznie usuwa nieczystości i odpady z osady, dzięki czemu jest w niej czyściej. Jedną z miar cywilizacji mogłaby być przecież odległość między nosem człowieka a miejscem, do którego trafiają jego odchody! Kanalizacja pozwala więc cywilizacji zrobić krok naprzód.";
+"Rome.Override.sewers_roman_desc_short" = "Kanalizacja skutecznie usuwa nieczystości i odpady z osady. Dzięki temu jest w niej czyściej, a mieszkańcy rzadziej chorują.";
+"Rome.Override.baths" = "Łaźnie publiczne";
+"Rome.Override.baths_carthage_desc" = "Łaźnie publiczne odgrywają ważną rolę w życiu miasta. Mieszkańcy przychodzą tu zarówno się umyć, jak i spotkać ze znajomymi. Łaźnie należą często do najokazalszych budowli miejskich. Mają pomysłowe systemy ogrzewania i liczną służbę niewolniczą, która dba o potrzeby obywateli.";
+"Rome.Override.baths_carthage_desc_short" = "Łaźnie publiczne odgrywają ważną rolę w życiu miasta. Mieszkańcy przychodzą tu zarówno się umyć, jak i spotkać ze znajomymi.";
+"Rome.Override.baths_egyptian_desc" = "Łaźnie publiczne odgrywają ważną rolę w życiu miasta. Mieszkańcy przychodzą tu zarówno się umyć, jak i spotkać ze znajomymi. Łaźnie należą często do najokazalszych budowli miejskich. Mają pomysłowe systemy ogrzewania i liczną służbę niewolniczą, która dba o potrzeby obywateli.";
+"Rome.Override.baths_egyptian_desc_short" = "Łaźnie publiczne odgrywają ważną rolę w życiu miasta. Mieszkańcy przychodzą tu zarówno się umyć, jak i spotkać ze znajomymi.";
+"Rome.Override.baths_greek_desc" = "Łaźnie publiczne odgrywają ważną rolę w życiu miasta. Mieszkańcy przychodzą tu zarówno się umyć, jak i spotkać ze znajomymi. Łaźnie należą często do najokazalszych budowli miejskich. Mają pomysłowe systemy ogrzewania i liczną służbę niewolniczą, która dba o potrzeby obywateli.";
+"Rome.Override.baths_greek_desc_short" = "Łaźnie publiczne odgrywają ważną rolę w życiu miasta. Mieszkańcy przychodzą tu zarówno się umyć, jak i spotkać ze znajomymi.";
+"Rome.Override.baths_roman_desc" = "Łaźnie publiczne należą często do najokazalszych budowli miejskich. Mają pomysłowe systemy ogrzewania i liczną służbę niewolniczą, która dba o potrzeby obywateli. W świecie rzymskim odgrywają ważną rolę w życiu publicznym. Można się tu umyć, spotkać ze znajomymi, pospierać o politykę i posłuchać najnowszych miejscowych plotek.";
+"Rome.Override.baths_roman_desc_short" = "Łaźnie publiczne odgrywają ważną rolę w życiu miasta. Mieszkańcy przychodzą tu zarówno się umyć, jak i spotkać ze znajomymi. Łaźnie są też oznaką rzymskiego stylu życia.";
+"Rome.Override.aqueduct" = "Akwedukt";
+"Rome.Override.aqueduct_greek_desc" = "Akwedukt dostarcza miastu świeżą, czystą wodę przez cały rok. Zwykle wystarcza jej na picie i mycie, a zostaje jeszcze na publiczne fontanny i ogrody.";
+"Rome.Override.aqueduct_greek_desc_short" = "Stały dopływ świeżej, czystej wody jest niezbędny dla zdrowia mieszkańców miasta.";
+"Rome.Override.aqueduct_roman_desc" = "Akwedukt dostarcza miastu świeżą, czystą wodę przez cały rok. Zwykle wystarcza jej na picie i mycie, a zostaje jeszcze na publiczne fontanny i ogrody.";
+"Rome.Override.aqueduct_roman_desc_short" = "Co nam dali Rzymianie? Ano to.";
+"Rome.Override.city_plumbing" = "Wodociągi miejskie";
+"Rome.Override.city_plumbing_roman_desc" = "Dostatek świeżej wody pozwala mieszkańcom dbać o higienę, prać ubrania i utrzymywać domy w czystości. Tak proste udogodnienia mogą znacznie poprawić stan zdrowia ludności.\n\nBardziej „przedsiębiorczy” obywatele potrafią nawet wprowadzić własne „ulepszenia” w sieci i doprowadzić do domów więcej wody!";
+"Rome.Override.city_plumbing_roman_desc_short" = "Ołowiane rury doprowadzają świeżą wodę prosto do domów. Taka sieć należy do najbardziej zaawansowanych osiągnięć rzymskiej inżynierii.";
+"Rome.Override.health_name" = "Zaopatrzenie w wodę — poprawia zdrowie publiczne i przyspiesza wzrost ludności";
