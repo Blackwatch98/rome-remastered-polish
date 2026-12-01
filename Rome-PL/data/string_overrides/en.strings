@@ -4969,6 +4969,55 @@
 "Rome.Override.SMT_ONLY_FAMILY_CAN_RECRUIT_MERCENARIES" = "Tylko członkowie rodu mogą werbować najemników";
 "Rome.Override.SMT_FAMILY_MEMBERS" = "Członkowie rodu:";
 
+/* Cele zwycięstwa i zakończenie kampanii */
+"Rome.InGame.CampaignVictoryTitle" = "Zwycięstwo!";
+"Rome.InGame.Faction_defeated_by_player_filter" = "Frakcja: pokonana przez gracza";
+"Rome.InGame.Faction_defeated_filter" = "Frakcja: pokonana";
+"Rome.InGame.Objectives" = "Cele";
+"Rome.Override.SMT_FACTION_DEFEATED_TITLE" = "Frakcja pokonana";
+"Rome.Override.SMT_FACTION_DEFEATED_DESCRIPTION" = "Ta frakcja została pokonana i już nam nie zagrozi.";
+"Rome.Override.SMT_VICTORY" = "ZWYCIĘSTWO!";
+"Rome.Override.SMT_DEFEAT" = "Nie spełniono warunków zwycięstwa";
+"Rome.Override.SMT_VICTORY_BODY" = "Zwycięstwo! Cały twój lud świętuje. Czy chcesz kontynuować kampanię i zdobyć jeszcze większą chwałę?";
+"Rome.Override.SMT_DEFEAT_BODY" = "W 14 r. n.e. zmarł August, pierwszy cesarz Rzymu. W testamencie przekazał władzę nad światem rzymskim Tyberiuszowi, jakby była jeszcze jednym składnikiem jego majątku. Tak skończyła się republika i na dobre zaczęło się cesarstwo. Wiele udało ci się dokonać, ale tym razem nie udało ci się dorównać potężnemu Augustowi. Możesz kontynuować tę kampanię albo rozegrać nową.";
+"Rome.Override.SMT_DEFEAT_GAME_OVER" = "Twoja frakcja została zniszczona. Inni napiszą historię i przypiszą sobie twoje osiągnięcia! Powodzenia następnym razem!";
+"Rome.Override.SMT_CAMPAIGN_VICTORY_CONDITIONS" = "Warunek zwycięstwa";
+"Rome.Override.SMT_CAMPAIGN_VICTORY_CONDITIONS_COMPLETE" = "Spełniono";
+"Rome.Override.SMT_DOMINATION_VICTORY" = "Twoje imperium rozciąga się od wschodu po zachód, od lodowych pustkowi po skwarne pustynie! Władasz całym światem i niczego więcej nie musisz udowadniać!";
+"Rome.Override.faction_defeated" = "Frakcja zniszczona";
+"Rome.Override.faction_defeated_by_player" = "Frakcja zniszczona";
+
+/* Nagłówki zwycięstw frakcji */
+"Rome.Override.EMT_VICTORY_BRITON" = "Brytowie zwyciężyli";
+"Rome.Override.EMT_VICTORY_BRUTII" = "Ród Brutusów zwyciężył";
+"Rome.Override.EMT_VICTORY_GAUL" = "Galowie zwyciężyli";
+"Rome.Override.EMT_VICTORY_GERMAN" = "Germanie zwyciężyli";
+"Rome.Override.EMT_VICTORY_GREEK" = "Grecy zwyciężyli";
+"Rome.Override.EMT_VICTORY_JULII" = "Ród Juliuszów zwyciężył";
+"Rome.Override.EMT_VICTORY_SCIPII" = "Ród Scypionów zwyciężył";
+"Rome.Override.EMT_VICTORY_SENATE" = "Senat i lud rzymski zwyciężyli";
+"Rome.Override.EMT_VICTORY_MACEDON" = "Macedończycy zwyciężyli";
+"Rome.Override.EMT_VICTORY_EGYPT" = "Egipcjanie zwyciężyli";
+"Rome.Override.EMT_VICTORY_SELEUCID" = "Seleucydzi zwyciężyli";
+"Rome.Override.EMT_VICTORY_CARTHAGE" = "Kartagińczycy zwyciężyli";
+"Rome.Override.EMT_VICTORY_PARTHIA" = "Partowie zwyciężyli";
+"Rome.Override.EMT_VICTORY_PONTUS" = "Królestwo Pontu zwyciężyło";
+"Rome.Override.EMT_VICTORY_ARMENIA" = "Ormianie zwyciężyli";
+"Rome.Override.EMT_VICTORY_DACIA" = "Dakowie zwyciężyli";
+"Rome.Override.EMT_VICTORY_NUMIDIA" = "Numidyjczycy zwyciężyli";
+"Rome.Override.EMT_VICTORY_SCYTHIA" = "Scytowie zwyciężyli";
+"Rome.Override.EMT_VICTORY_SPAIN" = "Hiszpanie zwyciężyli";
+"Rome.Override.EMT_VICTORY_THRACE" = "Trakowie zwyciężyli";
+"Rome.Override.EMT_VICTORY_SLAVE" = "Buntownicy zwyciężyli";
+"Rome.Override.EMT_VICTORY_ROMANS_JULII" = "Ród Juliuszów zwyciężył";
+"Rome.Override.EMT_VICTORY_ROMANS_BRUTII" = "Ród Brutusów zwyciężył";
+"Rome.Override.EMT_VICTORY_ROMANS_SCIPII" = "Ród Scypionów zwyciężył";
+"Rome.Override.EMT_VICTORY_ROMANS_SENATE" = "Senat i lud rzymski zwyciężyli";
+"Rome.Override.EMT_VICTORY_GAULS" = "Galowie zwyciężyli";
+"Rome.Override.EMT_VICTORY_GERMANS" = "Germanie zwyciężyli";
+"Rome.Override.EMT_VICTORY_BRITONS" = "Brytowie zwyciężyli";
+"Rome.Override.EMT_VICTORY_GREEK_CITIES" = "Grecy zwyciężyli";
+
 /* Budynki administracji i obsługa osad */
 "Rome.Override.generic_repair" = "Napraw";
 "Rome.Override.generic_repair_desc" = "Napraw uszkodzenia budynku.";
