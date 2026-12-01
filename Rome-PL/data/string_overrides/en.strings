@@ -5161,6 +5161,84 @@
 "Rome.Override.EMT_DEFEATED_BY_SELEUCID" = "Imperium Seleucydów zatriumfowało. Zwycięstwo już nie będzie twoje. Wszystkie twoje plany spełzły na niczym. Czy wolne ludy świata pogodzą się z okrutnym jarzmem Seleucydów?";
 "Rome.Override.EMT_DEFEATED_BY_SLAVE" = "Naturalny i słuszny porządek świata stanął na głowie! Pokonali cię buntownicy, niewolnicy i inne męty, które teraz mienią się panami!";
 
+/* Misje Senatu dotyczące osad i portów */
+"Rome.Override.SMT_MISSION_CAPTURE_REBEL_CITY_TITLE" = "Zdobądź zbuntowaną osadę";
+"Rome.Override.SMT_MISSION_DESTROY_REBEL_CITY_TITLE" = "Zniszcz zbuntowaną osadę";
+"Rome.Override.SMT_MISSION_GIVE_BACK_CITY_TITLE" = "Zwróć osadę";
+"Rome.Override.SMT_MISSION_RECAPTURE_EAGLE_TITLE" = "Odzyskaj orły legionowe";
+"Rome.Override.SMT_MISSION_TAKE_CITY_PROPOSAL" = "Senat prosi o zdobycie tej osady ku chwale imperium.";
+"Rome.Override.SMT_MISSION_CAPTURE_REBEL_CITY_PROPOSAL" = "Senat nie toleruje buntu. Zdobądź tę osadę i przywróć w niej władzę Rzymu.";
+"Rome.Override.SMT_MISSION_CAPTURE_REBEL_CITY_EXPIRY" = "Ta osada została już odbita. Nie musisz jej zdobywać.";
+"Rome.Override.SMT_MISSION_CAPTURE_REBEL_CITY_FAILURE" = "Senat z niezadowoleniem stwierdza, że nie udało ci się zdobyć tej osady.";
+"Rome.Override.SMT_MISSION_CAPTURE_REBEL_CITY_SUCCESS" = "Senat z zadowoleniem odnotowuje zdobycie tej osady.";
+"Rome.Override.SMT_MISSION_DESTROY_REBEL_CITY_PROPOSAL" = "Uwolnij imperium od tej zbuntowanej osady! Zniszcz ją ku przestrodze wszystkich poddanych Rzymu.";
+"Rome.Override.SMT_MISSION_DESTROY_REBEL_CITY_EXPIRY" = "Senat nie wymaga już zniszczenia tej osady.";
+"Rome.Override.SMT_MISSION_DESTROY_REBEL_CITY_FAILURE" = "Senat z niezadowoleniem stwierdza, że nie udało ci się zniszczyć tej osady.";
+"Rome.Override.SMT_MISSION_DESTROY_REBEL_CITY_SUCCESS" = "Senat z zadowoleniem odnotowuje zniszczenie tej osady.";
+"Rome.Override.SMT_MISSION_GIVE_BACK_CITY_PROPOSAL" = "Senat prosi o zwrot tej osady.";
+"Rome.Override.SMT_MISSION_GIVE_BACK_CITY_EXPIRY" = "Senat nie wymaga już zwrotu tej osady.";
+"Rome.Override.SMT_MISSION_GIVE_BACK_CITY_FAILURE" = "Senat odnotowuje, że nie udało ci się zwrócić tej osady.";
+"Rome.Override.SMT_MISSION_GIVE_BACK_CITY_SUCCESS" = "Senat odnotowuje pomyślny zwrot osady.";
+"Rome.Override.SMT_MISSION_TAKE_CITY_TITLE" = "Zdobądź osadę";
+"Rome.Override.SMT_MISSION_TAKE_CITY_EXPIRY" = "Senat nie wymaga już zdobycia tej osady.";
+"Rome.Override.SMT_MISSION_TAKE_CITY_FAILURE" = "Senat z niezadowoleniem stwierdza, że nie udało ci się zdobyć tej osady.";
+"Rome.Override.SMT_MISSION_TAKE_CITY_SUCCESS" = "Senat z zadowoleniem odnotowuje zdobycie tej osady.";
+"Rome.Override.SMT_MISSION_RECAPTURE_EAGLE_PROPOSAL" = "Senat oczekuje, że zdobędziesz tę osadę i odzyskasz orły swoich legionów w imię honoru Rzymu.";
+"Rome.Override.SMT_MISSION_RECAPTURE_EAGLE_EXPIRY" = "Inni zdobyli już tę osadę. Twoje orły przepadły.";
+"Rome.Override.SMT_MISSION_RECAPTURE_EAGLE_FAILURE" = "Senat z wielkim niezadowoleniem stwierdza, że nie udało ci się odzyskać orłów swoich legionów.";
+"Rome.Override.SMT_MISSION_RECAPTURE_EAGLE_SUCCESS" = "Senat z zadowoleniem odnotowuje odzyskanie orłów twoich legionów.";
+"Rome.Override.SMT_MISSION_TARGET" = "Wybierz cel misji";
+"Rome.Override.SMT_MISSION_BLOCKADE_TITLE" = "Zablokuj port";
+"Rome.Override.SMT_MISSION_BLOCKADE_PROPOSAL" = "Senat prosi o wysłanie jednej z twoich flot, aby zablokowała ten port na jedną turę. Odetnie to część dochodów tej frakcji i zwiększy wywieraną na nią presję.";
+"Rome.Override.SMT_MISSION_BLOCKADE_EXPIRY" = "Misja blokady tego portu straciła znaczenie i została odwołana.";
+"Rome.Override.SMT_MISSION_BLOCKADE_FAILURE" = "Senat odnotowuje, że mimo jego prośby nie udało ci się zablokować portu. Wzmocniło to wroga ze szkodą dla Rzymu.";
+"Rome.Override.SMT_MISSION_BLOCKADE_SUCCESS" = "Senat odnotowuje, że port jest już objęty blokadą zgodnie z naszą prośbą.";
+"Rome.Override.SMT_ASS_BLOCKADE" = "Ich flota jest słaba, a porty łatwo zablokować! Nasze okręty powinny przeciąć ich szlaki handlowe i doprowadzić ich do ruiny. Bez pieniędzy nie utrzymają wojska, dzięki czemu podbijemy ich później bez wielkich strat.";
+"Rome.Override.SMT_ASS_MAKE_GIVE_CITY" = "Ten lud osłabł, więc sama dyplomacja może przynieść skutki. Miecz tylko wzmocniłby ich opór, za to perswazja może ich przekonać. Zaproponujmy, że weźmiemy ich osady pod naszą opiekę i zapewnimy im dobre rządy. Wyższość rzymskiej cywilizacji sprawi, że miejscowe obyczaje z czasem zanikną!";
+
+/* Misje Senatu dotyczące wojsk i posiłków */
+"Rome.Override.SMT_MISSION_ASSIST_FACTION_SUCCESS" = "Senat odnotowuje, że w wyniku jego rady nasi sojusznicy otrzymali posiłki w tym regionie.";
+"Rome.Override.SMT_MISSION_ASSIST_FACTION_TITLE" = "Wyślij posiłki sojusznikowi";
+"Rome.Override.SMT_MISSION_ATTACK_OUTLAW_FACTION_PROPOSAL" = "Tę frakcję wyjęto spod prawa. Senat prosi o jej zaatakowanie.";
+"Rome.Override.SMT_MISSION_ATTACK_OUTLAW_FACTION_TITLE" = "Zaatakuj frakcję wyjętą spod prawa";
+"Rome.Override.SMT_MISSION_BUILD_ARMY_TITLE" = "Wzmocnij siły w regionie";
+"Rome.Override.SMT_MISSION_LEAVE_REGION_SUCCESS" = "Senat odnotowuje, że zgodnie z jego zaleceniem armia opuściła cudzy teren. Pamiętaj, by uzyskać prawo przemarszu przed wkroczeniem z wojskiem do przyjaznego regionu.";
+"Rome.Override.SMT_MISSION_ATTACK_OUTLAW_FACTION_EXPIRY" = "Zawarto pokój. Senat nie wymaga już ataku na tę frakcję.";
+"Rome.Override.SMT_MISSION_ATTACK_OUTLAW_FACTION_FAILURE" = "Senat odnotowuje brak ataku na tę frakcję.";
+"Rome.Override.SMT_MISSION_ATTACK_OUTLAW_FACTION_SUCCESS" = "Senat z zadowoleniem odnotowuje atak na tę frakcję.";
+"Rome.Override.SMT_MISSION_HELP_PLAYER_TITLE" = "Pomoc Senatu";
+"Rome.Override.SMT_MISSION_HELP_PLAYER_PROPOSAL" = "Senat docenia twoje wysiłki dla imperium. Przyjmij tę nagrodę jako wyraz naszej wdzięczności.";
+"Rome.Override.SMT_MISSION_BUILD_ARMY_PROPOSAL" = "Senat uważa, że w tym regionie stacjonuje za mało wojsk i że jest on narażony na atak. Prosi o zwiększenie sił w regionie o co najmniej 4 oddziały w ciągu 18 miesięcy.";
+"Rome.Override.SMT_MISSION_BUILD_ARMY_EXPIRY" = "Utrata tego regionu to cios dla Rzymu. Szybsze działanie z twojej strony mogło temu zapobiec.";
+"Rome.Override.SMT_MISSION_BUILD_ARMY_FAILURE" = "Senat uważa lekceważenie jego rad za niebezpieczne. Jeżeli wskutek twoich zaniedbań stracisz ten region, możesz ponieść konsekwencje.";
+"Rome.Override.SMT_MISSION_BUILD_ARMY_SUCCESS" = "Senat odnotowuje, że zgodnie z jego radą do regionu trafiły posiłki. Oby to wystarczyło, by zażegnać zagrożenie.";
+"Rome.Override.SMT_MISSION_ASSIST_FACTION_PROPOSAL" = "Senat prosi o wysłanie do tego regionu armii złożonej z co najmniej 4 oddziałów i przekazanie jej pod dowództwo stacjonujących tam wojsk sojuszniczych.";
+"Rome.Override.SMT_MISSION_ASSIST_FACTION_EXPIRY" = "Utrata tego regionu to cios dla Rzymu. Szybsze działanie z twojej strony mogło temu zapobiec.";
+"Rome.Override.SMT_MISSION_ASSIST_FACTION_FAILURE" = "Senat uważa lekceważenie jego rad za niebezpieczne. Jeżeli wskutek twoich zaniedbań stracimy ten region, możesz ponieść konsekwencje.";
+"Rome.Override.SMT_MISSION_LEAVE_REGION_TITLE" = "Opuść region";
+"Rome.Override.SMT_MISSION_LEAVE_REGION_PROPOSAL" = "Senat żąda wycofania tej armii. Przebywa bez zezwolenia na ziemiach przyjaciela Rzymu. Jeśli zamierzasz tylko przejść przez jego ziemie, najpierw zawrzyj sojusz i uzyskaj prawo przemarszu. Jeżeli planujesz atak, natychmiast od niego odstąp.";
+"Rome.Override.SMT_MISSION_LEAVE_REGION_EXPIRY" = "Twoje jawne lekceważenie polityki Senatu jest niepokojące i niebezpieczne. Rzym liczy na współpracę wielkich rodów. Jeśli każdy ród będzie prowadził własną politykę zagraniczną, zapanuje chaos.";
+"Rome.Override.SMT_MISSION_LEAVE_REGION_FAILURE" = "Senat uważa lekceważenie jego rad za niebezpieczne. Prośba była niewielka, lecz zlekceważenie jej może mieć poważne konsekwencje.";
+"Rome.Override.SMT_MISSION_ASSIST_FACTION_EXPIRY_DESTROYED" = "Frakcja została zniszczona. Nie musisz już wysyłać jej posiłków.";
+"Rome.Override.SMT_MISSION_ATTACK_OUTLAW_FACTION_EXPIRY_DESTROYED" = "Wyjętych spod prawa pokonano. Nie musisz ich dłużej ścigać.";
+"Rome.Override.SMT_ASS_TRESPASS" = "Czas dobyć miecza i zatopić go we wnętrznościach wroga! Wróg nie zniesie wtargnięcia na swoje ziemie i sam stanie do walki. Wkrocz na jego ziemie i wywab go zza murów, za którymi tchórzliwie się chowa!";
+"Rome.Override.SMT_ASS_GIVE_SUPPORT" = "Nasi szlachetni i dzielni sojusznicy potrzebują pomocy wojskowej. Ich wrogowie są naszymi wrogami, a ich umocnienia osłaniają również Rzym. Możemy im pomóc, wysyłając wojska na ich ziemie do walki ze wspólnym wrogiem.";
+"Rome.Override.SMT_ASS_OUTLAW" = "Ci niegdyś szlachetni Rzymianie wyrzekli się cnoty, honoru i godności. Ich obecność hańbi nasze ziemie. Nie wolno dopuścić, by zatruwali serca i umysły prawdziwych Rzymian. Trzeba ich doszczętnie zniszczyć, wymazać wszelki ślad ich istnienia i raz na zawsze przekląć ich imiona!";
+
+/* Misje Senatu dotyczące losu zdobytych osad */
+"Rome.Override.SMT_MISSION_EXTERMINATE_CITY_TITLE" = "Wymorduj mieszkańców osady";
+"Rome.Override.SMT_MISSION_EXTERMINATE_CITY_PROPOSAL" = "Senat prosi o zdobycie tej osady i wymordowanie jej mieszkańców.";
+"Rome.Override.SMT_MISSION_EXTERMINATE_CITY_EXPIRY" = "Senat nie wymaga już zdobycia tej osady.";
+"Rome.Override.SMT_MISSION_EXTERMINATE_CITY_FAILURE" = "Senat z niezadowoleniem odnotowuje niepowodzenie misji.";
+"Rome.Override.SMT_MISSION_EXTERMINATE_CITY_SUCCESS" = "Senat jest zadowolony z pomyślnego wykonania misji.";
+"Rome.Override.SMT_MISSION_ENSLAVE_CITY_TITLE" = "Weź mieszkańców osady w niewolę";
+"Rome.Override.SMT_MISSION_ENSLAVE_CITY_PROPOSAL" = "Senat prosi o zdobycie tej osady i wzięcie jej mieszkańców w niewolę.";
+"Rome.Override.SMT_MISSION_ENSLAVE_CITY_EXPIRY" = "Senat nie wymaga już zdobycia tej osady.";
+"Rome.Override.SMT_MISSION_ENSLAVE_CITY_FAILURE" = "Senat z niezadowoleniem odnotowuje niepowodzenie misji.";
+"Rome.Override.SMT_MISSION_ENSLAVE_CITY_SUCCESS" = "Senat jest zadowolony z pomyślnego wykonania misji.";
+"Rome.Override.SMT_ASS_EXTERMINATE" = "Ta frakcja słabnie. Wojna odbiera jej ludowi ducha, a jej armie obraca wniwecz. Zdaniem Senatu ta frakcja zasługuje jedynie na śmierć! Wytnij ich w pień i wytęp to żmijowe plemię!";
+"Rome.Override.SMT_ASS_ENSLAVE" = "Wojna z tym ludem pokazała, że pod rzymskim nadzorem można z niego uczynić zdatnych niewolników. Nie żałuj rózgi ani miecza! Weź mieszkańców ich osad w niewolę, a poznają dobrodziejstwa rzymskiej cywilizacji.";
+
 /* Budynki administracji i obsługa osad */
 "Rome.Override.generic_repair" = "Napraw";
 "Rome.Override.generic_repair_desc" = "Napraw uszkodzenia budynku.";
