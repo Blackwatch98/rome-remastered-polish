@@ -5389,6 +5389,17 @@
 "Rome.Override.SMT_ASS_EXTERMINATE" = "Ta frakcja słabnie. Wojna odbiera jej ludowi ducha, a jej armie obraca wniwecz. Zdaniem Senatu ta frakcja zasługuje jedynie na śmierć! Wytnij ich w pień i wytęp to żmijowe plemię!";
 "Rome.Override.SMT_ASS_ENSLAVE" = "Wojna z tym ludem pokazała, że pod rzymskim nadzorem można z niego uczynić zdatnych niewolników. Nie żałuj rózgi ani miecza! Weź mieszkańców ich osad w niewolę, a poznają dobrodziejstwa rzymskiej cywilizacji.";
 
+/* Powiadomienia i cele misji Senatu */
+"Rome.Override.SMT_SHOW_MISSION_TARGET" = "Pokaż położenie celu misji";
+"Rome.Override.SMT_LOCATE_MISSION_TARGET" = "Zlokalizuj cel misji";
+"Rome.Override.senate_mission_issued" = "Senat zlecił misję";
+"Rome.Override.senate_mission_failed" = "Misja Senatu zakończona niepowodzeniem!";
+"Rome.Override.senate_office_gained" = "Objęto urząd senatorski";
+"Rome.Override.senate_office_lost" = "Utracono urząd senatorski";
+"Rome.Override.senate_election_results" = "Obsadzono urzędy senatorskie";
+"Rome.Override.senate_election_results_no_offices_gained" = "Nie przyznano żadnego urzędu senatorskiego";
+"Rome.Override.senate_congratulation_message" = "Triumf Rzymu";
+
 /* Budynki administracji i obsługa osad */
 "Rome.Override.generic_repair" = "Napraw";
 "Rome.Override.generic_repair_desc" = "Napraw uszkodzenia budynku.";
