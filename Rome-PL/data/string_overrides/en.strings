@@ -4760,6 +4760,36 @@
 "Rome.InGame.NewsTab_TooltipDescription" = "Nawiguj klawiszami:";
 "Rome.InGame.NewsTab_TooltipRightJShortcut" = "Strzałka w prawo, J";
 
+/* Rozstrzyganie starć na mapie kampanii */
+"Rome.Override.SMT_AUTORESOLVE" = "Rozstrzygnij bitwę automatycznie.";
+"Rome.InGame.PrebattleScroll_Ally" = "(Sojusznik)";
+"Rome.InGame.PrebattleScroll_Enemy" = "(Wróg)";
+"Rome.InGame.PrebattleScroll_Neutral" = "(Neutralny)";
+"Rome.Override.LNX.SMT_AUTORESOLVE" = "Rozstrzygnij bitwę automatycznie.";
+"Rome.Override.OSX.SMT_AUTORESOLVE" = "Rozstrzygnij bitwę automatycznie.";
+"Rome.Override.WIN.SMT_AUTORESOLVE" = "Rozstrzygnij bitwę automatycznie.";
+"Rome.Override.SMT_FIGHT_BATTLE" = "Rozegraj bitwę na mapie bitewnej.";
+"Rome.Override.SMT_WITHDRAW" = "Wycofaj się z bitwy.";
+"Rome.Override.SMT_REINFORCEMENTS" = "Posiłki:";
+"Rome.Override.ST_ATTACKER" = "Atakujący";
+"Rome.Override.ST_DEFENDER" = "Obrońca";
+"Rome.Override.UI_SELECT_REINFORCEMENTS" = "POSIŁKI";
+"Rome.InGame.Ambush" = "Zasadzka";
+"Rome.InGame.CampaignManual_ArmiesAttackingBody" = "Gdy zaatakujesz wrogą armię lub niebronioną osadę, pojawi się ekran przygotowania do bitwy. Zobaczysz tam zestawienie sił obu stron.\nMożesz rozegrać bitwę na mapie bitewnej, rozstrzygnąć ją automatycznie albo się wycofać. W bitwie na mapie dowodzisz oddziałami samodzielnie. Automatyczne rozstrzygnięcie daje natychmiastowy wynik bez twojego udziału.";
+"Rome.InGame.CampaignManual_SiegesHowToBesiegeBody" = "Oblężenie zaczyna się, gdy zaatakujesz osadę. Wokół oblężonych osad widać linię zaostrzonych pali.\nW panelu szczegółów oblężenia zobaczysz umocnienia osady, liczbę tur, przez które może się bronić, oraz dostępny sprzęt. Zazwyczaj przed szturmem trzeba zbudować sprzęt oblężniczy.\nDotknij sprzętu, aby dodać go do kolejki budowy. Budowa kosztuje punkty, których liczba zależy od pozostałych punktów ruchu generała oraz jego cech i świty.\nMożesz kontynuować oblężenie, odstąpić od niego i się wycofać lub ruszyć do szturmu.\nJeśli zaatakujesz, możesz rozstrzygnąć bitwę automatycznie albo rozegrać ją na mapie bitewnej. Na mapie musisz wedrzeć się do osady i zdobyć główny plac w ciągu 45 minut.";
+"Rome.InGame.LNX.FirstTime_Prebattle_Text" = "Panel zawiera szczegóły nadchodzącej bitwy. Pasek stosunku sił u góry ekranu wskazuje przewidywany wynik.\nNajedź kursorem na przyciski u dołu, aby zobaczyć dostępne opcje.\nGenerał z cechą pozwalającą walczyć w nocy może zaatakować po zmroku. Przydaje się to, gdy wróg i jego ewentualne posiłki nie mogą walczyć nocą. Podczas ataku nocnego generał otrzyma też premię do dowodzenia.";
+"Rome.InGame.OSX.FirstTime_Prebattle_Text" = "Panel zawiera szczegóły nadchodzącej bitwy. Pasek stosunku sił u góry ekranu wskazuje przewidywany wynik.\nNajedź kursorem na przyciski u dołu, aby zobaczyć dostępne opcje.\nGenerał z cechą pozwalającą walczyć w nocy może zaatakować po zmroku. Przydaje się to, gdy wróg i jego ewentualne posiłki nie mogą walczyć nocą. Podczas ataku nocnego generał otrzyma też premię do dowodzenia.";
+"Rome.InGame.WIN.FirstTime_Prebattle_Text" = "Panel zawiera szczegóły nadchodzącej bitwy. Pasek stosunku sił u góry ekranu wskazuje przewidywany wynik.\nNajedź kursorem na przyciski u dołu, aby zobaczyć dostępne opcje.\nGenerał z cechą pozwalającą walczyć w nocy może zaatakować po zmroku. Przydaje się to, gdy wróg i jego ewentualne posiłki nie mogą walczyć nocą. Podczas ataku nocnego generał otrzyma też premię do dowodzenia.";
+"Rome.InGame.FirstTime_Prebattle_Text" = "Na tym ekranie znajdziesz szczegóły nadchodzącej bitwy.\n\nDotknij portretu generała i przytrzymaj, aby dowiedzieć się więcej o jego armii. Przy niektórych generałach widać ikony stanu. Dotknij ikony i przytrzymaj, aby uzyskać szczegóły.\n\nPaski posiłków pokazują dostępne oddziały. Dotknij paska, aby wyświetlić szczegóły.";
+"Rome.InGame.FirstTime_Prebattle_Title" = "Przygotowanie do bitwy";
+"Rome.InGame.First_Time_Battle_Unit_Strength_Shown_Text1" = "Cienka zielona kreska na dole paska stosunku sił pokazuje, jaką część siły armii stanowią zaznaczone oddziały.";
+"Rome.InGame.header_autoresolve" = "Automatyczne rozstrzygnięcie";
+"Rome.Override.Help_UI_Panel_Prebattle_Advice_Text_01_Text1" = "O wyniku bitwy decyduje zarówno liczebność wojska, jak i skład oddziałów oraz umiejętności generała. Sprawdź stosunek sił i dostępne posiłki, zanim zaangażujesz oddziały. Przyciski u dołu ekranu pokazują dostępne działania. Dotknij i przytrzymaj przycisk, aby dowiedzieć się, do czego służy. W ten sam sposób możesz wyświetlić szczegóły obu armii i stosunku sił.";
+"Rome.Override.LNX.SMT_FIGHT_BATTLE" = "Rozegraj bitwę";
+"Rome.Override.OSX.SMT_FIGHT_BATTLE" = "Rozegraj bitwę";
+"Rome.Override.WIN.SMT_FIGHT_BATTLE" = "Rozegraj bitwę";
+"Rome.Override.UI_Panel_Prebattle_Advice_Text_01_Text1" = "O wyniku bitwy decyduje zarówno liczebność wojska, jak i skład oddziałów oraz umiejętności generała. Sprawdź pasek stosunku sił i dostępne posiłki, zanim zaangażujesz oddziały. Przyciski u dołu panelu pokazują dostępne działania. Najedź na nie kursorem, aby wyświetlić podpowiedzi.";
+
 /* Misje dyplomatyczne Senatu */
 "Rome.Override.SMT_MISSION_NEGOTIATE_EAGLE_RETURN_FAILURE" = "Senat stwierdza, że nie udało ci się wynegocjować zwrotu utraconego orła. To niepowodzenie pogłębia hańbę, jaką jego utrata okryła twój ród.";
 "Rome.Override.SMT_MISSION_NEGOTIATE_EAGLE_RETURN_TITLE" = "Wynegocjuj zwrot orła";
