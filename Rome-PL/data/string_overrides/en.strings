@@ -4790,6 +4790,66 @@
 "Rome.Override.WIN.SMT_FIGHT_BATTLE" = "Rozegraj bitwę";
 "Rome.Override.UI_Panel_Prebattle_Advice_Text_01_Text1" = "O wyniku bitwy decyduje zarówno liczebność wojska, jak i skład oddziałów oraz umiejętności generała. Sprawdź pasek stosunku sił i dostępne posiłki, zanim zaangażujesz oddziały. Przyciski u dołu panelu pokazują dostępne działania. Najedź na nie kursorem, aby wyświetlić podpowiedzi.";
 
+/* Okna dyplomacji i traktaty */
+"Rome.InGame.CampaignManual_DiplomatsDiplomacyScrollBody" = "Ekran dyplomacji otwiera się, gdy rozpoczynasz negocjacje z inną frakcją. Pokazuje wasze stosunki i obowiązujące traktaty oraz umożliwia zawieranie nowych porozumień.\nWybierz warunki z menu „Złóż ofertę” i „Wysuń żądanie”, aby dodać je do propozycji. Pojawią się w środkowym panelu. Dotknij warunku w tym panelu, aby go usunąć. Gdy propozycja będzie gotowa, wybierz przycisk z dłonią trzymającą zwój. Druga strona przyjmie warunki, odrzuci je lub przedstawi własną propozycję.\nJeśli otrzymasz propozycję, możesz ją przyjąć, odrzucić lub przedstawić własne warunki. Formułując odpowiedź, weź pod uwagę dotychczasowe warunki. Druga strona prawdopodobnie odrzuci zbyt duże zmiany.";
+"Rome.InGame.CancelEmbargo" = "Znieś embargo handlowe";
+"Rome.InGame.DiplomaticAttitude_Friendly" = "Przyjazne";
+"Rome.InGame.DiplomaticAttitude_Neutral" = "Neutralne";
+"Rome.InGame.DiplomaticAttitude_Unfriendly" = "Nieprzyjazne";
+"Rome.InGame.DiplomaticAttitude_VeryFriendly" = "Bardzo przyjazne";
+"Rome.InGame.DiplomaticAttitude_VeryUnfriendly" = "Bardzo nieprzyjazne";
+"Rome.InGame.Feral_Manual_Diplomacy" = "Dyplomacja";
+"Rome.InGame.LNX.FirstTime_DiplomacyConstructingCounterOffer_Phone_Text" = "Kliknij pozycje w menu ofert i żądań, aby dodać je do kontroferty. Kliknij przycisk z dłonią trzymającą zwój, aby ją złożyć.\nPamiętaj, że druga strona może odrzucić zbyt daleko idące zmiany.";
+"Rome.InGame.OSX.FirstTime_DiplomacyConstructingCounterOffer_Phone_Text" = "Kliknij pozycje w menu ofert i żądań, aby dodać je do kontroferty. Kliknij przycisk z dłonią trzymającą zwój, aby ją złożyć.\nPamiętaj, że druga strona może odrzucić zbyt daleko idące zmiany.";
+"Rome.InGame.WIN.FirstTime_DiplomacyConstructingCounterOffer_Phone_Text" = "Kliknij pozycje w menu ofert i żądań, aby dodać je do kontroferty. Kliknij przycisk z dłonią trzymającą zwój, aby ją złożyć.\nPamiętaj, że druga strona może odrzucić zbyt daleko idące zmiany.";
+"Rome.InGame.FirstTime_DiplomacyConstructingCounterOffer_Phone_Text" = "Dotknij pozycji w menu „Złóż ofertę” lub „Wysuń żądanie”, aby dodać ją do kontroferty. Aby usunąć warunek, dotknij go w środkowym panelu. Pamiętaj, że druga strona może odrzucić zbyt daleko idące zmiany.\n\nDotknij przycisku z dłonią trzymającą zwój, aby złożyć kontrofertę.";
+"Rome.InGame.FirstTime_DiplomacyConstructingCounterOffer_Tablet_Text" = "Wybierz warunki z menu „Złóż ofertę” i „Wysuń żądanie”. Pojawią się w środkowym panelu. Aby usunąć warunek, dotknij go w tym panelu. Przygotowując kontrofertę, uwzględnij otrzymane warunki. Druga strona prawdopodobnie odrzuci zbyt duże zmiany.\n\nDotknij przycisku z dłonią trzymającą zwój[1|page:campaign|sprite:74], aby złożyć kontrofertę.";
+"Rome.InGame.LNX.FirstTime_DiplomacyConstructingCounterOffer_Title" = "Składanie kontroferty";
+"Rome.InGame.OSX.FirstTime_DiplomacyConstructingCounterOffer_Title" = "Składanie kontroferty";
+"Rome.InGame.WIN.FirstTime_DiplomacyConstructingCounterOffer_Title" = "Składanie kontroferty";
+"Rome.InGame.FirstTime_DiplomacyConstructingCounterOffer_Title" = "Składanie kontroferty";
+"Rome.InGame.LNX.FirstTime_DiplomacyConstructingOffer_Phone_Text" = "Kliknij pozycje w menu ofert i żądań, aby dodać je do propozycji. Aby usunąć pozycję, kliknij ją na zwoju. Gdy propozycja będzie gotowa, kliknij przycisk z dłonią trzymającą zwój.\nKażdy chce ubić dobry interes, ale porozumienie wymaga zaufania. Unikaj wygórowanych żądań wobec nieznanych lub wrogich frakcji. Zwracaj uwagę na wskaźniki reputacji, stosunków i stosunku sił. ";
+"Rome.InGame.OSX.FirstTime_DiplomacyConstructingOffer_Phone_Text" = "Kliknij pozycje w menu ofert i żądań, aby dodać je do propozycji. Aby usunąć pozycję, kliknij ją na zwoju. Gdy propozycja będzie gotowa, kliknij przycisk z dłonią trzymającą zwój.\nKażdy chce ubić dobry interes, ale porozumienie wymaga zaufania. Unikaj wygórowanych żądań wobec nieznanych lub wrogich frakcji. Zwracaj uwagę na wskaźniki reputacji, stosunków i stosunku sił. ";
+"Rome.InGame.WIN.FirstTime_DiplomacyConstructingOffer_Phone_Text" = "Kliknij pozycje w menu ofert i żądań, aby dodać je do propozycji. Aby usunąć pozycję, kliknij ją na zwoju. Gdy propozycja będzie gotowa, kliknij przycisk z dłonią trzymającą zwój.\nKażdy chce ubić dobry interes, ale porozumienie wymaga zaufania. Unikaj wygórowanych żądań wobec nieznanych lub wrogich frakcji. Zwracaj uwagę na wskaźniki reputacji, stosunków i stosunku sił. ";
+"Rome.InGame.FirstTime_DiplomacyConstructingOffer_Phone_Text" = "Dotknij pozycji w menu „Złóż ofertę” lub „Wysuń żądanie”, aby dodać ją do propozycji. Aby usunąć warunek, dotknij go w środkowym panelu. Dotknij przycisku z dłonią trzymającą zwój, aby złożyć ofertę.\n\nKażdy chce ubić dobry interes, ale porozumienie wymaga zaufania. Unikaj wygórowanych żądań wobec nieznanych lub wrogich frakcji.";
+"Rome.InGame.FirstTime_DiplomacyConstructingOffer_Tablet_Text" = "Dotknij pozycji w menu „Złóż ofertę” lub „Wysuń żądanie”, aby dodać ją do propozycji. Pojawi się w środkowym panelu. Aby usunąć warunek, dotknij go w tym panelu. Dotknij przycisku z dłonią trzymającą zwój[1|page:campaign|sprite:74], aby złożyć propozycję.\n\nKażda frakcja chce uzyskać jak najlepsze warunki, a porozumienie wymaga wzajemnego zaufania. Unikaj wygórowanych żądań wobec nieznanych lub wrogich frakcji.";
+"Rome.InGame.FirstTime_DiplomacyOpponentCounterOffer_Text" = "Kontroferta oznacza, że druga strona jest skłonna negocjować.";
+"Rome.InGame.FirstTime_DiplomacyOpponentCounterOffer_Title" = "Otrzymanie kontroferty";
+"Rome.InGame.FirstTime_DiplomacyOpponentOffer_Text" = "Otrzymaną propozycję możesz przyjąć, odrzucić lub odpowiedzieć na nią kontrofertą.";
+"Rome.InGame.FirstTime_DiplomacyOpponentOffer_Title" = "Otrzymanie oferty";
+"Rome.InGame.First_Time_Diplomacy_Embargo_Text1" = "Obłóż inną frakcję embargiem handlowym, aby osłabić jej gospodarkę bez wypowiadania wojny. Embargo wstrzyma cały handel między waszymi osadami. Druga frakcja może uznać to za prowokację.";
+"Rome.InGame.Negotiation" = "Negocjacje";
+"Rome.InGame.Protectorate" = "Protektorat";
+"Rome.InGame.ResourceMissionPanel_TradeRightsEmbargoed" = "Objęto embargiem";
+"Rome.Override.Help_UI_Panel_Diplomacy_Early_Advice_Text_01_Text1" = "Kliknij lewym przyciskiem myszy pozycje na listach ofert i żądań, aby dodać je do propozycji. Kliknij pozycję w propozycji, aby ją usunąć. Druga strona prawdopodobnie przyjmie wyważoną lub bardzo hojną propozycję.";
+"Rome.Override.UI_Panel_Diplomacy_Early_Advice_Text_01_Text1" = "Kliknij lewym przyciskiem myszy pozycje na listach ofert i żądań, aby dodać je do propozycji. Kliknij pozycję w propozycji, aby ją usunąć. Druga strona prawdopodobnie przyjmie wyważoną lub bardzo hojną propozycję.";
+"Rome.Override.Learn_Diplomacy_Text_01_Text1" = "Gdy dyplomaci wroga płaszczą się przed tobą i nie idą na żadne ustępstwa, szykują się do ataku.";
+"Rome.Override.Make_Best_Of_Alliance_Text_01_Text1" = "Jeśli zarówno ty, jak i twoi sojusznicy graniczycie z wrogiem, wyślij dyplomatę, aby nakłonił ich do wspólnego ataku.";
+"Rome.Override.UI_Panel_Diplomacy_Early_Advice_Alternative_Text_01_Text1" = "Kliknij lewym przyciskiem myszy pozycje na listach ofert i żądań, aby dodać je do propozycji. Kliknij pozycję w propozycji, aby ją usunąć. Druga strona prawdopodobnie przyjmie wyważoną lub bardzo hojną propozycję. Szczegóły obowiązujących traktatów znajdziesz po prawej stronie ekranu. Łapówkę oferujesz osobie prowadzącej negocjacje. Trafia ona do tej osoby niezależnie od tego, jaką frakcję reprezentuje.";
+"Rome.Override.UI_Panel_Diplomatic_Standing_Early_Advice_Basics_Text_01_Text1" = "Na tym ekranie szybko sprawdzisz stosunki dyplomatyczne między wszystkimi frakcjami. Korzystaj z niego przy podejmowaniu decyzji o zawarciu lub zerwaniu sojuszu.";
+
+/* Ostrzeżenia i powiadomienia dyplomatyczne */
+"Rome.InGame.Alliance_broken_filter" = "Dyplomacja: zerwano sojusz";
+"Rome.InGame.Alliance_declared_filter" = "Dyplomacja: zawarto sojusz";
+"Rome.InGame.Ally_declared_alliance_with_enemy_filter" = "Dyplomacja: sojusznik sprzymierzył się z wrogiem";
+"Rome.InGame.CannotAbandonSettlement_ProtectorateAgreement" = "Frakcja pozostająca pod protektoratem nie może przekształcić się w hordę";
+"Rome.InGame.Ceasefire_declared_filter" = "Dyplomacja: zawieszenie broni";
+"Rome.InGame.Peacy_treaty_signed_filter" = "Dyplomacja: traktat pokojowy";
+"Rome.InGame.Protectorate_established_filter" = "Frakcja: nowy protektorat";
+"Rome.Override.alliance_declared_body_egyptian" = "Te dwie frakcje wykazały się mądrością godną samego wielkiego faraona i zawarły sojusz.";
+"Rome.Override.ceasefire_declared_body_eastern" = "Te frakcje zawarły rozejm. To chwila kruchego spokoju, w której zdążą jedynie pogrzebać poległych.";
+"Rome.Override.ceasefire_declared_body_hun" = "Te dwa ludy zaprzestały walk. Być może jeden z nich wykorzysta przerwę, by zebrać nowe wojska i uderzyć na obozy wroga!";
+"Rome.Override.peacy_treaty_signed_body_eastern" = "Te dwa ludy zawarły traktat pokojowy i odłożyły miecze. Być może na zawsze, a być może do czasu, gdy konieczność zmusi je znów po nie sięgnąć.";
+"Rome.Override.protectorate_established_body_eastern" = "Ten lud pojął, że jego marzenia o imperium dobiegły końca. Aby przetrwać, musi zdać się na cudzą ochronę.";
+"Rome.Override.protectorate_established_body_greek" = "Ten lud porzucił wszelkie pozory wolności i niezależności, po czym ugiął kark przed potężniejszym państwem i uznał jego zwierzchnictwo!";
+"Rome.Override.SMT_ATTACKING_THIS_CHARACTER_WILL_BREAK_ALLIANCE" = "Łączy cię sojusz z frakcją tej postaci. Atak zerwie sojusz i rozpocznie wojnę. Czy chcesz zaatakować?";
+"Rome.Override.SMT_ATTACKING_THIS_SETTLEMENT_WILL_BREAK_ALLIANCE" = "Łączy cię sojusz z frakcją władającą tą osadą. Atak zerwie sojusz i rozpocznie wojnę. Czy chcesz zaatakować?";
+"Rome.Override.SMT_ATTACKING_THIS_FORT_WILL_BREAK_ALLIANCE" = "Łączy cię sojusz z frakcją władającą tym fortem. Atak zerwie sojusz i rozpocznie wojnę. Czy chcesz zaatakować?";
+"Rome.Override.SMT_ATTACKING_THIS_PORT_WILL_BREAK_ALLIANCE" = "Łączy cię sojusz z frakcją władającą tym portem. Atak zerwie sojusz i rozpocznie wojnę. Czy chcesz zaatakować?";
+"Rome.Override.SMT_ATTACKING_THIS_ARMY_WILL_BREAK_ALLIANCE" = "Łączy cię sojusz z frakcją, do której należy ta armia. Atak zerwie sojusz i rozpocznie wojnę. Czy chcesz zaatakować?";
+"Rome.Override.SMT_ATTACKING_THIS_NAVY_WILL_BREAK_ALLIANCE" = "Łączy cię sojusz z frakcją, do której należy ta flota. Atak zerwie sojusz i rozpocznie wojnę. Czy chcesz zaatakować?";
+"Rome.Override.protectorate_established" = "Ustanowiono protektorat";
+
 /* Misje dyplomatyczne Senatu */
 "Rome.Override.SMT_MISSION_NEGOTIATE_EAGLE_RETURN_FAILURE" = "Senat stwierdza, że nie udało ci się wynegocjować zwrotu utraconego orła. To niepowodzenie pogłębia hańbę, jaką jego utrata okryła twój ród.";
 "Rome.Override.SMT_MISSION_NEGOTIATE_EAGLE_RETURN_TITLE" = "Wynegocjuj zwrot orła";
