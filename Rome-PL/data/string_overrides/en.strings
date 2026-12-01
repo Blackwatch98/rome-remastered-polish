@@ -5263,6 +5263,49 @@
 "Rome.Override.SMT_ASS_TRADE_AGREEMENT" = "Powinniśmy dojść do porozumienia z tą frakcją. Najlepiej zacząć od handlu. Gdy przywykną do kontaktów z cywilizowanymi Rzymianami, zacieśnimy więzi i zaprowadzimy na ich ziemiach rzymski porządek.";
 "Rome.Override.SMT_ASS_GIVE_CASH" = "Nasi szlachetni sojusznicy znaleźli się w trudnej sytuacji i potrzebują pomocy finansowej. Ofiarujmy im pieniądze, by zachować ich przychylność.";
 
+/* Nagrody Senatu */
+"Rome.Override.SMT_REWARD_MAJOR_EXOTIC_UNIT_DESCRIPTION" = "W nagrodę otrzymasz silny oddział spoza swojej frakcji";
+"Rome.Override.SMT_REWARD_TWO_MINOR_EXOTIC_UNITS_DESCRIPTION" = "W nagrodę otrzymasz dwa słabsze oddziały spoza swojej frakcji";
+"Rome.Override.SMT_REWARD_TWO_BEST_BUILDABLE_UNITS_DESCRIPTION" = "W nagrodę otrzymasz dwa spośród najlepszych oddziałów, jakie możesz rekrutować";
+"Rome.Override.SMT_REWARD_ONE_BEST_BUILDABLE_UNIT_DESCRIPTION" = "W nagrodę otrzymasz jeden z najlepszych oddziałów, jakie możesz rekrutować";
+"Rome.Override.SMT_REWARD_ONE_MINOR_EXOTIC_UNIT_DESCRIPTION" = "W nagrodę otrzymasz jeden słabszy oddział spoza swojej frakcji";
+"Rome.Override.SMT_REWARD_ONE_BUILDABLE_UNIT_DESCRIPTION" = "W nagrodę otrzymasz jeden z oddziałów, jakie możesz rekrutować";
+"Rome.Override.SMT_REWARD_CANNOT_BUILD_A_UNIT" = "Nie możesz otrzymać nagrody, ponieważ nie możesz rekrutować żadnych oddziałów";
+"Rome.Override.SMT_REWARD_UNIT_AT_YOUR_CAPITAL" = "Oddział przyznany w nagrodę znajduje się w twojej stolicy:\n";
+"Rome.Override.SMT_REWARD_SENATE_GRATITUDE_DESCRIPTION" = "Zyskasz wdzięczność Senatu";
+"Rome.Override.SMT_REWARD_SENATE_GRATITUDE" = "Senat dostrzegł twoje wysiłki na rzecz Rzymu i jest ci wielce wdzięczny";
+"Rome.Override.SMT_REWARD_THROW_GAMES_DESCRIPTION" = "Na koszt Senatu zostaną urządzone igrzyska ku twojej czci";
+"Rome.Override.SMT_REWARD_MAJOR_REWARD_DESCRIPTION" = "Otrzymasz wyjątkowo hojną nagrodę";
+"Rome.Override.SMT_REWARD_MODERATE_REWARD_DESCRIPTION" = "Otrzymasz hojną nagrodę";
+"Rome.Override.SMT_REWARD_MINOR_REWARD_DESCRIPTION" = "Otrzymasz nagrodę";
+"Rome.Override.SMT_REWARD_MONEY" = "Otrzymujesz w darze %d denarów";
+"Rome.Override.SMT_REWARD_PROMISE_OF_APPOINTMENT_DESCRIPTION" = "Zyskasz pierwszeństwo przy obsadzaniu urzędu";
+"Rome.Override.SMT_REWARD_PROMISE_OF_APPOINTMENT" = "Senat weźmie w pierwszej kolejności pod uwagę kandydatów z twojej frakcji przy obsadzaniu urzędu senatorskiego";
+"Rome.Override.SMT_REWARD_UNITS_AT_YOUR_CAPITAL" = "Oddziały przyznane w nagrodę znajdują się w twojej stolicy:\n";
+"Rome.Override.SMT_REWARD_ONE_TRIARII_DESCRIPTION" = "W nagrodę otrzymasz oddział triariów";
+"Rome.Override.SMT_REWARD_TWO_TRIARII_DESCRIPTION" = "W nagrodę otrzymasz dwa oddziały triariów";
+
+/* Kary i dochodzenia Senatu */
+"Rome.Override.SMT_PENALTY_CENSOR_INVESTIGATES_FAMILY" = "Po dochodzeniu cenzora w sprawie twojego rodu jeden z jego członków odebrał sobie życie. Poniżej podano jego imię. Senat składa ci szczere kondolencje.";
+"Rome.Override.SMT_PENALTY_OUTLAW_DESCRIPTION" = "Twoja frakcja zostanie wyjęta spod prawa.";
+"Rome.Override.SMT_PENALTY_OUTLAW" = "Senat wypowiada twojej frakcji wojnę i wyjmuje ją spod prawa.";
+"Rome.Override.SMT_PENALTY_CENSOR_INVESTIGATES_FAMILY_DESCRIPTION" = "Cenzor przeprowadzi dochodzenie w sprawie twojego rodu";
+"Rome.Override.SMT_PENALTY_QUAESTOR_INVESTIGATES_FOR_CORRUPTION_DESCRIPTION" = "Kwestor zbada zarzuty korupcji wobec twojej frakcji";
+"Rome.Override.SMT_PENALTY_QUAESTOR_INVESTIGATES_FOR_CORRUPTION" = "Po dochodzeniu kwestora w sprawie korupcji twoja frakcja otrzymuje grzywnę w wysokości %d denarów";
+"Rome.Override.SMT_PENALTY_CENSOR_INVESTIGATES_FACTION_DESCRIPTION" = "Cenzor przeprowadzi dochodzenie w sprawie twojej frakcji";
+"Rome.Override.SMT_PENALTY_CENSOR_INVESTIGATES_FACTION" = "Po dochodzeniu cenzora w sprawie twojej frakcji %S odebrał sobie życie";
+"Rome.Override.SMT_PENALTY_QUAESTOR_INVESTIGATES_FOR_FINANCIAL_IRREGULARITIES_DESCRIPTION" = "Kwestor zbada nieprawidłowości w finansach twojej frakcji";
+"Rome.Override.SMT_PENALTY_QUAESTOR_INVESTIGATES_FOR_FINANCIAL_IRREGULARITIES" = "Po dochodzeniu kwestora w sprawie nieprawidłowości finansowych twoja frakcja otrzymuje grzywnę w wysokości %d denarów";
+"Rome.Override.SMT_PENALTY_QUAESTOR_INVESTIGATES_FOR_ACCOUNTING_IRREGULARITIES_DESCRIPTION" = "Kwestor zbada nieprawidłowości w księgach rachunkowych twojej frakcji";
+"Rome.Override.SMT_PENALTY_QUAESTOR_INVESTIGATES_FOR_ACCOUNTING_IRREGULARITIES" = "Po dochodzeniu kwestora w sprawie nieprawidłowości w księgach rachunkowych twoja frakcja otrzymuje grzywnę w wysokości %d denarów";
+"Rome.Override.SMT_PENALTY_SENATE_DISPLEASURE_DESCRIPTION" = "Narazisz się na niezadowolenie Senatu";
+"Rome.Override.SMT_PENALTY_SECRET_INFORMATION_EXPOSURE_DESCRIPTION" = "Twój sekret wyjdzie na jaw";
+"Rome.Override.SMT_PENALTY_SECRET_INFORMATION_EXPOSURE" = "Rzymscy plotkarze będą sobie przekazywać wieści o twoich haniebnych i odrażających praktykach.";
+"Rome.Override.SMT_PENALTY_OFFICES_WITHELD_DESCRIPTION" = "Przez cztery lata Senat nie będzie brał pod uwagę kandydatów z twojej frakcji przy obsadzaniu urzędów";
+"Rome.Override.SMT_PENALTY_OFFICES_WITHELD" = "Senat zapewne przez jakiś czas nie weźmie pod uwagę kandydatów z twojej frakcji przy obsadzaniu urzędów";
+"Rome.Override.SMT_PENALTY_CENSOR_IS_PLAYER_FACTION" = "Masz przyjaciół na wysokich stanowiskach. Wygląda na to, że cenzor jest jednym z nich. Twój ród i przyjaciele uchodzą za wzorowych obywateli.";
+"Rome.Override.SMT_PENALTY_QUAESTOR_IS_PLAYER_FACTION" = "Masz przyjaciół na wysokich stanowiskach. Wygląda na to, że kwestor jest jednym z nich. Twoje finanse najwyraźniej są w porządku.";
+
 /* Poselstwa i żądania Senatu */
 "Rome.Override.SMT_MISSION_SEND_EMISSARY_TITLE" = "Wyślij posła";
 "Rome.Override.SMT_MISSION_SEND_EMISSARY_PROPOSAL" = "Senat prosi o wysłanie posła do tej frakcji.";
