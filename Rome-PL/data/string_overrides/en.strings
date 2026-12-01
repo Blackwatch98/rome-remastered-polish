@@ -5306,6 +5306,56 @@
 "Rome.Override.SMT_PENALTY_CENSOR_IS_PLAYER_FACTION" = "Masz przyjaciół na wysokich stanowiskach. Wygląda na to, że cenzor jest jednym z nich. Twój ród i przyjaciele uchodzą za wzorowych obywateli.";
 "Rome.Override.SMT_PENALTY_QUAESTOR_IS_PLAYER_FACTION" = "Masz przyjaciół na wysokich stanowiskach. Wygląda na to, że kwestor jest jednym z nich. Twoje finanse najwyraźniej są w porządku.";
 
+/* Misje Senatu dotyczące wojny i pokoju */
+"Rome.Override.SMT_ASS_ATTACK" = "Rzym może włączyć ten lud do imperium, zajmując jego miasta i zastępując jego odrażające obyczaje rzymską kulturą. Gdy przyniesiemy im naszych bogów, prawa i sprawiedliwe rządy, ich miasta staną się wzorem wielkiej rzymskiej cywilizacji.";
+"Rome.Override.SMT_ASS_BORDER_BUILDUP" = "Wojna jest blisko. Czas dobyć miecza i poprowadzić nasze armie ku granicy, by stawić czoła temu ludowi.";
+"Rome.Override.SMT_ASS_MAKE_PEACE_AT_ANY_COST" = "Musimy uporządkować stosunki z tym ludem. Zawrzyjmy pokój, zanim stosunki pogorszą się jeszcze bardziej. Cena jest bez znaczenia.";
+"Rome.Override.SMT_MISSION_CEASE_HOSTILITIES_TITLE" = "Zaprzestań walk";
+"Rome.Override.SMT_MISSION_DECLARE_WAR_PROPOSAL" = "Ta frakcja jest wrogiem Rzymu. Senat żąda wypowiedzenia jej wojny.";
+"Rome.Override.SMT_MISSION_PEACE_TALKS_PROPOSAL" = "Senat prosi o wysłanie dyplomaty do tej frakcji i podjęcie próby poprawy stosunków. Na początek wystarczy wysłać dyplomatę i doprowadzić do przyjęcia dowolnej oferty.";
+"Rome.Override.SMT_MISSION_PROVOKE_ATTACK_PROPOSAL" = "Senat prosi o wysłanie dyplomaty do tej frakcji, by spróbował sprowokować ją do ataku na nas. Rzym chce wojny, ale nie chce uchodzić za napastnika.";
+"Rome.Override.SMT_MISSION_CEASE_HOSTILITIES_PROPOSAL" = "Senat prosi o zaprzestanie walk z tą frakcją.";
+"Rome.Override.SMT_MISSION_CEASE_HOSTILITIES_EXPIRY" = "Senat nie wymaga już zaprzestania walk z tą frakcją.";
+"Rome.Override.SMT_MISSION_CEASE_HOSTILITIES_FAILURE" = "Senat z niezadowoleniem stwierdza, że walki z tą frakcją wciąż trwają.";
+"Rome.Override.SMT_MISSION_CEASE_HOSTILITIES_SUCCESS" = "Senat z zadowoleniem odnotowuje zakończenie walk z tą frakcją.";
+"Rome.Override.SMT_MISSION_DECLARE_WAR_TITLE" = "Wypowiedz wojnę";
+"Rome.Override.SMT_MISSION_DECLARE_WAR_EXPIRY" = "Senat nie wymaga już dalszego prowadzenia wojny przeciwko tej frakcji.";
+"Rome.Override.SMT_MISSION_DECLARE_WAR_DECLINED" = "Senat jest oburzony, że wojna z naszym wrogiem nie została wypowiedziana.";
+"Rome.Override.SMT_MISSION_DECLARE_WAR_FAILURE" = "Senat jest oburzony, że działania wojenne zostały przerwane.";
+"Rome.Override.SMT_MISSION_DECLARE_WAR_SUCCESS" = "Senat dziękuje ci za wkład w działania wojenne.";
+"Rome.Override.SMT_MISSION_PROVOKE_ATTACK_TITLE" = "Sprowokuj atak";
+"Rome.Override.SMT_MISSION_PROVOKE_ATTACK_EXPIRY" = "Misja straciła znaczenie i została odwołana.";
+"Rome.Override.SMT_MISSION_PROVOKE_ATTACK_FAILURE" = "Senat odnotowuje, że próba sprowokowania ataku się nie powiodła, lecz dziękuje za podjęte wysiłki.";
+"Rome.Override.SMT_MISSION_PROVOKE_ATTACK_SUCCESS" = "Senat dziękuje za doprowadzenie do tego, że to druga strona rozpoczęła wojnę.";
+"Rome.Override.SMT_MISSION_PEACE_TALKS_TITLE" = "Rokowania pokojowe";
+"Rome.Override.SMT_MISSION_PEACE_TALKS_EXPIRY" = "Misja straciła znaczenie i została odwołana.";
+"Rome.Override.SMT_MISSION_PEACE_TALKS_FAILURE" = "Senat odnotowuje, że nie udało ci się nawiązać stosunków dyplomatycznych z tą frakcją.";
+"Rome.Override.SMT_MISSION_PEACE_TALKS_SUCCESS" = "Senat dziękuje za wysiłki na rzecz poprawy stosunków z tą frakcją.";
+"Rome.Override.SMT_MISSION_PEACE_TALKS_EXPIRY_DESTROYED" = "Frakcja została zniszczona. Misja straciła znaczenie.";
+"Rome.Override.SMT_MISSION_CEASE_HOSTILITIES_EXPIRY_DESTROYED" = "Nasi przyjaciele zostali pokonani. Nie trzeba już wykonywać tej misji.";
+"Rome.Override.SMT_MISSION_DECLARE_WAR_EXPIRY_DESTROYED" = "Nasi wrogowie zostali pokonani. Misja straciła znaczenie.";
+"Rome.Override.SMT_ASS_WORK_TOWARDS_PEACE" = "Walki z tą frakcją nie przebiegają po naszej myśli. Dalsza wojna może osłabić naszą pozycję w innych prowincjach. Senat po namyśle zaleca powstrzymanie ich zapędów na drodze dyplomatycznej. Później możemy wznowić wojnę i uderzyć z zaskoczenia.";
+"Rome.Override.SMT_ASS_MAKE_ATTACK" = "Dla wszystkich musi być jasne, że w wojnie z tym ludem to Rzym jest stroną pokrzywdzoną. Prowokacja jest narzędziem polityki. Pora na „przypadkowe” wkroczenia na ich ziemie i pogardliwe traktowanie przy rokowaniach. Obrócimy ich gniew na naszą korzyść.";
+
+/* Działania tajne i niepokoje w osadach */
+"Rome.Override.SMT_ASS_COVERT_OPS_INCITE" = "W osadach tego ludu łatwo o bunt. Gdy wyślemy do nich szpiegów, by wzniecili niepokoje, zajęcie osad będzie prostsze i mniej kosztowne. Mieszkańcy sami uwolnią się od złych panów, a potem poznają dobrodziejstwa rzymskiej cywilizacji.";
+"Rome.Override.SMT_MISSION_ASSASSINATION_EXPIRY_HIDING" = "Cel zamachu się ukrył. Misja stała się zbędna.";
+"Rome.Override.SMT_MISSION_ASSASSINATION_PROPOSAL" = "Senat uważa, że świat będzie o wiele lepszy bez tego człowieka. Zabij go.";
+"Rome.Override.SMT_MISSION_INFILTRATE" = "Misja infiltracji";
+"Rome.Override.SMT_MISSION_BRIBE" = "Misja przekupstwa";
+"Rome.Override.SMT_MISSION_SPYING" = "Misja szpiegowska";
+"Rome.Override.SMT_MISSION_ASSASSINATION_EXPIRY_NOW_AN_ALLY" = "Cel zamachu został przyjacielem Rzymu. Misja stała się zbędna.";
+"Rome.Override.SMT_MISSION_ASSASSINATION_EXPIRY_OTHER_MEANS" = "Cel zamachu w międzyczasie zmarł. Misja stała się zbędna.";
+"Rome.Override.SMT_MISSION_ASSASSINATION_EXPIRY_IN_BATTLE" = "Misja stała się zbędna. Senat oczekiwał dyskretnego zamachu. Śmierć na polu bitwy odbiła się zbyt szerokim echem.";
+"Rome.Override.SMT_MISSION_ASSASSINATION_SUCCESS" = "Senat z zadowoleniem odnotowuje udany zamach.";
+"Rome.Override.SMT_MISSION_ASSASSINATION_FAILURE" = "Senat z niezadowoleniem stwierdza, że zamach na tę postać się nie powiódł.";
+"Rome.Override.SMT_MISSION_INCITE_UNREST_TITLE" = "Wznieć niepokoje";
+"Rome.Override.SMT_MISSION_INCITE_UNREST_PROPOSAL" = "Senat dostrzega okazję, by zaszkodzić wrogowi Rzymu, wzniecając niepokoje w tej osadzie. Wyślij szpiega, by spróbował wywołać bunt.";
+"Rome.Override.SMT_MISSION_INCITE_UNREST_EXPIRY" = "Bieg wydarzeń sprawił, że wzniecanie buntu w tej osadzie straciło znaczenie. Misję odwołano.";
+"Rome.Override.SMT_MISSION_INCITE_UNREST_FAILURE" = "Senat czekał na zapowiadany bunt w tej osadzie, ale do niego nie doszło. Senat uznaje to za twoje niepowodzenie.";
+"Rome.Override.SMT_MISSION_INCITE_UNREST_SUCCESS" = "Bunt w tej osadzie to znakomita wiadomość. Zawdzięczamy go twoim zakulisowym działaniom.";
+"Rome.Override.SMT_ASS_COVERT_OPS_ASS" = "Przed wybuchem wojny należy osłabić ten lud, być może wykrwawić go do cna. Trzeba pilnie pozbyć się jego dowódców i sabotować umocnienia oraz budynki wojskowe. Zanim wyślemy oddziały do walki, powinniśmy prowadzić już działania przeciwko temu ludowi.";
+
 /* Poselstwa i żądania Senatu */
 "Rome.Override.SMT_MISSION_SEND_EMISSARY_TITLE" = "Wyślij posła";
 "Rome.Override.SMT_MISSION_SEND_EMISSARY_PROPOSAL" = "Senat prosi o wysłanie posła do tej frakcji.";
