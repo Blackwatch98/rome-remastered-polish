@@ -4721,6 +4721,45 @@
 "Rome.InGame.CampaignUI_MissionAssigned" = "Przydzielono misję";
 "Rome.InGame.CampaignUI_NoMissionAssigned" = "Brak przydzielonej misji";
 
+/* Raporty i alerty */
+"Rome.InGame.NewsDeleteAll" = "Usuń wszystkie wiadomości";
+"Rome.InGame.NewsDeleteAllMessagesTooltip" = "Usuń wszystkie wiadomości.";
+"Rome.InGame.NewsDeleteMessageTooltip" = "Usuń wiadomość.";
+"Rome.InGame.NewsDeleteThisMessage" = "Usuń wiadomość";
+"Rome.InGame.NewsFilters_BattleTitle" = "Bitwa";
+"Rome.InGame.NewsFilters_CharacterTitle" = "Postać";
+"Rome.InGame.NewsFilters_DiplomacyTitle" = "Dyplomacja";
+"Rome.InGame.NewsFilters_DisasterTitle" = "Klęska żywiołowa";
+"Rome.InGame.NewsFilters_MiscellaneousTitle" = "Różne";
+"Rome.InGame.NewsFilters_SenateTitle" = "Senat";
+"Rome.InGame.NewsFilters_SettlementTitle" = "Osada";
+"Rome.InGame.NewsFilterTooltip" = "Filtry";
+"Rome.InGame.NewsFilterTooltipDescription" = "Wybierz rodzaje wiadomości, które chcesz otrzymywać.";
+"Rome.InGame.NewsFilter_OpenAlertsOnEndTurn" = "Otwieraj alerty pod koniec tury";
+"Rome.InGame.NewsNextMessageTooltip" = "Następna wiadomość";
+"Rome.InGame.NewsPanel_Accepted" = "Przyjęto";
+"Rome.InGame.NewsPanel_Declined" = "Odrzucono";
+"Rome.InGame.NewsPanel_FactionDestroyed_Title" = "Frakcja zniszczona";
+"Rome.InGame.NewsPanel_FactionLeaderDied" = "Przywódca frakcji nie żyje";
+"Rome.InGame.NewsPanel_IdleResourcesTitle" = "Raport o bezczynnych siłach";
+"Rome.InGame.NewsPanel_InactiveArmy" = "Bezczynna armia";
+"Rome.InGame.NewsPanel_InactiveDiplomat" = "Bezczynny dyplomata";
+"Rome.InGame.NewsPanel_InactiveFleet" = "Bezczynna flota";
+"Rome.InGame.NewsPanel_LandRoute" = "Szlak lądowy";
+"Rome.InGame.NewsPanel_NetIncome" = "Dochód netto za turę %d:";
+"Rome.InGame.NewsPanel_Next" = "Dalej";
+"Rome.InGame.NewsPanel_NoAlerts" = "Brak alertów";
+"Rome.InGame.NewsPanel_NoMessages" = "Brak wiadomości";
+"Rome.InGame.NewsPanel_NoNews" = "Brak aktualności";
+"Rome.InGame.NewsPanel_NoReports" = "Brak raportów";
+"Rome.InGame.NewsPanel_SeaRoute" = "Szlak morski";
+"Rome.InGame.NewsPanel_SettlementBesiegedBy" = "Osadę oblega:";
+"Rome.InGame.NewsPanel_TeamChatTabTooltip" = "Rozmawiaj tylko z graczami z twojej drużyny.";
+"Rome.InGame.NewsPanel_TeamChatTitle" = "Czat drużynowy";
+"Rome.InGame.NewsPanel_TurnsRemaining" = "Pozostałe tury:";
+"Rome.InGame.NewsTab_TooltipDescription" = "Nawiguj klawiszami:";
+"Rome.InGame.NewsTab_TooltipRightJShortcut" = "Strzałka w prawo, J";
+
 /* Misje dyplomatyczne Senatu */
 "Rome.Override.SMT_MISSION_NEGOTIATE_EAGLE_RETURN_FAILURE" = "Senat stwierdza, że nie udało ci się wynegocjować zwrotu utraconego orła. To niepowodzenie pogłębia hańbę, jaką jego utrata okryła twój ród.";
 "Rome.Override.SMT_MISSION_NEGOTIATE_EAGLE_RETURN_TITLE" = "Wynegocjuj zwrot orła";
