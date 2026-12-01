@@ -5225,6 +5225,63 @@
 "Rome.Override.SMT_ASS_GIVE_SUPPORT" = "Nasi szlachetni i dzielni sojusznicy potrzebują pomocy wojskowej. Ich wrogowie są naszymi wrogami, a ich umocnienia osłaniają również Rzym. Możemy im pomóc, wysyłając wojska na ich ziemie do walki ze wspólnym wrogiem.";
 "Rome.Override.SMT_ASS_OUTLAW" = "Ci niegdyś szlachetni Rzymianie wyrzekli się cnoty, honoru i godności. Ich obecność hańbi nasze ziemie. Nie wolno dopuścić, by zatruwali serca i umysły prawdziwych Rzymian. Trzeba ich doszczętnie zniszczyć, wymazać wszelki ślad ich istnienia i raz na zawsze przekląć ich imiona!";
 
+/* Misje Senatu dotyczące handlu, danin i protektoratów */
+"Rome.Override.SMT_ASS_GET_MAP_INFO" = "Musimy dowiedzieć się więcej o tym ludzie: gdzie leżą jego osady, jak silne ma wojska i do czego dąży. Wyślijmy dyplomatę, aby zacząć zbierać te informacje.";
+"Rome.Override.SMT_MISSION_EXACT_TRIBUTE_FAILURE" = "Senat odnotowuje, że nie udało ci się uzyskać daniny od tego ludu. Czy zawinił ich upór, czy twoja bezczynność, odpowiedzialność spada na ciebie.";
+"Rome.Override.SMT_MISSION_EXACT_TRIBUTE_PROPOSAL" = "Senat uważa, że ta frakcja powinna uznać wyższość Rzymu. Prosi o wysłanie dyplomaty z żądaniem regularnej daniny. Nagroda będzie zależeć od wysokości uzyskanej daniny.";
+"Rome.Override.SMT_MISSION_GET_MAP_INFO_TITLE" = "Zdobądź informacje o mapie";
+"Rome.Override.SMT_MISSION_GET_TRADING_RIGHTS_TITLE" = "Zawrzyj umowę handlową";
+"Rome.Override.SMT_MISSION_EXACT_TRIBUTE_TITLE" = "Zażądaj daniny";
+"Rome.Override.SMT_MISSION_EXACT_TRIBUTE_EXPIRY" = "Żądanie daniny miało przywołać ten lud do porządku, lecz dalszy bieg wydarzeń sprawił, że plan Senatu stracił znaczenie. Misję odwołano.";
+"Rome.Override.SMT_MISSION_EXACT_TRIBUTE_SUCCESS" = "Senat z zadowoleniem odnotowuje, że udało ci się uzyskać daninę od tej frakcji. Plany podporządkowania jej Rzymowi przebiegają pomyślnie.";
+"Rome.Override.SMT_MISSION_MAKE_SUBMIT_TITLE" = "Wymuś kapitulację";
+"Rome.Override.SMT_MISSION_MAKE_SUBMIT_PROPOSAL" = "Senat uważa, że ta frakcja jest już na tyle słaba, że można zmusić ją do kapitulacji. Wyślij dyplomatę i zażądaj, by przyjęła status rzymskiego protektoratu.";
+"Rome.Override.SMT_MISSION_MAKE_SUBMIT_EXPIRY" = "Senat odnotowuje, że bieg wydarzeń udaremnił misję nakłonienia tej frakcji do kapitulacji i przyjęcia statusu protektoratu. Misję odwołano.";
+"Rome.Override.SMT_MISSION_MAKE_SUBMIT_FAILURE" = "Senat odnotowuje, że nie udało ci się wymusić kapitulacji. Być może następnym razem połączenie rozmów dyplomatycznych z silniejszą presją wojskową przyniesie pożądany skutek.";
+"Rome.Override.SMT_MISSION_MAKE_SUBMIT_SUCCESS" = "Senat gratuluje ci nakłonienia tego ludu do przyjęcia statusu rzymskiego protektoratu. Pozwoliło to zaoszczędzić czas i wysiłek wojskowy, a regularna danina pomoże rozbudować imperium.";
+"Rome.Override.SMT_MISSION_GET_MAP_INFO_PROPOSAL" = "Senat prosi o wysłanie dyplomaty do tej frakcji i zawarcie porozumienia w sprawie udostępnienia map, by poszerzyć wiedzę Rzymu o świecie.";
+"Rome.Override.SMT_MISSION_GET_MAP_INFO_EXPIRY" = "Misję odwołano.";
+"Rome.Override.SMT_MISSION_GET_MAP_INFO_FAILURE" = "Senat jest niezadowolony, że misja nie została wykonana.";
+"Rome.Override.SMT_MISSION_GET_MAP_INFO_SUCCESS" = "Senat dziękuje za uzyskanie informacji o mapie zgodnie z jego prośbą.";
+"Rome.Override.SMT_MISSION_GET_TRADING_RIGHTS_PROPOSAL" = "Senat prosi o wysłanie dyplomaty do tej frakcji i wynegocjowanie dla Rzymu praw handlowych.";
+"Rome.Override.SMT_MISSION_GET_TRADING_RIGHTS_EXPIRY" = "Misję odwołano.";
+"Rome.Override.SMT_MISSION_GET_TRADING_RIGHTS_FAILURE" = "Senat jest niezadowolony, że misja nie została wykonana.";
+"Rome.Override.SMT_MISSION_GET_TRADING_RIGHTS_SUCCESS" = "Senat dziękuje za zawarcie umowy handlowej zgodnie z jego prośbą.";
+"Rome.Override.SMT_MISSION_EXACT_TRIBUTE_EXPIRY_DESTROYED" = "Frakcja została zniszczona i nie może już płacić daniny. Misja jest zbędna.";
+"Rome.Override.SMT_MISSION_GET_MAP_INFO_EXPIRY_DESTROYED" = "Frakcja została zniszczona. Misja straciła znaczenie.";
+"Rome.Override.SMT_MISSION_GET_TRADING_RIGHTS_EXPIRY_DESTROYED" = "Frakcja została zniszczona. Misja straciła znaczenie.";
+"Rome.Override.SMT_MISSION_MAKE_SUBMIT_EXPIRY_DESTROYED" = "Frakcja została zniszczona. Misja straciła znaczenie.";
+"Rome.Override.SMT_MISSION_GIVE_CASH_TITLE" = "Przekaż pieniądze";
+"Rome.Override.SMT_MISSION_GIVE_CASH_PROPOSAL" = "Nasi przyjaciele potrzebują wsparcia finansowego. Senat prosi o przekazanie tej frakcji jednorazowej wpłaty w wysokości co najmniej jednej dziesiątej twojego rocznego dochodu.";
+"Rome.Override.SMT_MISSION_GIVE_CASH_EXPIRY" = "Misja straciła znaczenie i została odwołana.";
+"Rome.Override.SMT_MISSION_GIVE_CASH_EXPIRY_DESTROYED" = "Frakcja została zniszczona. Wsparcie finansowe nie jest już potrzebne.";
+"Rome.Override.SMT_MISSION_GIVE_CASH_FAILURE" = "Senat jest niezadowolony, że misja nie została wykonana.";
+"Rome.Override.SMT_MISSION_GIVE_CASH_FAILURE_CHEAPSKATE" = "Prośba dotyczyła wpłaty co najmniej jednej dziesiątej twojego rocznego dochodu. Senat jest niezadowolony, że ta kwota nie została przekazana.";
+"Rome.Override.SMT_MISSION_GIVE_CASH_SUCCESS" = "Senat dziękuje za wsparcie finansowe naszych przyjaciół.";
+"Rome.Override.SMT_ASS_MAKE_SUBMIT" = "Ta frakcja jest słaba politycznie, choć wciąż dysponuje pewną siłą wojskową. Długa wojna byłaby kosztowna i może okazać się zbędna. Jeśli zaproponujemy temu ludowi status protektoratu, będziemy mogli objąć go dobrodziejstwami rzymskiej cywilizacji.";
+"Rome.Override.SMT_ASS_EXACT_TRIBUTE" = "Ta frakcja zna już potęgę Rzymu. Z łatwością powinniśmy wyegzekwować daninę i napełnić nasz skarbiec! Niech płaci za to, że tolerujemy jej obce obyczaje!";
+"Rome.Override.SMT_ASS_TRADE_AGREEMENT" = "Powinniśmy dojść do porozumienia z tą frakcją. Najlepiej zacząć od handlu. Gdy przywykną do kontaktów z cywilizowanymi Rzymianami, zacieśnimy więzi i zaprowadzimy na ich ziemiach rzymski porządek.";
+"Rome.Override.SMT_ASS_GIVE_CASH" = "Nasi szlachetni sojusznicy znaleźli się w trudnej sytuacji i potrzebują pomocy finansowej. Ofiarujmy im pieniądze, by zachować ich przychylność.";
+
+/* Poselstwa i żądania Senatu */
+"Rome.Override.SMT_MISSION_SEND_EMISSARY_TITLE" = "Wyślij posła";
+"Rome.Override.SMT_MISSION_SEND_EMISSARY_PROPOSAL" = "Senat prosi o wysłanie posła do tej frakcji.";
+"Rome.Override.SMT_MISSION_SEND_EMISSARY_FAILURE" = "Senat odnotowuje, że twoi dyplomaci nie zdołali nawiązać kontaktu z tą frakcją.";
+"Rome.Override.SMT_MISSION_SEND_EMISSARY_SUCCESS" = "Senat odnotowuje, że twój poseł nawiązał kontakt z tą frakcją.";
+"Rome.Override.SMT_MISSION_DEMAND_SUICIDE_TITLE" = "Żądanie samobójstwa";
+"Rome.Override.SMT_MISSION_DEMAND_SUICIDE_PROPOSAL" = "Dla dobra imperium Senat żąda, by przywódca twojej frakcji odebrał sobie życie.";
+"Rome.Override.SMT_MISSION_DEMAND_SUICIDE_DECLINED" = "Senat jest niezadowolony, że odmawiasz spełnienia jego żądania wobec przywódcy swojej frakcji.";
+"Rome.Override.SMT_MISSION_DEMAND_SUICIDE_SUCCESS" = "Senat z zadowoleniem przyjął wiadomość o samobójstwie przywódcy twojej frakcji.";
+"Rome.Override.SMT_MISSION_APPEASE_FACTION_TITLE" = "Udobruchaj frakcję";
+"Rome.Override.SMT_MISSION_APPEASE_FACTION_PROPOSAL" = "Senat prosi o wysłanie dyplomaty do tej frakcji, by uzyskał zapewnienie, że nas nie zaatakuje. Zaproponuj daninę lub inne rozsądne ustępstwo. Na razie to sprawa najwyższej wagi.";
+"Rome.Override.SMT_MISSION_APPEASE_FACTION_EXPIRY" = "Misja straciła znaczenie i została odwołana.";
+"Rome.Override.SMT_MISSION_APPEASE_FACTION_FAILURE" = "Senat jest niezadowolony, że misja nie została wykonana.";
+"Rome.Override.SMT_MISSION_APPEASE_FACTION_SUCCESS" = "Senat dziękuje za uzyskanie porozumienia, o które prosił.";
+"Rome.Override.SMT_MISSION_APPEASE_FACTION_EXPIRY_DESTROYED" = "Frakcja została zniszczona. Nie musisz już zabiegać o jej przychylność.";
+"Rome.Override.SMT_ASS_APPEASE" = "To silny lud, który zasługuje na nasz szacunek. Jego wrogość zagraża naszemu bezpieczeństwu. Czas nawiązać bardziej przyjazne stosunki. Być może udobrucha go danina, oferta praw handlowych albo udostępnienie map.";
+"Rome.Override.SMT_ASS_IGNORANT" = "Z tego, co wiemy o tym ludzie, ma nam niewiele do zaoferowania. Sytuacja z pewnością się zmieni, gdy granice naszego imperium się do niego zbliżą. Na razie mamy pilniejsze sprawy.";
+"Rome.Override.SMT_ASS_COOPERATIVE" = "Dobrze byłoby wesprzeć ten lud w walce z jego wrogami. Jeśli nawiążemy przyjazne stosunki, pewnego dnia może zasłużyć na status protektoratu i skorzystać z dobrodziejstw rzymskich rządów.";
+
 /* Misje Senatu dotyczące losu zdobytych osad */
 "Rome.Override.SMT_MISSION_EXTERMINATE_CITY_TITLE" = "Wymorduj mieszkańców osady";
 "Rome.Override.SMT_MISSION_EXTERMINATE_CITY_PROPOSAL" = "Senat prosi o zdobycie tej osady i wymordowanie jej mieszkańców.";
