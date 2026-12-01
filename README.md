@@ -22,26 +22,39 @@ Planowane tłumaczenie obejmuje:
 
 | Gra lub dodatek | Opracowane | Sprawdzone w grze | Status |
 | --- | ---: | ---: | --- |
-| Rome (gra podstawowa) | 4941 | 4937 | Suma wpisów z tabeli podstawowego Rome, także z rozpoczętych obszarów |
+| Rome (gra podstawowa) | 5474 | 5470 | Suma wpisów z tabeli podstawowego Rome, także z rozpoczętych obszarów |
 | Barbarian Invasion | 104 | 104 | Dyplomacja Hunów i nomadów |
-| Alexander | — | — | W kolejce |
+| Alexander | 0 | 0 | Zinwentaryzowana kolejka dodatku jest poniżej |
 
-Pliki źródłowe moda zawierają razem **5067 unikalnych kluczy liczonych w obrębie każdego pliku**. To 4007 w `en.strings`, 33 w `battle_descriptions.txt`, 42 w `expanded_bi.txt`, 190 w `shortcut.txt` i 795 w `export_units.txt`. Ta liczba obejmuje także rozpoczęte obszary i uwzględnia sytuacje, w których ten sam napis ma klucze w kilku plikach lub wariantach platformowych.
+Pliki źródłowe moda zawierają razem **5600 unikalnych kluczy liczonych w obrębie każdego pliku**. To 4540 w `en.strings`, 33 w `battle_descriptions.txt`, 42 w `expanded_bi.txt`, 190 w `shortcut.txt` i 795 w `export_units.txt`. Ta liczba obejmuje także rozpoczęte obszary i uwzględnia sytuacje, w których ten sam napis ma klucze w kilku plikach lub wariantach platformowych.
 
 ### Rome (gra podstawowa)
 
-| Obszar w podstawowym Rome | Opracowane | Sprawdzone w grze | Zakres |
+#### Menu, ustawienia i wspólne okna
+
+| Obszar | Opracowane | Sprawdzone w grze | Zakres |
 | --- | ---: | ---: | --- |
 | Menu główne i podmenu: nawigacja | 37/37 (100%) | 37/37 (100%) | Klucze `Rome.InGame.UI_FERAL_LP_*` w `Localizable_Game.strings`, poza etykietami kampanii BI i Alexander |
 | Menu główne i podmenu: ekrany szczegółowe i okna dialogowe | 6 | 6 | Zidentyfikowane wpisy ustawień kampanii. Pełny zakres w ustalaniu. |
 | Ustawienia grafiki (podstawowe) | 53 | 53 | Zidentyfikowane wpisy pierwszego ekranu dostępnego z menu głównego. Pełny zakres w ustalaniu. |
 | Ustawienia grafiki (zaawansowane) | 138 | 138 | Zidentyfikowane etykiety, opcje i podpowiedzi, w tym warianty platformowe. Pełny zakres w ustalaniu. |
-| Ustawienia dźwięku | 74 | 74 | Zidentyfikowane etykiety, opcje i podpowiedzi, w tym warianty platformowe. Pełny zakres w ustalaniu. |
-| Ustawienia sterowania | 146 | 146 | Interfejs przypisywania skrótów oraz etykiety akcji z `Localizable_Game.strings`. Część etykiet z `data/text` jest w lokalnej paczce testowej. |
-| Ustawienia rozgrywki | 105 | 105 | Zidentyfikowane etykiety, opcje i podpowiedzi, w tym warianty platformowe. Pełny zakres w ustalaniu. |
+| Grafika i ekran — dodatkowe komunikaty | 19/19 (100%) | 19/19 (100%) | Potwierdzenie trybu wyświetlania, rozmiar interfejsu, jakość grafiki oraz ponowne wczytanie mapy lub uruchomienie gry. Przejrzano także 11 oznaczeń takich jak FXAA i SSAO, które zachowano w oryginale. |
+| Ustawienia dźwięku | 89/103 (86%) | 89/103 (86%) | W mianowniku uwzględniono 14 starszych wpisów, m.in. DirectSound i EAX, do tłumaczenia po potwierdzeniu ich dostępności na Steam. Oznaczenia 5.1, Mono i Stereo zachowano w oryginale poza licznikiem. |
+| Ustawienia sterowania | 158/158 (100%) | 158/158 (100%) | Zidentyfikowane etykiety przypisywania klawiszy, akcje, zapisy i wczytywanie zestawów oraz okno sterowania w samouczku. Oznaczenia Cmd i Ctrl zachowano w oryginale poza licznikiem. |
+| Ustawienia rozgrywki | 159/159 (100%) | 159/159 (100%) | Zidentyfikowane etykiety, opcje i podpowiedzi kamery, zasad bitew i kampanii, wspomagania wyboru oraz powiadomień. Etykietę RADAR zachowano w oryginale poza licznikiem. |
 | Twórcy | 5 | 5 | Nagłówek, etykieta i podpowiedzi menu oraz wzmianka na panelu pomocy. |
 | Wczytywanie gry | 57 | 57 | Okna wczytywania kampanii, bitew i powtórek, sortowanie oraz komunikaty o zapisach. Pełny zakres w ustalaniu. |
+| Zapisy kampanii i powtórek — dotychczasowa partia | 54/54 (100%) | 54/54 (100%) | Zapisywanie, zapisy automatyczne, nadpisywanie plików, chmura Steam i ostrzeżenia o niezgodności modów lub wersji. |
+| Menu pauzy — dotychczasowa partia | 17/17 (100%) | 17/17 (100%) | Wznowienie, powrót do menu głównego, poddanie, remis i ponowne rozpoczęcie bitwy. |
+| Potwierdzanie zmian ustawień — dotychczasowa partia | 4/4 (100%) | 4/4 (100%) | Zatwierdzanie zmian, anulowanie oraz ograniczenie zmiany rozdzielczości z menu pauzy. |
+| Wspólne przyciski i okna dialogowe — dotychczasowa partia | 35/35 (100%) | 35/35 (100%) | Przyciski, potwierdzenia, błędy nazwy pliku oraz okna wyboru wersji ustawień i zmiany rozdzielczości. W grze potwierdzono działanie etykiety „Resetuj porady”. Etykietę OK zachowano w oryginale poza licznikiem. |
+| Menu gry wieloosobowej i komunikaty sieciowe — nowa partia | 323/323 (100%) | 323/323 (100%) | Lobby, czat, konfiguracja sesji, filtry, problemy z połączeniem i synchronizacją oraz podpowiedzi dla sojuszników. Wcześniej sprawdzony wpis „Denary drużyny” pozostaje ujęty w liczniku bitwy niestandardowej. |
 | Potwierdzenie wyjścia | 11 | 11 | Potwierdzenie zakończenia gry, przyciski i opcja ponownego otwarcia okna startowego, wraz z wariantami platformowymi. |
+
+#### Bitwy i kampania
+
+| Obszar | Opracowane | Sprawdzone w grze | Zakres |
+| --- | ---: | ---: | --- |
 | Szybka bitwa | 74 | 74 | Etykiety menu, wybór frakcji, poprzednia szybka bitwa i podpowiedź rozpoczęcia bitwy. Pełny zakres w ustalaniu. |
 | Bitwa niestandardowa | 456 | 456 | Konfiguracja warunków bitwy, drużyn i armii oraz zapis ustawień. Pełny zakres w ustalaniu. |
 | Lokacje bitew niestandardowych | 51 | 51 | 38 nazw w menu i 13 tytułów lokacji w `en.strings`. Tytuły są także w źródłowym `battle_descriptions.txt`. |
@@ -62,14 +75,10 @@ Pliki źródłowe moda zawierają razem **5067 unikalnych kluczy liczonych w obr
 | Kwestie dyplomatyczne w Remastered | 13 | 13 | Dodatkowe kwestie Feral używane w podstawowym Rome. |
 | Interfejs dyplomacji | 173 | 173 | Teksty ofert, żądań, deklaracji, statusów i podpowiedzi. Pełny zakres w ustalaniu. |
 | Regiony i osady kampanii imperialnej | 207/207 (100%) | 207/207 (100%) | Przejrzano wszystkie nazwy z `imperial_campaign_regions_and_settlement_names.txt`. W `en.strings` jest 136 nadpisań. Pozostałe 71 nazw zachowano w oryginale. |
-| Wydarzenia kampanii | — | — | `event_strings.txt`, `event_titles.txt`, `historic_events.txt`, `major_events.txt` |
-| Postacie, cechy i świta | — | — | `names*.txt`, `export_vnvs.txt`, `export_ancillaries.txt` |
-| Interfejs kampanii, bitew i ustawień | — | — | Pozostałe klucze Feral oraz m.in. `expanded*.txt`, `strat.txt`, `battle.txt` i `tooltips.txt` |
-| Samouczki, porady i napisy | — | — | `export_prologue*.txt`, `export_advice*.txt` i pliki `*subtitles.txt` |
 
-Opracowane wpisy obejmują tłumaczenia i teksty świadomie zachowane, np. nazwy własne. Podsumowanie sumuje wszystkie wiersze z podaną liczbą dla danej gry lub dodatku, także wiersze bez procentu. Przykładowo ekrany szczegółowe i okna dialogowe menu, ustawienia, twórcy, wczytywanie, wyjście, szybka bitwa i bitwa niestandardowa dają razem 1125 opracowanych i sprawdzonych wpisów w sumie podstawowego Rome. Liczymy klucze w obrębie opisanych grup, więc osobne wersje tego samego tekstu mogą zwiększać sumę. Procenty podajemy tylko dla obszarów o ustalonym zakresie wpisów wymagających opracowania. Wpisy techniczne budynków są poza mianownikiem. Kreska oznacza brak ustalonej liczby opracowanych wpisów. Po zmianie tekstu lub sposobu wyświetlania wpis wymaga ponownego sprawdzenia w grze.
+Zapis **x/y** odnosi się do zakresu podanego w danym wierszu. Gdy cały obszar jest nadal inwentaryzowany, w tabeli głównej podajemy dotychczasową liczbę potwierdzonych wpisów. Dalsze prace mają własne liczniki dla wskazanych plików lub rodzin kluczy. Opracowane teksty obejmują tłumaczenia i świadomie zatwierdzone nazwy w oryginale, jeśli wskazano je w zakresie. Po zmianie tekstu lub sposobu wyświetlania wpis wraca do weryfikacji w grze.
 
-Liczby pochodzą z angielskich plików podstawowego Rome. Klucze nawigacji menu policzyliśmy osobno. Przy ekranach szczegółowych i oknach dialogowych nadal ustalamy pełną listę wpisów. Pełny zakres Barbarian Invasion i Alexander ustalimy osobno na podstawie plików każdego dodatku.
+Szczegółowy wykaz pozostałych grup i źródeł znajduje się w sekcji [Co pozostało do przetłumaczenia](#co-pozostało-do-przetłumaczenia).
 
 ### Barbarian Invasion
 
@@ -77,36 +86,149 @@ Liczby pochodzą z angielskich plików podstawowego Rome. Klucze nawigacji menu 
 | --- | ---: | ---: | --- |
 | Dyplomacja Hunów | 51/51 (100%) | 51/51 (100%) | Klucze `DRT_HUN_*` z `diplomacy.txt` |
 | Dyplomacja nomadów | 51/51 (100%) | 51/51 (100%) | Klucze `DRT_NOMAD_*` z `diplomacy.txt` |
-| Kwestie dyplomatyczne w Remastered | 2 | 2 | Po jednej dodatkowej kwestii Feral dla Hunów i nomadów. |
+| Kwestie dyplomatyczne w Remastered | 2/2 (100%) | 2/2 (100%) | Po jednej zidentyfikowanej dodatkowej kwestii Feral dla Hunów i nomadów. |
 
-Obie grupy zapisano w `en.strings`. Pełny zakres tłumaczenia dodatku pozostaje do ustalenia.
+Kwestie zapisano w `en.strings`. Pozostałe grupy dla tego dodatku podano w [kolejce dla Barbarian Invasion i Alexander](#kolejka-dla-barbarian-invasion-i-alexander).
 
-### Zakres całego spolszczenia
+### Co pozostało do przetłumaczenia
 
-Celem jest polski tekst widoczny dla gracza w podstawowym Rome na Steam, od okna startowego i menu po kampanię imperialną, samouczek, bitwy oraz napisy. Nazwy własne i terminy pozostawione świadomie w oryginale też należy przejrzeć. Barbarian Invasion i Alexander mają osobne zakresy.
+Zakres obejmuje tekst widoczny dla gracza w angielskiej wersji Steam na Windows. Porównanie wykonano na kompilacji `8081527`, osobno dla Rome, Barbarian Invasion i Alexander. Kolejka obejmuje też nazwy własne, które trzeba przejrzeć i świadomie zatwierdzić.
 
-#### Inwentaryzacja głównych tabel tekstu
+#### Rome — dalsze prace
 
-Punkt odniesienia to angielska instalacja Steam, kompilacja `8081527`. W głównym katalogu `data/text` znaleźliśmy **23 896 kluczy liczonych osobno w każdym z 43 plików**. Po połączeniu powtarzających się kluczy zostaje **23 294**. Z grup `Rome.InGame`, `Rome.Override`, `Rome.Annotations` i `Rome.LoadingTips` w `Localizable_Game.strings` pochodzi kolejnych **7582** kluczy po odjęciu jawnie oznaczonych wpisów dodatków i wariantów konsolowych lub mobilnych. **2117** identyfikatorów występuje w obu źródłach, co daje **28 759** identyfikatorów w inwentaryzacji. Inwentaryzacja obejmuje także klucze techniczne. Ustalenie, które wpisy pojawiają się w grze i wymagają opracowania, pozwoli obliczyć procent postępu dla całej gry.
+Liczniki poniżej obejmują wskazane pliki lub rodziny kluczy. Liczba opracowanych wynika z wpisów już obecnych w modzie i przypisanych do tej puli. Liczba sprawdzonych obejmuje wpisy przypisane do udokumentowanych testów. Testy, których nie przypisano do wpisów w konkretnym pliku, są zapisane w tabeli głównej. Wiersze mogą obejmować wpisy do potwierdzenia w Steam i nie są doliczane drugi raz do podsumowania gry.
 
-| Obszar | Klucze w plikach `data/text` | Tabele źródłowe |
-| --- | ---: | --- |
-| Menu, sterowanie, interfejs bitwy i kampanii | 5580 | `menu_english_stm.txt`, `shortcut.txt`, `battle.txt`, `building_battle.txt`, `shared.txt`, `expanded.txt`, `expanded_bi.txt`, `strat.txt`, `cursor_action_tooltips.txt`, `tooltips.txt` |
-| Jednostki i budynki | 3959 | `export_units.txt`, `export_buildings.txt` |
-| Postacie, imiona, cechy i świta | 5923 | `names.txt`, `names_feral.txt`, `export_vnvs.txt`, `export_ancillaries.txt` |
-| Dyplomacja i wydarzenia | 1983 | `diplomacy.txt`, `event_strings.txt`, `event_titles.txt`, `historic_events.txt`, `major_events.txt` |
-| Kampanie, scenariusze bitew, regiony i zasoby | 802 | `campaign_descriptions.txt`, `battle_descriptions.txt`, `rebel_faction_descr.txt`, `climates.txt`, `landmarks.txt`, `resources.txt` i cztery tabele `*_regions_and_settlement_names.txt` |
-| Samouczek i doradcy | 3191 | `export_advice.txt`, `export_advice_feral.txt`, `export_prologue.txt`, `export_prologue_feral.txt` |
-| Napisy i cytaty | 2213 | `battle_event_subtitles.txt`, `factionintrosubtitles.txt`, `historic_battles_subtitles.txt`, `prebattle_speeches_subtitles.txt`, `quotes.txt` |
-| Edytor bitew | 245 | `battle_ed.txt`, do potwierdzenia dostępność w zwykłej instalacji Steam |
+| Obszar | Opracowane | Sprawdzone w grze | Zakres |
+| --- | ---: | ---: | --- |
+| Klasyczne ustawienia grafiki | 34/105 (32%) | 34/105 (32%) | Etykiety i komunikaty z rodzin UI_VIDEO, ST_VIDEO, ST_GFX i ST_SCREEN. Potwierdzić dostępność sprzętowego T&L i trybu 32-bitowego. Starsze opcje dźwięku są ujęte w wierszu „Ustawienia dźwięku”. |
+| Menu gry wieloosobowej i komunikaty sieciowe | 324/324 (100%) | 324/324 (100%) | 272 unikalne klucze z rodzin menu Steam i Feral oraz 57 dodatkowych okien i podpowiedzi. Pięć oznaczeń, m.in. MB i nazwy gier, zachowano poza licznikiem tłumaczeń. |
+| Interfejs kampanii i dyplomacji | 155/3277 (5%) | 99/3277 (3%) | Klucze z strat.txt, expanded.txt i expanded_bi.txt. Przypisane testy obejmują m.in. ekrany kampanii, dyplomacji i obsługi osad. |
+| Interfejs bitwy | 52/440 (12%) | 23/440 (5%) | Klucze z battle.txt i building_battle.txt. Przypisane testy obejmują m.in. karty i typy jednostek. Sprawdzić użycie etykiet obiektów na mapie. |
+| Podpowiedzi sterowania i interfejsu | 1/241 (0,4%) | 0/241 (0%) | Klucze z cursor_action_tooltips.txt i tooltips.txt. |
+| Wydarzenia kampanii | 0/1575 (0%) | 0/1575 (0%) | Nagłówki, treść i warianty raportów z event_strings.txt, event_titles.txt, historic_events.txt i major_events.txt. |
+| Cechy postaci | 0/1944 (0%) | 0/1944 (0%) | Nazwy poziomów, opisy i efekty z export_vnvs.txt. Osobno sprawdzić uzupełnienia Feral. |
+| Świta i przedmioty | 2/756 (0,3%) | 0/756 (0%) | Nazwy, opisy i efekty z export_ancillaries.txt. |
+| Imiona i przydomki | 2/3223 (0,1%) | 0/3223 (0%) | Klucze z names.txt i names_feral.txt. Do pracy zalicza się też zatwierdzanie oryginalnych form. |
+| Tytuły i opisy kampanii | 26/33 (79%) | 26/33 (79%) | Klucze z campaign_descriptions.txt. Obejmuje Synów Marsa i wpisy Caesar in Gaul do sprawdzenia. |
+| Tytuły i opisy scenariuszy bitewnych | 36/65 (55%) | 20/65 (31%) | Klucze z battle_descriptions.txt. Testy obejmują tytuł i opis każdego z 10 potwierdzonych scenariuszy jednoosobowych. |
+| Regiony i osady samouczka Synowie Marsa | 8/25 (32%) | 0/25 (0%) | Nazwy w tabeli sons_of_mars_regions_and_settlement_names.txt. |
+| Tabele map Scipio i Caesar in Gaul | 37/230 (16%) | 0/230 (0%) | Wpisy dwóch map pomocniczych. Sprawdzić, czy są używane w dostępnych scenariuszach. |
+| Klimat, punkty orientacyjne i zasoby | 0/96 (0%) | 0/96 (0%) | Nazwy z climates.txt, landmarks.txt i resources.txt. |
+| Frakcje buntowników | 0/146 (0%) | 0/146 (0%) | Nazwy i opisy z rebel_faction_descr.txt. |
+| Porady kampanii i bitew | 0/2273 (0%) | 0/2273 (0%) | Wpisy klasycznych doradców z export_advice.txt. Przypisać nadpisania Feral do sytuacji w grze. |
+| Samouczek klasyczny | 0/619 (0%) | 0/619 (0%) | Klucze z export_prologue.txt. |
+| Samouczek Remastered | 0/480 (0%) | 0/480 (0%) | Rodzina RemasteredTutorial w Rome.InGame, w tym odmiany Windows. Identyfikatory z export_prologue_feral.txt odsyłają do tej rodziny. |
+| Napisy do filmów, bitew i przemów | 0/1909 (0%) | 0/1909 (0%) | Cztery klasyczne tabele napisów, obejmujące m.in. wprowadzenia frakcji i przemowy generałów. |
+| Cytaty | 0/304 (0%) | 0/304 (0%) | Klucze z quotes.txt. Przejrzeć także podpisy autorów i warianty Feral. |
+| Edytor bitew | 0/245 (0%) | 0/245 (0%) | Klucze z battle_ed.txt. Potwierdzić dostępność edytora na Steam. |
+| Format daty i czasu | 0/2 (0%) | 0/2 (0%) | Dwa formaty w data/text/date_format.txt. Sprawdzić użycie względem formatu daty bitew. |
+| Nagłówki przewijanej listy twórców | 0/69 (0%) | 0/69 (0%) | Wiersze nagłówków w data/credits.txt. Sprawdzić, którą listę wyświetla wersja Steam. |
 
-Pozycje w tabeli liczą klucze osobno w każdym pliku. Dla powtórzeń w jednym pliku liczymy klucz raz. W połączonej inwentaryzacji klucz `{NAZWA}` z `data/text` odpowiada `Rome.Override.NAZWA`. Jeśli gra używa różnych wartości pod tym samym kluczem, oba konteksty wymagają sprawdzenia. Uwzględniamy angielski wariant menu Steam, czyli `menu_english_stm.txt`. Dane przypisań z `descr_shortcuts.txt`, nieużyty wariant `menu_english.txt` i stara tabela regionów `old_imperial_*` są poza inwentaryzacją. Format daty i prosty plik napisów końcowych wymagają oddzielnego sprawdzenia, bo nie mają kluczy w nawiasach klamrowych.
+<details>
+<summary>Inwentaryzacja kluczy w plikach Rome</summary>
 
-#### Co trzeba jeszcze przypisać do zakresu
+W 43 angielskich plikach z `data/text` jest **23 895 poprawnych kluczy liczonych osobno w każdym pliku**. Dla **4245** znaleziono ten sam klucz w odpowiadającym pliku moda lub bezpośrednie nadpisanie `Rome.Override.<klucz>` w `en.strings`. Pozostałe **19 650** kluczy ujęto w kolumnie **Bez bezpośredniego pokrycia**. Kolumna obejmuje również wpisy techniczne, aliasy, nazwy już zatwierdzone i teksty dostępne pod innymi kluczami Feral. Procent całego spolszczenia będzie można ustalić po sprawdzeniu tych przypadków w grze.
 
-- **Launcher i wspólny interfejs Feral.** Napisy okna startowego, menedżera modów, komunikatów i wyboru gry występują w `Rome.Startup` oraz w ogólnym `Localizable.strings`. Ten drugi zawiera 2016 kluczy, w tym współdzielone i platformowe. Do zakresu wchodzą te wyświetlane przez Steam przy uruchamianiu podstawowego Rome.
-- **Współdzielone i archiwalne wpisy.** Trzeba przypisać teksty bez jednoznacznego oznaczenia do podstawowego Rome lub dodatków, sprawdzić dostępność edytora i kampanii pomocniczych, a także wyłapać aliasy, puste wpisy i nazwy pozostające bez zmian.
-- **Napisy poza głównymi tabelami.** Przy testach okien i scenariuszy trzeba odnotować tekst wyświetlany z danych map, materiałów wideo lub innych źródeł. Taki wpis dopisujemy do zakresu po ustaleniu źródła i sposobu nadpisania.
+| Grupa | Klucze | Bez bezpośredniego pokrycia | Zakres pozostałych prac |
+| --- | ---: | ---: | --- |
+| Menu, ustawienia i wspólne okna | 1432 | 659 | `menu_english_stm.txt`, `shared.txt`. Do przeglądu pozostałe wspólne okna dialogowe. W klasycznej tabeli grafiki sprawdzić dostępność starszych opcji, np. sprzętowego T&L i 32-bitowego koloru. W klasycznej tabeli dźwięku sprawdzić dostępność opcji DirectSound, EAX, Dolby Surround i wyboru sterownika. |
+| Interfejs kampanii i dyplomacji | 3277 | 3122 | `strat.txt`, `expanded.txt`, `expanded_bi.txt`. Zarządzanie osadą, rekrutacja i kolejki, finanse, handel, agenci i kupcy, armie i floty, Senat, listy, filtry mapy, raporty, rozstrzyganie bitew i pozostałe okna dyplomacji. `expanded_bi.txt` występuje również w podstawowym Rome. |
+| Interfejs bitwy | 440 | 388 | `battle.txt`, `building_battle.txt`. Rozstawienie i rozkazy, formacje, posiłki, oblężenia, pauza, wynik i statystyki bitwy oraz etykiety obiektów na mapie. Sprawdzić wpisy techniczne obiektów. |
+| Podpowiedzi sterowania i interfejsu | 241 | 240 | `cursor_action_tooltips.txt`, `tooltips.txt`. Akcje kursora, przyciski, informacje kontekstowe i skróty pokazywane w podpowiedziach. |
+| Wydarzenia kampanii | 1575 | 1575 | `event_strings.txt` (1298), `event_titles.txt` (167), `historic_events.txt` (104), `major_events.txt` (6). Nagłówki, treść i warianty kulturowe raportów, wydarzenia historyczne, klęski, reformy i kryzysy. Sprawdzić odpowiedniki Feral. |
+| Cechy postaci | 1944 | 1944 | `export_vnvs.txt`. Nazwy poziomów cech, opisy, skutki i specjalne warianty. Sprawdzić uzupełnienia Feral, w tym cechy kupców. |
+| Świta i przedmioty | 756 | 754 | `export_ancillaries.txt`. Nazwy, opisy i efekty świty oraz przedmiotów, również w oknach przekazywania świty. |
+| Imiona i przydomki | 3223 | 3221 | `names.txt`, `names_feral.txt`. Ustalić polskie formy tam, gdzie są przyjęte, i zatwierdzić pozostałe nazwy według kultur. |
+| Tytuły i opisy kampanii | 33 | 7 | `campaign_descriptions.txt`. Tytuł kampanii imperialnej, tytuł i opis rodu Julii w samouczku Synowie Marsa oraz wpisy Caesar in Gaul do potwierdzenia w grze. |
+| Tytuły i opisy scenariuszy bitewnych | 65 | 29 | `battle_descriptions.txt`. Przypisać pozostałe wpisy do dostępnych wariantów bitew i samouczka, w tym warianty `Battle_Tutorial_*` i `BATTLE_TUTORIAL_*`. Dziesięć sprawdzonych scenariuszy jednoosobowych jest ujętych w tabeli postępu. |
+| Regiony i osady kampanii oraz samouczka | 232 | 88 | `imperial_campaign_regions_and_settlement_names.txt` i `sons_of_mars_regions_and_settlement_names.txt`. W kampanii imperialnej 71 nazw już zatwierdzono w oryginale. Do przejrzenia jest 17 pozostałych nazw z tabeli Synów Marsa. |
+| Tabele innych map | 230 | 193 | `scipio_campaign_regions_and_settlement_names.txt` i `caesar_in_gaul_wip_5_regions_and_settlement_names.txt`. Przed tłumaczeniem ustalić, czy dostępne scenariusze korzystają z tych tabel. Część kluczy pokrywa się z kampanią imperialną. |
+| Klimat, punkty orientacyjne i zasoby | 96 | 96 | `climates.txt`, `landmarks.txt`, `resources.txt`. Nazwy terenu, miejsc, towarów handlowych i surowców. |
+| Frakcje buntowników | 146 | 146 | `rebel_faction_descr.txt`. Nazwy ludów i lokalnych buntowników oraz ich opisy. |
+| Doradcy | 2273 | 2273 | `export_advice.txt` i pusty angielski `export_advice_feral.txt`. Porady kampanii i bitew, ostrzeżenia, instrukcje i warianty zależne od sytuacji. Ustalić, kiedy gra wybiera tekst z `Rome.Override`. |
+| Samouczek kampanii i bitew | 917 | 917 | `export_prologue.txt` (619), `export_prologue_feral.txt` (298) i `Rome.InGame.RemasteredTutorial*`. W pliku Feral 291 kluczy ma odpowiednik w `Rome.InGame`, gdzie znajduje się tekst. Pominąć dodatkowy błędny znacznik z podwójnym otwarciem klamry przy `RemasteredTutorial188_DiplomacyHeader`. |
+| Napisy do filmów, bitew i przemów | 1909 | 1909 | `factionintrosubtitles.txt` (180), `historic_battles_subtitles.txt` (306), `battle_event_subtitles.txt` (656), `prebattle_speeches_subtitles.txt` (767). Sprawdzić podpięcie kluczy i synchronizację z filmem oraz wypowiedzią. |
+| Cytaty | 304 | 304 | `quotes.txt` i odpowiadające nadpisania Feral. Przejrzeć również podpisy autorów. |
+| Edytor bitew | 245 | 245 | `battle_ed.txt` i okna edytora w menu. Pliki występują w instalacji Steam. Dostępność edytora dla gracza i jego miejsce w zakresie projektu wymagają potwierdzenia. |
+| Klasyczne kwestie dyplomatyczne | 408 | 0 | `diplomacy.txt`. Pokrycie obejmuje 306 kwestii Rome i 102 kwestie Hunów i nomadów przypisane do BI. |
+| Jednostki, budynki i skróty | 4149 | 1540 | `export_units.txt`, `export_buildings.txt`, `shortcut.txt`. Wszystkie 1540 kluczy bez bezpośredniego pokrycia to przejrzane wpisy techniczne budynków zachowane w oryginale. |
+
+Wpisy z `date_format.txt` i `credits.txt` w `data/text` nie mają kluczy w klamrach i są poza liczbami w tabeli. Sprawdzić format daty i czasu oraz nagłówek i tekst przewijanej listy twórców w `data/credits.txt`. W zestawieniu tabel uwzględniono menu Steam (`menu_english_stm.txt`). Pominięto pliki innych języków, `menu_english.txt`, archiwalną tabelę `old_imperial_*` i ustawienia przypisań z `descr_shortcuts.txt`.
+
+</details>
+
+#### Feral, launcher i pomoc w grze
+
+| Obszar | Opracowane | Sprawdzone w grze | Zakres |
+| --- | ---: | ---: | --- |
+| Wskazówki na ekranach wczytywania | 0/64 (0%) | 0/64 (0%) | Klucze wspólne i Windows z Rome.LoadingTips. |
+| Nakładki pomocy | 1/503 (0,2%) | 1/503 (0,2%) | Klucze wspólne i Windows z Rome.Annotations. |
+| Pomoc i pierwsze użycie | 6/487 (1%) | 6/487 (1%) | Rodziny BattleManual, CampaignManual, HelpSheet, CribSheet, FirstTime i First_Time w Rome.InGame. |
+| Launcher i wybór dodatku | 1/39 (3%) | 1/39 (3%) | Klucze wspólne i Windows z Rome.Startup i Rome.DLC. Wspólne teksty Warsztatu i menedżera modów z Localizable.strings wymagają przypisania do aktywnych ekranów Steam. |
+| Instrukcja HTML | 0/136 (0%) | 0/136 (0%) | Licznik stron instrukcji z instalacji gry, w tym rozdziałów obu dodatków. Sprawdzić, czy gra otwiera kopię dostarczoną przez mod. |
+
+<details>
+<summary>Inwentaryzacja kluczy Feral</summary>
+
+Poniższe liczby dotyczą `en.lproj/Localizable_Game.strings` i obejmują klucze wspólne oraz jawne warianty `WIN`. Pominięto przedrostki innych platform i sklepów. Część wspólnych kluczy dotyczy dodatków lub funkcji, których dostępność na Steam wymaga potwierdzenia. Klucze z `Rome.Override` mogą mieć odpowiednik w `data/text`, dlatego tych liczb nie sumujemy z tabelą Rome.
+
+| Grupa kluczy Feral | Klucze | Bez tego samego klucza w modzie | Co sprawdzić i dokończyć |
+| --- | ---: | ---: | --- |
+| `Rome.InGame` | 3656 | 2980 | Gra wieloosobowa i sieciowa (dołączanie, lobby, czat, filtry, gotowość, utrata połączenia, turnieje), zapisy i powtórki, pauza, komunikaty zwycięstwa i porażki, handel i kupcy, panele kampanii, ustawienia, samouczek i pierwsze uruchomienia ekranów. |
+| `Rome.Override` | 2551 | 1713 | Zmiany Feral w tekstach klasycznych, w tym porady i samouczek, wydarzenia, cechy, interfejs i kwestie zależne od platformy. Porównać wartość z angielskim `data/text` i sprawdzić, który wariant wyświetla gra. |
+| `Rome.Annotations` | 503 | 502 | Opisy punktów w nakładkach pomocy do mapy, bitew, osad, jednostek, agentów i dyplomacji. Sprawdzić dostępność podpowiedzi sterowania na PC. |
+| `Rome.LoadingTips` | 64 | 64 | Wskazówki na ekranach wczytywania kampanii i bitew, z wariantami Windows. |
+| `Rome.Startup` | 35 | 34 | Wybór gry i dodatku, opcje startowe, błędy i ostrzeżenia, wybór moda, konflikt modów i publikacja w Warsztacie. |
+
+- **Launcher i Warsztat Steam.** Sprawdzić także `Rome.DLC`, ekran pomocy i pomniejsze grupy Feral oraz wspólne `Localizable.strings`. Ten ostatni ma 2016 kluczy. Dotyczą m.in. opcji uruchamiania, Mod Managera, przycisków, komunikatów, nazw klawiszy, sieci i ostrzeżeń sprzętowych. Widoki `FeralUI/GamePGOW` odwołują się do tych tabel. W `Game.strings` są wpisy `CriticalFiles` wymagające sprawdzenia w scenariuszach błędów.
+- **Pomoc wyświetlana w grze.** Przejrzeć `BattleManual_*`, `CampaignManual_*`, `HelpSheet_*`, `CribSheet_*`, komunikaty pierwszego użycia i podpisy filmów instruktażowych. Sprawdzić też napisy lub etykiety w samych materiałach z `data/fmv/tutorial`. Źródła i czasy napisów do filmów można prześledzić w `descr_subtitles.txt`, plikach `*_lookup.txt` i `text/fmv_timings`.
+- **Osobna instrukcja HTML.** Instalacja zawiera **136 stron** w `Data/manual/en`, w tym rozdziały obu dodatków. `index.html` wczytuje `json-blob.js`, który zawiera treść stron HTML w zakodowanych danych. Treść da się przetłumaczyć. Przed włączeniem instrukcji do paczki trzeba sprawdzić, czy gra i launcher mogą otworzyć kopię dostarczoną przez mod. Katalogu `manual/` nie ma w bazowym `Data/filelist.json`.
+- **Weryfikacja w grze.** Dla tekstów obecnych pod kilkoma kluczami sprawdzić źródło, platformę i ekran, który je wykorzystuje. Dla tekstów widocznych wyłącznie w filmach, grafikach lub danych scenariusza zapisać ścieżkę do zasobu oraz sprawdzić możliwość nadpisania z moda.
+
+</details>
+
+#### Kolejka dla Barbarian Invasion i Alexander
+
+Liczby obejmują wpisy nowe lub zmienione względem angielskich tabel Rome. Wspólne teksty i osobne wpisy Feral wymagają sprawdzenia w dodatkach. Zakończona dyplomacja BI jest w tabeli postępu dodatku.
+
+| Obszar | Opracowane | Sprawdzone w grze | Zakres |
+| --- | ---: | ---: | --- |
+| Kampania i mapa BI | 0/287 (0%) | 0/287 (0%) | Opisy kampanii i frakcji, regiony i osady oraz zmienione opisy buntowników. |
+| Jednostki, budynki i postacie BI | 0/3581 (0%) | 0/3581 (0%) | Nazwy i opisy jednostek i budynków, imiona, cechy oraz świta. |
+| Doradcy i zmiany w interfejsie BI | 0/739 (0%) | 0/739 (0%) | Porady i różnice w menu Steam i tabeli interfejsu kampanii. |
+| Bitwy historyczne i ich napisy BI | 0/36 (0%) | 0/36 (0%) | Opisy scenariuszy i napisy, w tym Badon Hill i Châlons. |
+| Kampania i mapa Alexander | 0/315 (0%) | 0/315 (0%) | Wybór kampanii, regiony i osady, buntownicy i wydarzenia. Potwierdzić użycie mapy battlefields. |
+| Bitwy i turnieje Alexander | 0/74 (0%) | 0/74 (0%) | Scenariusze jednoosobowe i wieloosobowe oraz turnieje Zeusa, Aresa i Królów. |
+| Jednostki, budynki i postacie Alexander | 0/332 (0%) | 0/332 (0%) | Nazwy i opisy jednostek i budynków, imiona, cechy i świta. |
+| Porady, napisy, cytaty i interfejs Alexander | 0/828 (0%) | 0/828 (0%) | Doradcy, napisy do kampanii i bitew historycznych, cytaty oraz zmiany w menu, kampanii i wspólnych oknach. |
+
+<details>
+<summary>Porównanie kluczy w dodatkach i w Rome</summary>
+
+Dodatki mają własne katalogi `Data/bi/data/text` i `Data/alexander/data/text`. Poniższe liczby obejmują angielskie tabele, z menu Steam i po pominięciu plików innych języków oraz danych przypisań skrótów. Porównanie sprawdza klucz i angielską treść w tabeli o tej samej nazwie w podstawowym Rome. Wspólne treści można ponownie wykorzystać po sprawdzeniu, czy dodatek wczytuje polską wartość w tym samym kontekście.
+
+| Dodatek | Klucze w tabelach | Ten sam klucz i tekst w Rome | Własne lub zmienione względem Rome |
+| --- | ---: | ---: | ---: |
+| Barbarian Invasion | 17 128 | 12 485 | 4643 |
+| Alexander | 19 815 | 18 266 | 1549 |
+
+**Barbarian Invasion**
+
+- Kampania i mapa. Przejrzeć 35 wpisów opisów kampanii i frakcji, 189 nazw regionów i osad oraz różnice w opisach buntowników. Uzupełnić opisy frakcji i zasady hordy, lojalności oraz niepokojów religijnych, w tym wpisy `Rome.BI_Override`.
+- Jednostki, budynki i postacie. Przejrzeć 571 nowych lub zmienionych wpisów jednostek, 1701 budynków, 546 imion, 440 wpisów cech i 323 świty. W tabeli budynków występują wpisy techniczne.
+- Doradcy, wydarzenia i interfejs. Przejrzeć 735 nowych lub zmienionych wpisów doradców, teksty o frakcjach BI we wspólnych tabelach wydarzeń i wyników oraz różnice w menu i kampanii. Sprawdzić działanie 104 opracowanych kwestii dyplomatycznych w paczce uruchamianej jako BI.
+- Bitwy i multimedia. Przejrzeć `battle_descriptions.txt` (6 wpisów, w tym Badon Hill i Châlons), `historic_battles_subtitles.txt` (31) oraz użycie wspólnych napisów, cytatów, pomocy i listy twórców.
+
+**Alexander**
+
+- Kampania i mapa. Przejrzeć 3 wyróżniające się wpisy kampanii Aleksandra, 63 nazwy w tabeli jego kampanii i 207 w tabeli `battlefields_regions_and_settlement_names.txt`. Potwierdzić użycie mapy `battlefields`. Przejrzeć zmienione opisy buntowników, wydarzenia i ustawienia kampanii.
+- Bitwy i turnieje. Przejrzeć 56 tytułów i opisów scenariuszy, w tym warianty wieloosobowe, oraz 18 wpisów turniejów Zeusa, Aresa i Królów.
+- Jednostki, budynki i postacie. Przejrzeć 199 nowych lub zmienionych wpisów jednostek, 55 budynków, 60 imion, 16 wpisów cech, 2 świty i 16 porad.
+- Napisy, cytaty i interfejs. Przejrzeć 20 wpisów napisów kampanii, 130 nowych lub zmienionych wpisów napisów bitew historycznych, 218 cytatów z własnej tabeli i `Rome.Alex_Override`. Porównać zmiany w `menu_english_stm.txt`, `expanded*.txt`, `shared.txt` i `strat.txt`. Sprawdzić listę twórców dodatku.
+
+</details>
+
+Dla obu dodatków trzeba sprawdzić wspólny launcher, wybór kampanii, wpisy Feral bez jawnego oznaczenia dodatku i działanie nadpisań w osobnej paczce testowej. Obecna paczka w `Rome-PL/modinfo.json` deklaruje obsługę podstawowego Rome.
 
 ## 📦 Instalacja
 
