@@ -2644,6 +2644,53 @@
 "Rome.Override.Siege_Advice_Siege_Assault_Friendly_Fire_Text_01_Text1" = "Uważaj, gdy twoje machiny oblężnicze stoją przed artylerią. Ostrzał może trafić własnych żołnierzy.";
 "Rome.Override.Siege_Deployer_Scroll_Text_01_Text1" = "Przeciągnij sprzęt oblężniczy lewym przyciskiem myszy na kartę oddziału, który ma go obsługiwać. Możesz także kliknąć przycisk automatycznego rozstawienia.";
 
+/* Cele i wymagania bitwy */
+"Rome.Override.BMT_HOLD_FOR_X_MINUTES" = "Utrzymaj pozycję przez %f min.";
+"Rome.Override.BMT_DESTROY_CHARACTER" = "Wyeliminuj postać:";
+"Rome.Override.BMT_DESTROY_ENEMY_STRENGTH" = "Osłab siły wroga.";
+"Rome.Override.BMT_SUCCEEDED" = "Wykonano";
+"Rome.Override.BMT_FAILED" = "Nie wykonano";
+"Rome.Override.BMT_IMPOSSIBLE" = "Niewykonalne";
+"Rome.Override.BMT_ACHIEVE_BALANCE_OF_STRENGTH_OF_X_PERCENT" = "Osiągnij stosunek sił równy %d%%.";
+"Rome.Override.BMT_DESTROY_ENEMY_STRENGTH_X_PERCENT" = "Zniszcz %d%% sił wroga.";
+"Rome.Override.BMT_LOCATION" = "Pozycja";
+"Rome.Override.BMT_WITH_MIN_1_ALLY" = "z co najmniej 1 żołnierzem po swojej stronie";
+"Rome.Override.BMT_WITH_MAX_1_ENEMY" = "i przy najwyżej 1 żołnierzu wroga";
+"Rome.Override.BMT_WITH_MAX_0_ENEMY" = "i bez żołnierzy wroga";
+
+/* Rozkazy dla sojuszników i czat */
+"Rome.Override.BMT_CHAT_SUPPORT" = "Wsparcie";
+"Rome.Override.BMT_CHAT_RETREAT" = "Odwrót";
+"Rome.Override.BMT_CHAT_ADVANCE" = "Natarcie";
+"Rome.Override.BMT_CHAT_ATTACK" = "Atak";
+"Rome.Override.BMT_CHAT_HELP" = "Zaoferuj pomoc";
+"Rome.Override.BMT_CHAT_SUPPORT_FLANK" = "Osłoń moją flankę.";
+"Rome.Override.BMT_CHAT_SUPPORT_ATTACK" = "Wesprzyj mój następny atak.";
+"Rome.Override.BMT_CHAT_SUPPORT_ADVANCE" = "Wesprzyj moje natarcie.";
+"Rome.Override.BMT_CHAT_RETREAT_FLANK" = "Cofnij się, by osłonić moją flankę.";
+"Rome.Override.BMT_CHAT_RETREAT_GENERAL" = "Natychmiast wycofaj wszystkie oddziały!";
+"Rome.Override.BMT_CHAT_ADVANCE_LINE" = "Nacieraj wzdłuż linii frontu.";
+"Rome.Override.BMT_CHAT_ADVANCE_KEEP_UP" = "Dotrzymaj kroku moim oddziałom.";
+"Rome.Override.BMT_CHAT_ATTACK_ALL" = "Zaatakuj dowolnego wroga.";
+"Rome.Override.BMT_CHAT_RETREAT_TO_POS" = "Wycofaj się na wskazaną pozycję.";
+"Rome.Override.BMT_CHAT_ADVANCE_TO_POS" = "Rusz na wskazaną pozycję.";
+"Rome.Override.BMT_CHAT_ATTACK_POS" = "Zaatakuj oddziały na wskazanej pozycji.";
+"Rome.Override.BMT_CHAT_USER" = "Własny rozkaz";
+"Rome.Override.BMT_CHAT_CANCEL" = "Anuluj";
+"Rome.Override.BMT_CHAT_HELP_BODY" = "Jestem tu, by pomóc. Powiedz mi, co mam zrobić.";
+"Rome.Override.BMT_CHAT_ALL_PLAYERS" = "Wszyscy gracze";
+
+/* Minimapa i widok taktyczny */
+"Rome.Override.BMT_RADAR" = "Minimapa";
+"Rome.InGame.First_Time_Minimap_Action_Text_01_Text1" = "Minimapa pokazuje pole bitwy z góry. Użyj przycisku „Mapa taktyczna”, aby przełączyć kamerę na widok z góry.";
+"Rome.InGame.First_Time_Minimap_Action_Text_01_Title" = "Minimapa";
+"Rome.InGame.HelpSheet_TacticalMap" = "Otwórz mapę taktyczną";
+"Rome.InGame.Tooltip_CloseMinimap" = "Zamknij minimapę";
+"Rome.InGame.Tooltip_OpenMinimap" = "Otwórz minimapę";
+"Rome.InGame.Tooltip_TacticalViewTitle" = "Mapa taktyczna";
+"Rome.InGame.Tooltip_ToggleMinimap" = "Rozwiń lub zwiń minimapę.";
+"Rome.Override.Radar_Map_Text_01_Text1" = "Minimapa pokazuje teren bitwy z góry, dzięki czemu widać położenie oddziałów i posiłków. Użyj przycisków plus i minus, aby przybliżyć lub oddalić widok.";
+
 /* Cele i daty bitew */
 "Rome.Override.BMT_CAPTURE_SETTLEMENT" = "Zdobądź osadę.";
 "Rome.Override.BMT_CONDITIONS" = "Cele bitwy";
