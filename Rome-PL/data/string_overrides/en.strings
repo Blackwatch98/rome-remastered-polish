@@ -6993,6 +6993,12 @@
 "Rome.Override.banner_captured" = "Orzeł Rzymu";
 "Rome.Override.civil_war_possible" = "Szansa na przejęcie władzy";
 
+/* Kryzys walutowy w kampanii podstawowej */
+"Rome.Override.roman_empire_unstable_currency" = "Kryzys walutowy!";
+"Rome.Override.roman_empire_unstable_currency_body" = "Poprzedni cesarze psuli monetę i prowadzili politykę inflacyjną. Zaufanie do naszego pieniądza zniknęło i mało kto chce się nim posługiwać. Niektórzy wrócili nawet do handlu wymiennego, tak mało warte jest zaufanie do rzymskiej monety!\n\nDopóki nie przywrócimy zaufania do monety, nie będzie można rekrutować kupców do handlu na obcych ziemiach.";
+"Rome.Override.roman_empire_stable_currency" = "Koniec kryzysu walutowego";
+"Rome.Override.roman_empire_stable_currency_body" = "Niedawne inwestycje w górnictwo przyniosły świetne rezultaty. Mamy surowce, by bić monety o wysokiej wartości kruszcu, i na całym świecie wraca zaufanie do rzymskiego pieniądza!\n\nMożesz już rekrutować kupców w osadach, które mają targowisko lub bardziej rozwinięty budynek handlowy.";
+
 /* Budynki administracji i obsługa osad */
 "Rome.Override.generic_repair" = "Napraw";
 "Rome.Override.generic_repair_desc" = "Napraw uszkodzenia budynku.";
