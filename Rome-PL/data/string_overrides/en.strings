@@ -5726,6 +5726,56 @@
 "Rome.Override.SMT_DOMINANT_RELIGION" = "Religia oficjalna";
 "Rome.Override.dominant_religion" = "Potęga wiary";
 
+/* Rozwój religii i pisma chrześcijańskie */
+"Rome.Override.PAPAL_PRIMACY_BODY" = "Papież, patriarcha Rzymu, ogłosił nową doktrynę, która daje mu pełnię władzy nad Kościołem chrześcijańskim. Utrzymuje, że jego władza pochodzi wprost od Boga, choć sprawuje ją człowiek. Wielu ludzi spoza najbliższego otoczenia papieża wyraziło zaniepokojenie tą decyzją.";
+"Rome.Override.SMT_EARTHQUAKE_IN_PONTUS_BODY" = "Papież, patriarcha Rzymu, ogłosił nową doktrynę, która daje mu pełnię władzy nad Kościołem chrześcijańskim. Utrzymuje, że jego władza pochodzi wprost od Boga, choć sprawuje ją człowiek. Wielu ludzi spoza najbliższego otoczenia papieża wyraziło zaniepokojenie tą decyzją.";
+"Rome.Override.SMT_EARTHQUAKE_IN_PONTUS_TITLE" = "Prymat papieża";
+"Rome.Override.A_NEW_RELIGION_TITLE" = "Nowa religia";
+"Rome.Override.A_NEW_RELIGION_BODY" = "Król Aśoka z dynastii Maurjów wysłał misjonarza do królestw hellenistycznych, by ogłosił, że jego najjaśniejsza wysokość osiągnęła „oświecenie” dzięki naukom „Buddy”. Misjonarz ma nieść tę błogą wiedzę ludziom żyjącym w nieświadomości. Wielu Greków drapie się po głowie i zastanawia, co to wszystko znaczy…";
+"Rome.Override.PATRICK_INTRODUCES_CHRISTIANITY_TO_IRELAND_TITLE" = "Patryk przynosi chrześcijaństwo do Irlandii";
+"Rome.Override.PAPAL_PRIMACY_TITLE" = "Prymat papieża";
+"Rome.Override.PATRICK_INTRODUCES_CHRISTIANITY_TO_IRELAND_BODY" = "Patrycjusz, zwany Patrykiem, powrócił do Irlandii z chrześcijańską Ewangelią. Wcześniej przebywał tam jako niewolnik. W wieku szesnastu lat Maewyn Succat zbiegł, pobierał nauki w klasztorach na kontynencie i przyjął imię Patrycjusz. Do Irlandii wrócił na polecenie, które otrzymał we śnie.";
+"Rome.Override.HERETICAL_BRITISH_MONK_DISAPPPEARS_BODY" = "Pelagiusz, rzymsko-brytyjski mnich i uczony, mógł zostać zamordowany z powodu swoich heretyckich nauk. Popełnił błąd, występując przeciw naukom Augustyna. Jego poglądy na życie i grzech miały wiele wspólnego z pogańskim stoicyzmem. Raz udało mu się uniknąć potępienia za herezję, jednak wspólny autorytet Augustyna i Hieronima doprowadził do jego ekskomuniki na synodzie w Kartaginie. Wkrótce potem Pelagiusz zaginął. Podejrzewa się, że padł ofiarą zbrodni.";
+"Rome.Override.NEW_TESTAMENT_FORMULATED_TITLE" = "Ustalono kanon Nowego Testamentu";
+"Rome.Override.THE_VULGATE_TITLE" = "Wulgata";
+"Rome.Override.HERETICAL_BRITISH_MONK_DISAPPPEARS_TITLE" = "Zaginął brytyjski mnich oskarżony o herezję";
+"Rome.Override.NEW_TESTAMENT_FORMULATED_BODY" = "Atanazy ukończył prace nad swoim wydaniem Nowego Testamentu i przedstawił kanon liczący 27 ksiąg. Pominięte teksty zaczęto nazywać apokryfami. Krążą pogłoski, że o wyborze ksiąg bardziej przesądziły interesy przywódców Kościoła niż sama doktryna.";
+"Rome.Override.THE_VULGATE_BODY" = "Hieronim ukończył przekład Starego i Nowego Testamentu z hebrajskiego i aramejskiego na łacinę. To ogromne dzieło, zwane versio vulgata, czyli Wulgatą, wkrótce stanie się powszechnie używaną wersją Biblii w Kościele. Niestety, pośpiech pozostawił w przekładzie błędy i nieścisłości.";
+
+/* Sobory i synody */
+"Rome.Override.COUNCIL_OF_CARTHAGE_BODY" = "Synod w Kartaginie uzupełnił doktrynę i praktyki Kościoła chrześcijańskiego. Po wnikliwej debacie uznano, że modlitwy za zmarłych pomagają im dostać się do nieba. Postanowiono także, że dusza zmarłego może odpokutować niektóre grzechy w czyśćcu, cierpiąc przez określony czas męki potępienia.";
+"Rome.Override.FIRST_COUNCIL_OF_CONSTANTINOPLE_TITLE" = "Pierwszy sobór konstantynopolitański";
+"Rome.Override.COUNCIL_OF_CARTHAGE_TITLE" = "Synod w Kartaginie";
+"Rome.Override.COUNCIL_OF_EPHESUS_TITLE" = "Sobór efeski";
+"Rome.Override.COUNCIL_OF_CHALCEDON_TITLE" = "Sobór chalcedoński";
+"Rome.Override.FIRST_COUNCIL_OF_CONSTANTINOPLE_BODY" = "Kościół chrześcijański zwołał sobór w Konstantynopolu, aby przypieczętować ostateczną klęskę arianizmu, uznanych za heretyckie nauk Ariusza, mistyka z III wieku. W 326 roku nakazano zniszczyć wszystkie jego pisma i zakazano wyznawania arianizmu. Jego nauki o naturze Chrystusa zyskały jednak wielu zwolenników, także wśród Gotów. Teraz ostatecznie je stłumiono.";
+"Rome.Override.COUNCIL_OF_EPHESUS_BODY" = "Sobór zwołany w Efezie potępił nauki chrześcijańskiego uczonego Nestoriusza jako heretyckie i sprzeczne z wiarą Kościoła. Nestoriusz twierdził, nieco zbyt otwarcie, że ludzka i boska natura Chrystusa są od siebie całkowicie oddzielone.";
+"Rome.Override.COUNCIL_OF_CHALCEDON_BODY" = "Sobór powszechny zebrał się w Chalcedonie i doprecyzował naukę Kościoła o osobie i dziele Chrystusa. Po rozważeniu wszystkich argumentów uznano w głosowaniu, że Chrystus był „prawdziwym człowiekiem i prawdziwym Bogiem”. Sobór podniósł także rangę patriarchatu Konstantynopola, powierzając mu zwierzchnictwo nad Pontem, Azją i Tracją.";
+"Rome.Override.SMT_PLAGUE_IN_MACEDONIA_BODY" = "Kościół chrześcijański zwołał sobór w Konstantynopolu, aby przypieczętować ostateczną klęskę arianizmu, uznanych za heretyckie nauk Ariusza, mistyka z III wieku. W 326 roku nakazano zniszczyć wszystkie jego pisma i zakazano wyznawania arianizmu. Jego nauki o naturze Chrystusa zyskały jednak wielu zwolenników, także wśród Gotów. Teraz ostatecznie je stłumiono.";
+"Rome.Override.SMT_PLAGUE_IN_MACEDONIA_TITLE" = "Pierwszy sobór konstantynopolitański";
+
+/* Prześladowania i zakazy kultu */
+"Rome.Override.PAGAN_PHILOSOPHER_MURDERED_BODY" = "Hypatia z Aleksandrii, filozofka platońska, matematyczka i astronomka, została zamordowana. Była poganką, kobietą i na swoje nieszczęście zbyt błyskotliwą osobą. Wystarczyło podejrzenie, że angażowała się w spór między Kościołem a władzami Aleksandrii. Grupa mnichów pobiła ją na śmierć, okaleczyła jej ciało odłamkami dachówek, a potem je spaliła. Tragiczna śmierć Hypatii oznacza przełom w podejściu do religii i tolerancji.";
+"Rome.Override.SMT_ERUPTION_AT_VESUVIUS_BODY" = "Hypatia z Aleksandrii, filozofka platońska, matematyczka i astronomka, została zamordowana. Była poganką, kobietą i na swoje nieszczęście zbyt błyskotliwą osobą. Wystarczyło podejrzenie, że angażowała się w spór między Kościołem a władzami Aleksandrii. Grupa mnichów pobiła ją na śmierć, okaleczyła jej ciało odłamkami dachówek, a potem je spaliła. Tragiczna śmierć Hypatii oznacza przełom w podejściu do religii i tolerancji.";
+"Rome.Override.SMT_ERUPTION_AT_ETNA_TITLE" = "Męczeństwo świętego Euzebiusza";
+"Rome.Override.SMT_ERUPTION_AT_VESUVIUS_TITLE" = "Zamordowano pogańską filozofkę";
+"Rome.Override.SMT_ERUPTION_AT_ETNA_BODY" = "Euzebiusz, biskup Samosaty w Syrii, poniósł śmierć męczeńską od dachówki rzuconej w niego podczas nabożeństwa. W 361 roku sprzeciwił się ariańskiemu cesarzowi Konstancjuszowi i odmówił wydania akt synodu w Antiochii, choć grożono mu utratą ręki. Jego nieugiętość wywarła na cesarzu takie wrażenie, że pozwolił mu odejść bez szwanku.";
+"Rome.Override.THE_SASSANID_MARTYRDOM_TITLE" = "Męczeństwo chrześcijan pod rządami Sasanidów";
+"Rome.Override.THE_MARTYRDOM_OF_SAINT_EUSEBIUS_TITLE" = "Męczeństwo świętego Euzebiusza";
+"Rome.Override.PAGAN_PHILOSOPHER_MURDERED_TITLE" = "Zamordowano pogańską filozofkę";
+"Rome.Override.THE_SASSANID_MARTYRDOM_BODY" = "Chcąc wyplenić chrześcijaństwo ze swoich ziem w Armenii, władca z dynastii Sasanidów skazał na śmierć wielu chrześcijan, w tym Józefa z Persji i osiemdziesięcioletniego biskupa Hnaity. Uważa się, że władca chciał w ten sposób zakpić z bezsilności Cesarstwa Rzymskiego. Ofiary torturowano, a następnie pobito na śmierć.";
+"Rome.Override.THE_MARTYRDOM_OF_SAINT_EUSEBIUS_BODY" = "Euzebiusz, biskup Samosaty w Syrii, poniósł śmierć męczeńską od dachówki rzuconej w niego podczas nabożeństwa. W 361 roku sprzeciwił się ariańskiemu cesarzowi Konstancjuszowi i odmówił wydania akt synodu w Antiochii, choć grożono mu utratą ręki. Jego nieugiętość wywarła na cesarzu takie wrażenie, że pozwolił mu odejść bez szwanku.";
+"Rome.Override.RITES_OF_BACCHUS_BANNED_BODY" = "Rzymski Senat uznał, że pijackie orgie urządzane podczas bachanaliów zaszły za daleko. Rozpusta i rozwiązłość oburzyły patrycjuszy na tyle, że postanowili działać. Od tej pory udział w obrzędach ku czci Bachusa będzie karany wygnaniem i utratą rzymskiego obywatelstwa.";
+"Rome.Override.SMT_A_NEW_RELIGION_TITLE" = "Męczeństwo chrześcijan pod rządami Sasanidów";
+"Rome.Override.SMT_A_NEW_RELIGION_BODY" = "Chcąc wyplenić chrześcijaństwo ze swoich ziem w Armenii, władca z dynastii Sasanidów skazał na śmierć wielu chrześcijan, w tym Józefa z Persji i osiemdziesięcioletniego biskupa Hnaity. Uważa się, że władca chciał w ten sposób zakpić z bezsilności Cesarstwa Rzymskiego. Ofiary torturowano, a następnie pobito na śmierć.";
+"Rome.Override.RITES_OF_BACCHUS_BANNED_TITLE" = "Zakazano obrzędów ku czci Bachusa";
+"Rome.Override.VESTAL_VIRGIN_STRUCK_DOWN_TITLE" = "Grom zabił westalkę";
+"Rome.Override.VESTAL_VIRGIN_STRUCK_DOWN_BODY" = "W Rzymie przesądy zawładnęły umysłami prostego ludu, odkąd piorun zabił młodą córkę ekwity. Przeprowadzono dochodzenie, uznano trzy westalki za winne złamania ślubów czystości i skazano je na śmierć. Wyrocznie zaleciły ponadto pogrzebanie żywcem greckich i galijskich par, aby przebłagać bogów. Jak dotąd wygląda na to, że poskutkowało.";
+"Rome.Override.THE_SERAPEUM_DESTROYED_TITLE" = "Zburzono Serapeum";
+"Rome.Override.FINAL_OLYMPIC_GAMES_HELD_TITLE" = "Ostatnie igrzyska olimpijskie";
+"Rome.Override.THE_SERAPEUM_DESTROYED_BODY" = "Chcąc położyć kres wpływom pogaństwa w Aleksandrii, tamtejszy biskup zabrał skarby z pogańskich świątyń i wystawił je w swoich kościołach. Podczas zamieszek poganie zabarykadowali się w Serapeum, wspaniałej świątyni poświęconej świętemu bykowi Apisowi. Pozwolono im bezpiecznie odejść, po czym złamano obietnicę ocalenia świątyni. Chrześcijański tłum burzył ją kamień po kamieniu.";
+"Rome.Override.FINAL_OLYMPIC_GAMES_HELD_BODY" = "Igrzyska olimpijskie, urządzane co cztery lata od co najmniej tysiąca lat, dobiegły końca. Cesarz uznał je za święto pogańskie.";
+
 /* Budynki administracji i obsługa osad */
 "Rome.Override.generic_repair" = "Napraw";
 "Rome.Override.generic_repair_desc" = "Napraw uszkodzenia budynku.";
