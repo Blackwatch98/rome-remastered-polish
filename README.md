@@ -22,7 +22,7 @@ Planowane tłumaczenie obejmuje:
 
 | Gra lub dodatek | Opracowane | Sprawdzone w grze | Status |
 | --- | ---: | ---: | --- |
-| Rome (gra podstawowa) | 9827 | 9526 | Suma wpisów z tabeli podstawowego Rome, także z rozpoczętych obszarów |
+| Rome (gra podstawowa) | 9827 | 9823 | Suma wpisów z tabeli podstawowego Rome, także z rozpoczętych obszarów |
 | Barbarian Invasion | 104 | 104 | Dyplomacja Hunów i nomadów |
 | Alexander | 0 | 0 | Zinwentaryzowana kolejka dodatku jest poniżej |
 
@@ -138,11 +138,11 @@ Pliki źródłowe moda zawierają łącznie **9953 kluczy**, liczonych osobno w 
 | Dowodzenie, natarcie i obrona | 92/92 (100%) | 92/92 (100%) | Poziomy dowodzenia, zdolność do prowadzenia natarcia i obrony, ich efekty, przydomki oraz komunikaty o zmianach. |
 | Zasadzki i oblężenia | 66/66 (100%) | 66/66 (100%) | Przygotowanie zasadzek, szturmowanie i obrona murów oraz komunikaty o zdobyciu najwyższych poziomów. |
 | Dyscyplina, odwaga i temperament dowódców | 106/106 (100%) | 106/106 (100%) | Dyscyplina, morale, odwaga, strach, pracowitość, szał bojowy i charyzma wodzów. |
-| Zarządzanie osadami, budowa i inżynieria | 57/57 (100%) | 0/57 (0%) | Administracja osad, koszty budowy, stan sanitarny i inżynieria oblężnicza. |
-| Podatki, rolnictwo, górnictwo i handel | 72/72 (100%) | 0/72 (0%) | Wpływ zarządców na pobór podatków, plony oraz dochody z kopalń i handlu. |
-| Sprawiedliwość i styl rządzenia | 57/57 (100%) | 0/57 (0%) | Wyroki, porządek publiczny, bezpieczeństwo oraz surowość i dobroć władców. |
-| Wykształcenie i umiejętności techniczne | 59/59 (100%) | 0/59 (0%) | Strategia, taktyka, matematyka, filozofia przyrody, logistyka i architektura. |
-| Oratorstwo, polityka i agitacja | 52/52 (100%) | 0/52 (0%) | Przemowy, retoryka, popularność wśród ludu i w Senacie oraz szanse na urzędy senatorskie. |
+| Zarządzanie osadami, budowa i inżynieria | 57/57 (100%) | 57/57 (100%) | Administracja osad, koszty budowy, stan sanitarny i inżynieria oblężnicza. |
+| Podatki, rolnictwo, górnictwo i handel | 72/72 (100%) | 72/72 (100%) | Wpływ zarządców na pobór podatków, plony oraz dochody z kopalń i handlu. |
+| Sprawiedliwość i styl rządzenia | 57/57 (100%) | 57/57 (100%) | Wyroki, porządek publiczny, bezpieczeństwo oraz surowość i dobroć władców. |
+| Wykształcenie i umiejętności techniczne | 59/59 (100%) | 59/59 (100%) | Strategia, taktyka, matematyka, filozofia przyrody, logistyka i architektura. |
+| Oratorstwo, polityka i agitacja | 52/52 (100%) | 52/52 (100%) | Przemowy, retoryka, popularność wśród ludu i w Senacie oraz szanse na urzędy senatorskie. |
 | Krótkie opisy frakcji i ich armii | 47 | 47 | 26 wpisów w `en.strings` i 21 w `expanded_bi.txt`. |
 | Nazwy frakcji | 21 | 21 | Nazwy podstawowego Rome w `expanded_bi.txt`, używane m.in. nad komunikatem blokady. |
 | Nazwy akcji i kategorii skrótów | 190/190 (100%) | 190/190 (100%) | `shortcut.txt`, 203 wpisy z uwzględnieniem powtórzonych kluczy. |
@@ -185,7 +185,7 @@ Liczniki poniżej obejmują wskazane pliki lub rodziny kluczy. Opracowane wpisy 
 | Interfejs bitwy | 440/440 (100%) | 440/440 (100%) | Klucze z battle.txt i building_battle.txt. Przypisane testy obejmują rozstawianie, rozkazy, posiłki, odwrót, zakończenie bitwy, stany oddziałów i zdolności specjalne oraz wcześniejsze wpisy kart i typów jednostek. Opracowano wszystkie 292 wpisy z battle.txt i 148 nazw z building_battle.txt, w tym cztery zatwierdzone w oryginale. |
 | Podpowiedzi sterowania i interfejsu | 54/241 (22%) | 53/241 (22%) | Klucze z cursor_action_tooltips.txt i tooltips.txt. |
 | Wydarzenia kampanii | 1096/1575 (69,6%) | 1091/1575 (69,3%) | Mianownik obejmuje wszystkie wpisy w tabelach współdzielonych. Opracowany zakres podstawowego Rome obejmuje nowe tłumaczenia i tytuły zachowane w oryginale. W inwentaryzacji wyodrębniono 358 tekstów Barbarian Invasion i 121 wpisów technicznych. |
-| Cechy postaci | 559/1944 (28,8%) | 262/1944 (13,5%) | Nazwy poziomów, opisy i efekty z export_vnvs.txt. Osobno sprawdzić uzupełnienia Feral. |
+| Cechy postaci | 559/1944 (28,8%) | 559/1944 (28,8%) | Nazwy poziomów, opisy i efekty z export_vnvs.txt. Osobno sprawdzić uzupełnienia Feral. |
 | Świta i przedmioty | 2/756 (0,3%) | 0/756 (0%) | Nazwy, opisy i efekty z export_ancillaries.txt. |
 | Imiona i przydomki | 2/3223 (0,1%) | 0/3223 (0%) | Klucze z names.txt i names_feral.txt. Do pracy zalicza się też zatwierdzanie oryginalnych form. |
 | Tytuły i opisy kampanii | 26/33 (79%) | 26/33 (79%) | Klucze z campaign_descriptions.txt. Obejmuje Synów Marsa i wpisy Caesar in Gaul do sprawdzenia. |
