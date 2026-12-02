@@ -5644,6 +5644,48 @@
 "Rome.Override.disaster_famine_body_egyptian" = "Głód osłabił lud. Wielu zachorowało i zmarło. To z pewnością sprawka czarowników i mrocznych wyznawców Seta!";
 "Rome.Override.disaster_famine_body_eastern" = "Z pewnością działali tu złoczyńcy, którzy sprowadzili chorobę na bydło i sprawili, że plony uschły na polach!";
 
+/* Niepokoje, bunty załóg, najazdy i rozbój */
+"Rome.InGame.Disaster_barbarian_horde_filter" = "Klęska: horda barbarzyńców";
+"Rome.InGame.Disaster_brigands_filter" = "Klęska: rozbójnicy";
+"Rome.InGame.Disaster_disorder_filter" = "Klęska: niepokoje";
+"Rome.InGame.Disaster_mutiny_filter" = "Klęska: bunt załogi";
+"Rome.InGame.Disaster_pirates_filter" = "Klęska: piraci";
+"Rome.Override.disaster_pirates_body_greek" = "Kupcy słusznie oburzają się, że podli piraci napadają na ich statki i je plądrują! To smutny dzień, gdy Grecy nie mogą dowieść, że władają morzem!";
+"Rome.Override.disaster_disorder" = "Niepokoje społeczne";
+"Rome.Override.disaster_mutiny" = "Bunt na pełnym morzu!";
+"Rome.Override.disaster_barbarian_horde" = "Dostrzeżono hordę barbarzyńców";
+"Rome.Override.disaster_pirates" = "Dostrzeżono piratów";
+"Rome.Override.disaster_brigands" = "Dostrzeżono rozbójników";
+"Rome.Override.disaster_disorder_body_roman" = "Ledwie udaje się utrzymać osadę pod kontrolą! Rzymskie prawo ustąpiło miejsca bezprawiu.";
+"Rome.Override.disaster_disorder_body_barbarian" = "W osadzie wrze! Mieszkańcy są wzburzeni i wściekli z powodu tego, jak ich potraktowano.";
+"Rome.Override.disaster_disorder_body_carthaginian" = "Dawny gwar dochodowego handlu ucichł. W osadzie słychać jedynie pomruki niezadowolenia. Tak rozgniewani ludzie mogą dopuścić się zdrady.";
+"Rome.Override.disaster_disorder_body_greek" = "Spory są wśród Greków rzeczą naturalną, lecz mieszkańcy tej osady stali się opryskliwi, kłótliwi i krnąbrni. Może nawet knują bunt!";
+"Rome.Override.disaster_disorder_body_egyptian" = "Wdzięcznym poddanym faraona nie przystoją zamęt i niezadowolenie z jego dobroczynnych rządów…";
+"Rome.Override.disaster_disorder_body_eastern" = "Osada ledwie pozostaje pod kontrolą. Malkontenci otwarcie mówią o zdradzie, a nieposłuszeństwo i zamęt stały się codziennością!";
+"Rome.Override.disaster_mutiny_body_roman" = "Twoi marynarze zgoła po nierzymsku wzgardzili obowiązkiem i honorem. Zbuntowali się i zasłużyli, by spocząć na dnie morza.";
+"Rome.Override.disaster_mutiny_body_barbarian" = "Twoi marynarze zwrócili się przeciwko dowódcom. Podnieśli bunt i nie będą już słuchać rozkazów!";
+"Rome.Override.disaster_mutiny_body_carthaginian" = "Marynarze podnieśli bunt przeciwko kapitanom. Zasługują na karę za ten głupi czyn, który nikomu nie przyniósł korzyści!";
+"Rome.Override.disaster_mutiny_body_greek" = "Twoi marynarze podnieśli bunt, dowodząc przywiązania do zasad greckiej demokracji i niewielkiej lojalności wobec kapitanów!";
+"Rome.Override.disaster_mutiny_body_egyptian" = "Zuchwali marynarze podnieśli bunt i odwrócili się od oficerów i kapitanów faraona!";
+"Rome.Override.disaster_mutiny_body_eastern" = "Twoi marynarze podnieśli bunt przeciwko kapitanom. Gdyby na świecie istniała sprawiedliwość, wszyscy poszliby na dno.";
+"Rome.Override.disaster_barbarian_horde_body_roman" = "Bogowie z pewnością karzą nas za ciężką zniewagę, nękając prawych ludzi hordami brudnych i cuchnących barbarzyńców!";
+"Rome.Override.disaster_barbarian_horde_body_barbarian" = "Pojawiła się horda silnych wojowników. Są liczni i zaciekli. Tym większe będzie nasze zwycięstwo, gdy ich rozgromimy!";
+"Rome.Override.disaster_barbarian_horde_body_carthaginian" = "Pojawiła się horda niemytych barbarzyńców. Są liczni, zaciekli i aż nazbyt chętni, by położyć ręce na naszym ciężko zdobytym bogactwie!";
+"Rome.Override.disaster_barbarian_horde_body_greek" = "Bogowie z pewnością nas karzą, skoro pozwalają, by horda niemytych barbarzyńców w portkach, bełkoczących od rzeczy, zagrażała naszej ziemi!";
+"Rome.Override.disaster_barbarian_horde_body_egyptian" = "Niegodziwi wyznawcy Seta musieli mieć zły dzień, skoro podburzyli tylu barbarzyńców przeciwko Egiptowi.";
+"Rome.Override.disaster_barbarian_horde_body_eastern" = "Barbarzyńcy u bram! Naszym ziemiom zagrażają te przeklęte demony w ludzkiej skórze!";
+"Rome.Override.disaster_pirates_body_roman" = "Rzymscy kupcy, i słusznie, skarżą się na straty, jakie handel ponosi wskutek napaści podłych piratów!";
+"Rome.Override.disaster_pirates_body_barbarian" = "Nasi kupcy biadolą, że padają łupem piratów! Niech te stare baby wreszcie chwycą za miecze i przestaną jęczeć!";
+"Rome.Override.disaster_pirates_body_carthaginian" = "Nasi kupcy słusznie wołają, że piraci doprowadzają ich do ruiny! Ciężkie nastały czasy, skoro kupiec nie może wypłynąć w morze bez obawy o życie!";
+"Rome.Override.disaster_pirates_body_egyptian" = "Nasi kupcy skarżą się, że zuchwali piraci zagrażają ich statkom. Straty wynagradza im jednak miłość, jaką faraon darzy wszystkich poddanych.";
+"Rome.Override.disaster_pirates_body_eastern" = "Nasi kupcy są w rozpaczy! Niegodziwi piraci bezkarnie kradną ich ładunki i zatapiają statki!";
+"Rome.Override.disaster_brigands_body_roman" = "Kupcy mają pełne prawo skarżyć się na opieszałość w egzekwowaniu rzymskiego prawa. Bandyci i rozbójnicy napadają na podróżnych!";
+"Rome.Override.disaster_brigands_body_barbarian" = "Nasi kupcy skarżą się, że na drogach między osadami nie jest bezpiecznie. Po wzgórzach grasują bandyci i rozbójnicy!";
+"Rome.Override.disaster_brigands_body_carthaginian" = "Nasi kupcy słusznie wołają, że napaści rozbójników doprowadzają ich do ruiny! Bogactwa trzeba strzec, inaczej przepadnie!";
+"Rome.Override.disaster_brigands_body_greek" = "Greccy kupcy słusznie skarżą się, że rozbójnicy na nich napadają i pozbawiają ich towaru i dobytku.";
+"Rome.Override.disaster_brigands_body_egyptian" = "Nasi kupcy skarżą się, że zuchwali rozbójnicy zagrażają ich zarobkom, chociaż faraon orzekł, że to niemożliwe.";
+"Rome.Override.disaster_brigands_body_eastern" = "Nasi kupcy wzywają pomocy! Na ich karawany napadają bandy rozbójników!";
+
 /* Budynki administracji i obsługa osad */
 "Rome.Override.generic_repair" = "Napraw";
 "Rome.Override.generic_repair_desc" = "Napraw uszkodzenia budynku.";
