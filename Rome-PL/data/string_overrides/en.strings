@@ -5686,6 +5686,46 @@
 "Rome.Override.disaster_brigands_body_egyptian" = "Nasi kupcy skarżą się, że zuchwali rozbójnicy zagrażają ich zarobkom, chociaż faraon orzekł, że to niemożliwe.";
 "Rome.Override.disaster_brigands_body_eastern" = "Nasi kupcy wzywają pomocy! Na ich karawany napadają bandy rozbójników!";
 
+/* Religia osad i nawracanie */
+"Rome.InGame.Religion" = "Religia";
+"Rome.InGame.ReligionFrame_ConversionRating" = "Współczynnik nawracania";
+"Rome.InGame.ReligionFrame_NewBuilding" = "Nowy budynek";
+"Rome.InGame.ReligionFrame_NewCharacter" = "Nowa postać";
+"Rome.InGame.ReligionFrame_Title" = "Religia osady";
+"Rome.InGame.ReligionX" = "Religia (#{religion})";
+"Rome.InGame.Religion_BreakdownOfBelief" = "Udział poszczególnych wyznań";
+"Rome.InGame.Religion_SettlementConversionStrength" = "Siła nawracania w osadzie";
+"Rome.Override.SMT_STATE_ICON_FACTION_LEADER_WRONG_RELIGION" = "Przywódca frakcji wyznaje inną religię niż oficjalna religia osady";
+"Rome.Override.SMT_STATE_ICON_GOVERNOR_WRONG_RELIGION" = "Namiestnik wyznaje inną religię niż oficjalna religia osady";
+"Rome.Override.SMT_SUPRESSES_RELIGIOUS_CONVERSION" = "Nawracanie:";
+"Rome.Override.SMT_PREDICTED_CONVERSION_STRENGTH" = "Przewidywana siła nawracania: %d";
+"Rome.Override.SMT_CONVERSION_BUILDINGS" = "Budowle sakralne";
+"Rome.Override.SMT_CONVERSION_CHARACTERS" = "Postacie w regionie";
+"Rome.Override.SMT_CONVERSION_REGIONS" = "Sąsiednie regiony";
+"Rome.Override.SMT_CONVERSION_GAMES" = "Organizowane igrzyska";
+"Rome.Override.SMT_OFFICIAL_RELIGION_FACTOR_RELIGIOUS_BUILDING" = "Zależy od świątyni lub kaplicy";
+"Rome.Override.SMT_OFFICIAL_RELIGION_FACTOR_GOVERNOR" = "Zależy od namiestnika";
+"Rome.Override.SMT_OFFICIAL_RELIGION_FACTOR_LEADER" = "Zależy od przywódcy frakcji";
+"Rome.Override.SMT_OFFICIAL_RELIGION_FACTOR_WORLD" = "Zależy od dominującej religii świata";
+"Rome.Override.CHRISTIAN_LABEL" = "Chrześcijaństwo";
+"Rome.Override.CHRISTIAN_ORDER" = "Chrześcijaństwo poprawia porządek publiczny w tej osadzie";
+"Rome.Override.CHRISTIAN_UNREST" = "Chrześcijaństwo wywołuje niepokoje w tej osadzie";
+"Rome.Override.PAGAN_LABEL" = "Pogaństwo";
+"Rome.Override.PAGAN_ORDER" = "Pogaństwo poprawia porządek publiczny w tej osadzie";
+"Rome.Override.PAGAN_UNREST" = "Pogaństwo wywołuje niepokoje w tej osadzie";
+"Rome.Override.SMT_CAPABILITY_CONSTRUCTION_TIME_BONUS_RELIGIOUS" = "Czas budowy obiektów sakralnych";
+"Rome.Override.SMT_SUPRESSES_RELIGIOUS_UNREST" = "Łagodzi niepokoje religijne:";
+
+/* Zmiany wyznania i niepokoje religijne */
+"Rome.InGame.Dominant_religion_filter" = "Różne: dominująca religia";
+"Rome.Override.dominant_religion_body_barbarian" = "Wiara potrafi poruszyć ludzkie serca. Ta religia stała się dominującym wyznaniem większości mieszkańców znanego świata.";
+"Rome.Override.dominant_religion_body_carthaginian" = "Wiara potrafi poruszyć ludzkie serca. Ta religia stała się dominującym wyznaniem większości mieszkańców znanego świata.";
+"Rome.Override.dominant_religion_body_eastern" = "Wiara potrafi poruszyć ludzkie serca. Ta religia stała się dominującym wyznaniem większości mieszkańców znanego świata.";
+"Rome.Override.dominant_religion_body_roman" = "Wiara potrafi poruszyć ludzkie serca. Ta religia stała się dominującym wyznaniem większości mieszkańców znanego świata.";
+"Rome.Override.Religious_Unrest_Text_01_Text1" = "Generałowie i namiestnicy mogą zyskać cechy oraz członków świty, którzy wpływają na stosunki między wyznawcami różnych religii na twoich ziemiach. Poziom niepokojów religijnych widać w panelu szczegółów osady. Jeśli zbytnio wzrośnie, mogą wybuchnąć zamieszki. Budowle sakralne pomagają zaspokoić potrzeby mieszkańców, ale trzeba też zwracać uwagę na wyznanie namiestnika i ludności.";
+"Rome.Override.SMT_DOMINANT_RELIGION" = "Religia oficjalna";
+"Rome.Override.dominant_religion" = "Potęga wiary";
+
 /* Budynki administracji i obsługa osad */
 "Rome.Override.generic_repair" = "Napraw";
 "Rome.Override.generic_repair_desc" = "Napraw uszkodzenia budynku.";
