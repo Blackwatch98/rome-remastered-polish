@@ -5554,6 +5554,96 @@
 "Rome.Override.settlement_occupied_body_egyptian" = "Ku nieukojonemu żalowi faraona osada została zajęta, a jego poddani cierpią teraz z powodu jawnych i licznych okrucieństw zdobywcy.";
 "Rome.Override.settlement_occupied_body_eastern" = "Zdobywca zawłaszczył osadę, a nasz lud w rozpaczy cierpi przez jego liczne okrucieństwa!";
 
+/* Trzęsienia ziemi i erupcje wulkanów */
+"Rome.InGame.Disaster_earthquake_filter" = "Klęska: trzęsienie ziemi";
+"Rome.InGame.Disaster_volcano_filter" = "Klęska: erupcja wulkanu";
+"Rome.InGame.Watchtower_Build_Fail_Volcano" = "Na wulkanie nie można zbudować fortu ani wieży strażniczej";
+"Rome.Override.SMT_EARTHQUAKE_IN_IBERIA_TITLE" = "Trzęsienie ziemi w Iberii";
+"Rome.Override.SMT_EARTHQUAKE_IN_IBERIA_BODY" = "Potężne trzęsienie ziemi nawiedziło iberyjskie miasto Sagunt. Nie ma wątpliwości, że zesłał je Neptun. Wiele osób zginęło, a świątynia runęła.";
+"Rome.Override.disaster_earthquake" = "Trzęsienie ziemi";
+"Rome.Override.disaster_volcano" = "Erupcja wulkanu";
+"Rome.Override.disaster_earthquake_body_roman" = "Trzęsienie ziemi wyrządziło straszliwe szkody. Czym rozgniewaliśmy bogów, że aż kazali ziemi jęczeć i drżeć?";
+"Rome.Override.disaster_earthquake_body_barbarian" = "Bogowie wpadli w gniew, a ziemia trzęsie się z przerażającą siłą! Żaden człowiek nie zdoła się oprzeć takiej zapalczywości!";
+"Rome.Override.disaster_earthquake_body_carthaginian" = "Młoty w kuźni Kothara-wa-Chasisa muszą pracować bez wytchnienia, skoro sama ziemia tak gwałtownie drży!";
+"Rome.Override.disaster_earthquake_body_greek" = "Ziemia drży tak, jak musiała drżeć, gdy sami bogowie obalili tytanów!";
+"Rome.Override.disaster_earthquake_body_egyptian" = "Ziemia się zatrzęsła i wyrządziła wielkie szkody, zanim faraon zdążył przemówić i ją uspokoić.";
+"Rome.Override.disaster_earthquake_body_eastern" = "Bogowie rozgniewali się na ludzi i sprawili, że sama ziemia drży i jęczy!";
+"Rome.Override.disaster_volcano_body_roman" = "Wulkan wybuchł, siejąc spustoszenie. Najwyraźniej ktoś lub coś rozgniewało Wulkana!";
+"Rome.Override.disaster_volcano_body_barbarian" = "Sama ziemia pluje ogniem! Bogowie musieli mieć ważny powód, by ukarać wszystkich ludzi w ten sposób!";
+"Rome.Override.disaster_volcano_body_carthaginian" = "Wulkan wyrzuca z siebie ogień. Tylko bogowie mogli zesłać taką klęskę w ramach kary!";
+"Rome.Override.disaster_volcano_body_greek" = "Bogowie karzą śmiertelników, którzy ośmielili się budować zbyt blisko wrót podziemi.";
+"Rome.Override.disaster_volcano_body_egyptian" = "Bogowie muszą być rozgniewani, skoro ziemia wyrzuca ogień i dym, lecz słowa faraona uśmierzą ich gniew.";
+"Rome.Override.disaster_volcano_body_eastern" = "Wulkan wybuchł, wyrzucając ogień i zabójcze wyziewy, które palą i trują ludzi oraz zwierzęta!";
+"Rome.Override.ERUPTION_AT_ETNA_TITLE" = "Erupcja Etny";
+"Rome.Override.EARTHQUAKE_IN_PONTUS_TITLE" = "Trzęsienie ziemi w Poncie";
+"Rome.Override.ERUPTION_AT_VESUVIUS_TITLE" = "Erupcja Wezuwiusza";
+"Rome.Override.EARTHQUAKE_IN_IBERIA_TITLE" = "Trzęsienie ziemi w Iberii";
+"Rome.Override.ERUPTION_AT_ETNA_BODY" = "Wulkan, bóg ognia, wywołał erupcję Etny i zniszczył greckie miasto Naksos! Tysiące ludzi zginęły pod potokami rozżarzonej lawy.";
+"Rome.Override.EARTHQUAKE_IN_PONTUS_BODY" = "Potężne trzęsienia ziemi nawiedziły Pont i pochłonęły wiele ofiar. To niewątpliwie znak gniewu Posejdona.";
+"Rome.Override.ERUPTION_AT_VESUVIUS_BODY" = "Herkulanum zniknęło pod popiołami Wezuwiusza, a ogromna fala w zatoce wyrządziła wielkie szkody w Messynie. To znak gniewu zarówno Neptuna, jak i Wulkana.";
+"Rome.Override.EARTHQUAKE_IN_IBERIA_BODY" = "Potężne trzęsienie ziemi nawiedziło iberyjskie miasto Sagunt. Nie ma wątpliwości, że zesłał je Neptun. Wiele osób zginęło, a świątynia runęła.";
+"Rome.Override.UI_GROUND_TYPE_VOLCANO" = "WULKAN";
+
+/* Powodzie i sztormy */
+"Rome.InGame.Disaster_flood_filter" = "Klęska: powódź";
+"Rome.InGame.Disaster_storm_filter" = "Klęska: sztorm";
+"Rome.InGame.Watchtower_Build_Fail_Flood" = "Na zalanym obszarze nie można zbudować fortu ani wieży strażniczej";
+"Rome.Override.disaster_flood" = "Gwałtowna powódź";
+"Rome.Override.disaster_storm" = "Sztorm";
+"Rome.Override.disaster_flood_body_roman" = "Czym obraziliśmy bogów, że zesłali na nas powódź i dopuścili do tak wielkich zniszczeń?";
+"Rome.Override.disaster_flood_body_barbarian" = "Bogowie morza, rzek i nieba muszą być wielce rozgniewani na nasz lud, skoro zesłali tak straszliwe powodzie. Może czas złożyć im nowe ofiary?";
+"Rome.Override.disaster_flood_body_carthaginian" = "Powodzie zalały sporą część ziemi i pochłonęły jej bogactwo. Bogowie musieli poczuć się urażeni, skoro zesłali takie nieszczęście!";
+"Rome.Override.disaster_flood_body_greek" = "Wody wezbrały i żaden śmiertelnik nie zdoła powstrzymać tego przejawu gniewu bogów.";
+"Rome.Override.disaster_flood_body_egyptian" = "Wody wezbrały, lecz życzliwość faraona uspokoiła powódź i przyniosła ulgę jego poddanym.";
+"Rome.Override.disaster_flood_body_eastern" = "Straszliwa powódź w kilka dni zniweczyła dorobek wielu lat ludzkiej pracy.";
+"Rome.Override.disaster_storm_body_roman" = "Nadszedł straszliwy sztorm. Bogowie musieli się rozgniewać z powodu jakiejś ujmy na honorze Rzymu i rzymskich obyczajach.";
+"Rome.Override.disaster_storm_body_barbarian" = "Bogowie wiatru i burzy wyją! Z pewnością nie okazano im należnej czci, skoro zsyłają takie sztormy na nasz lud!";
+"Rome.Override.disaster_storm_body_carthaginian" = "Tak straszliwe sztormy są przestrogą od bogów. Przypominają, że człowiek nie włada tym światem!";
+"Rome.Override.disaster_storm_body_greek" = "Tak straszliwy sztorm jest oznaką gniewu Eola i jego niezadowolenia ze śmiertelników!";
+"Rome.Override.disaster_storm_body_egyptian" = "To z pewnością słudzy Seta ściągnęli ten straszliwy sztorm na lud Egiptu i jego obrońcę, faraona.";
+"Rome.Override.disaster_storm_body_eastern" = "Duchy wiatrów muszą nienawidzić ludzi, skoro zesłały sztorm, który zmiótł okręty z morza!";
+
+/* Pożary i powiadomienia o klęskach */
+"Rome.InGame.Character_dies_disaster_filter" = "Postać: śmierć wskutek klęski";
+"Rome.InGame.Disaster_fire_filter" = "Klęska: pożar";
+"Rome.InGame.DISASTER_REPORT_filter" = "Osada: zamieszki";
+"Rome.Override.Incoming_Message_Disaster_Text_01_Text1" = "Nadeszła klęska! Sprawdź dotknięte nią osady. Uszkodzone budynki mogą zmniejszyć dochody. Rozważ obniżenie podatków, by ułatwić odbudowę i ograniczyć ryzyko zamieszek.";
+"Rome.Override.disaster_fire" = "Rozległy pożar";
+"Rome.Override.disaster_report" = "Niepokoje społeczne";
+"Rome.Override.disaster_fire_body_roman" = "Bogini Fortuna, jak to ma w zwyczaju, okazała się kapryśna i straszliwy pożar spustoszył tę osadę.";
+"Rome.Override.disaster_fire_body_barbarian" = "Bogowie mają doprawdy osobliwe poczucie humoru! W osadzie wybuchł straszliwy pożar.";
+"Rome.Override.disaster_fire_body_carthaginian" = "Straszliwy pożar pochłonął dorobek i zyski wielu lat. Trudno czasem pojąć kaprysy bogów.";
+"Rome.Override.disaster_fire_body_greek" = "Wybuchł niszczycielski pożar. Wielu ludzi utraciło w płomieniach rzeczy, których nic im nie zastąpi.";
+"Rome.Override.disaster_fire_body_egyptian" = "Pożar sprowadził cierpienie i nieszczęście na wielu ludzi, lecz łagodne słowa faraona pomogły złagodzić jego skutki.";
+"Rome.Override.disaster_fire_body_eastern" = "Wybuchł straszliwy pożar, przynosząc ból i niedolę wielu pracowitym ludziom.";
+"Rome.Override.character_dies_disaster_body_roman" = "Nadeszła klęska! Kapryśni bogowie uznali, że czas tego Rzymianina dobiegł końca! Musiał ich czymś obrazić…";
+"Rome.Override.character_dies_disaster_body_barbarian" = "Bogowie zesłali na nas klęskę, w której zginął ten człowiek. Taka była ich wola, choć to marna śmierć dla wojownika!";
+"Rome.Override.character_dies_disaster_body_carthaginian" = "Nadeszła klęska i nikt nie był bezpieczny! Ten człowiek nie żyje. Bogowie zabrali go, gdy taka była ich wola.";
+"Rome.Override.character_dies_disaster_body_greek" = "Ten człowiek musiał czymś obrazić bogów, skoro pozwolili mu zginąć w tej klęsce jak komuś bez znaczenia.";
+"Rome.Override.character_dies_disaster_body_egyptian" = "Klęska nie zważa na pozycję. Ten człowiek zginął. Bogowie wiedzą, co czynią, ale szkoda, gdy tracimy kogoś takiego.";
+"Rome.Override.character_dies_disaster_body_eastern" = "Los bywa kapryśny, lecz nie sposób sprzeciwić się woli bogów. Ten człowiek zginął wraz z wieloma innymi wskutek straszliwej klęski.";
+"Rome.Override.disaster_report_body_roman" = "Zamieszki ogarnęły całe imperium. Twój własny lud plądruje budynki publiczne i nastaje na życie swoich zwierzchników!\nNastępujące osady wymagają twojej uwagi:";
+"Rome.Override.disaster_report_body_barbarian" = "Twój lud wszczyna zamieszki w wielu miejscach. Co za niewdzięczne świnie! Wszczynają burdy, podpalają, rabują, a nawet zabijają. Takie rzeczy przystoją tylko wojownikom!\nTe osady wymagają twojej pilnej uwagi:";
+"Rome.Override.disaster_report_body_carthaginian" = "W wielu osadach wybuchły zamieszki. Mieszkańcy wyszli na ulice wbrew twojej władzy.\nTrzeba pilnie przywrócić porządek w następujących osadach:";
+"Rome.Override.disaster_report_body_eastern" = "Zamieszki rozlały się po twoich ziemiach. Ludzie zapomnieli, jakie miejsce im przystoi w porządku świata. Trzeba znów nauczyć ich posłuszeństwa!\nTrzeba pilnie przywrócić porządek w następujących osadach:";
+"Rome.Override.Incoming_Message_Disaster_Text_01_Title" = "Klęska!";
+
+/* Głód i niedobory żywności */
+"Rome.InGame.Disaster_famine_filter" = "Klęska: głód";
+"Rome.Override.SMT_FAMINE_THREAT_OK" = "Brak";
+"Rome.Override.SMT_FAMINE_THREAT_HUNGRY" = "Niedobór żywności";
+"Rome.Override.SMT_FAMINE_THREAT_FAMINE_1" = "Niewielki głód";
+"Rome.Override.SMT_FAMINE_THREAT_FAMINE_2" = "Głód";
+"Rome.Override.disaster_famine" = "Głód";
+"Rome.Override.SMT_FAMINE_THREAT_FAMINE_3" = "Wielki głód";
+"Rome.Override.SMT_FAMINE_THREAT" = "Zagrożenie głodem";
+"Rome.Override.disaster_famine_body_roman" = "Nastał straszliwy głód. Prości ludzie zjadają już wszystkie koty, psy i szczury, jakie uda im się złapać. Czy to nie znak niezadowolenia bogów?";
+"Rome.Override.disaster_famine_body_barbarian" = "Straszliwy głód zbiera liczne ofiary. Zjedzono już wszystkie zwierzęta, a ludzie szukają jadalnych korzeni i traw. Bogowie musieli się rozgniewać, skoro tak nisko upadliśmy!";
+"Rome.Override.disaster_famine_body_carthaginian" = "Nastał głód. Nawet najbogatsi nie kupią zboża od kupców, skoro kupcy go nie mają!";
+"Rome.Override.disaster_famine_body_greek" = "Demeter z pewnością odwróciła się od naszego ludu, skoro pozwala tylu ludziom chorować i umierać z głodu.";
+"Rome.Override.disaster_famine_body_egyptian" = "Głód osłabił lud. Wielu zachorowało i zmarło. To z pewnością sprawka czarowników i mrocznych wyznawców Seta!";
+"Rome.Override.disaster_famine_body_eastern" = "Z pewnością działali tu złoczyńcy, którzy sprowadzili chorobę na bydło i sprawili, że plony uschły na polach!";
+
 /* Budynki administracji i obsługa osad */
 "Rome.Override.generic_repair" = "Napraw";
 "Rome.Override.generic_repair_desc" = "Napraw uszkodzenia budynku.";
