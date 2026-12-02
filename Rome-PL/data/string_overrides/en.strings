@@ -5809,6 +5809,88 @@
 "Rome.Override.SMT_GREAT_LIBRARY_COMPLETED_TITLE" = "Notitia Dignitatum";
 "Rome.Override.SMT_GREAT_LIBRARY_COMPLETED_BODY" = "Ukończono obszerny wykaz dostojników, sprawowanych przez nich urzędów oraz rozmieszczenia i składu sił zbrojnych. Notitia Dignitatum wymienia wszystkie urzędy w obu częściach cesarstwa i określa uprawnienia oraz obowiązki każdego z nich.";
 
+/* Nauka, technika i Biblioteka Aleksandryjska */
+"Rome.Override.GREAT_LIBRARY_COMPLETED_BODY" = "Ukończono Wielką Bibliotekę Aleksandryjską, która pomieści zbiór liczący w przyszłości 800 tysięcy ksiąg. To bez wątpienia największy ośrodek nauki na świecie. Na półkach stoją dzieła Platona, Homera, Sokratesa i Arystotelesa obok prac największych uczonych babilońskich, żydowskich i egipskich.";
+"Rome.Override.SMT_ASTRONOMY_ADVANCES_TITLE" = "Postępy astronomii";
+"Rome.Override.ASTRONOMY_ADVANCES_TITLE" = "Postępy astronomii";
+"Rome.Override.SMT_DE_MATERIA_MEDICA_TITLE" = "O substancjach leczniczych";
+"Rome.Override.DE_MATERIA_MEDICA_TITLE" = "O substancjach leczniczych";
+"Rome.Override.SMT_ASTRONOMY_ADVANCES_BODY" = "Hipparch z Nikei obliczył długość roku słonecznego, naniósł na mapę 1080 gwiazd i odkrył precesję punktów równonocy. W tych badaniach pomógł mu jego niezwykły wynalazek, astrolabium, które przydaje się także w żegludze.";
+"Rome.Override.ASTRONOMY_ADVANCES_BODY" = "Hipparch z Nikei obliczył długość roku słonecznego, naniósł na mapę 1080 gwiazd i odkrył precesję punktów równonocy. W tych badaniach pomógł mu jego niezwykły wynalazek, astrolabium, które przydaje się także w żegludze.";
+"Rome.Override.SMT_DE_MATERIA_MEDICA_BODY" = "Pedanios Dioskurydes z Cylicji opublikował wielkie dzieło, w którym zebrał wszystkie znane mu rośliny lecznicze. Wymienił też rośliny trujące oraz stosowane przeciw nim odtrutki. To najważniejsze dzieło medyczne naszych czasów.";
+"Rome.Override.DE_MATERIA_MEDICA_BODY" = "Pedanios Dioskurydes z Cylicji opublikował wielkie dzieło, w którym zebrał wszystkie znane mu rośliny lecznicze. Wymienił też rośliny trujące oraz stosowane przeciw nim odtrutki. To najważniejsze dzieło medyczne naszych czasów.";
+"Rome.Override.HAND_PUMP_INVENTED_TITLE" = "Wynaleziono pompę ręczną";
+"Rome.Override.LIBRARIAN_AT_ALEXANDRIA_TITLE" = "Bibliotekarz w Aleksandrii";
+"Rome.Override.GREAT_LIBRARY_COMPLETED_TITLE" = "Ukończono Wielką Bibliotekę";
+"Rome.Override.THROUGH_A_GLASS_CLEARLY_TITLE" = "Przez przejrzyste szkło";
+"Rome.Override.ARCHIMEDES_SCREW_TITLE" = "Śruba Archimedesa";
+"Rome.Override.STAR_CATALOGUE_TITLE" = "Katalog gwiazd";
+"Rome.Override.CONCRETE_INVENTED_TITLE" = "Wynaleziono beton";
+"Rome.Override.HAND_PUMP_INVENTED_BODY" = "Archimedes wynalazł pierwszą na świecie pompę wodną. Pozwala ona szybko i bez trudu podnosić wodę tam, gdzie jest potrzebna.";
+"Rome.Override.LIBRARIAN_AT_ALEXANDRIA_BODY" = "Eratostenes obejmuje kierownictwo Biblioteki Aleksandryjskiej. Jest zdolnym badaczem literatury i geografem. Wśród jego przyszłych osiągnięć znajdzie się dokładne obliczenie obwodu Ziemi i opracowanie pierwszej propozycji określania położenia na kuli ziemskiej za pomocą szerokości i długości geograficznej.";
+"Rome.Override.THROUGH_A_GLASS_CLEARLY_BODY" = "Egipcjanie od lat wytwarzają barwione szkło, a Kartagińczycy właśnie udoskonalili metodę produkcji szkła przezroczystego! Nowe przezroczyste kielichy są cenione na całym świecie przez ludzi o wyrobionym guście.";
+"Rome.Override.ARCHIMEDES_SCREW_BODY" = "Archimedes wynalazł pomysłową pompę. Umieszczona wewnątrz rury śruba podnosi wodę. Dzięki temu urządzeniu można odwadniać kopalnie i skutecznie nawadniać pola.";
+"Rome.Override.STAR_CATALOGUE_BODY" = "Eratostenes ukończył katalog 675 gwiazd. Obliczył też rozmiary Ziemi za pomocą pomysłowego pomiaru cieni, i to z dużą dokładnością.";
+"Rome.Override.CONCRETE_INVENTED_BODY" = "Porticus Aemilia, targ w pobliżu Tybru, to pierwsza budowla wzniesiona z betonu. Ten „płynny kamień” to mieszanina gruzu, zaprawy, popiołu wulkanicznego i wody, wlewana do drewnianych form. Niektórzy senatorowie twierdzą, że nowy materiał jest mniej bezpieczny niż marmur i próbują zakazać jego używania. Pod pewnymi względami rzymska receptura betonu przewyższa nawet tę powszechnie stosowaną ponad dwa tysiące lat później.";
+
+/* Filozofia, literatura i warianty wydarzeń religijnych */
+"Rome.Override.SMT_ARCHIMEDES_SCREW_BODY" = "Pelagiusz, rzymsko-brytyjski mnich i uczony, mógł zostać zamordowany z powodu swoich heretyckich nauk. Popełnił błąd, występując przeciw naukom Augustyna. Jego poglądy na życie i grzech miały wiele wspólnego z pogańskim stoicyzmem. Raz udało mu się uniknąć potępienia za herezję, jednak wspólny autorytet Augustyna i Hieronima doprowadził do jego ekskomuniki na synodzie w Kartaginie. Wkrótce potem Pelagiusz zaginął. Podejrzewa się, że padł ofiarą zbrodni.";
+"Rome.Override.SMT_HAND_PUMP_INVENTED_TITLE" = "Ostatnie igrzyska olimpijskie";
+"Rome.Override.SMT_LIBRARIAN_AT_ALEXANDRIA_TITLE" = "Synod w Kartaginie";
+"Rome.Override.SMT_THROUGH_A_GLASS_CLEARLY_TITLE" = "Wulgata";
+"Rome.Override.SMT_ARCHIMEDES_SCREW_TITLE" = "Zaginął brytyjski mnich oskarżony o herezję";
+"Rome.Override.SMT_STAR_CATALOGUE_TITLE" = "Sobór efeski";
+"Rome.Override.SMT_HAND_PUMP_INVENTED_BODY" = "Igrzyska olimpijskie, urządzane co cztery lata od co najmniej tysiąca lat, dobiegły końca. Cesarz uznał je za święto pogańskie.";
+"Rome.Override.SMT_LIBRARIAN_AT_ALEXANDRIA_BODY" = "Synod w Kartaginie uzupełnił doktrynę i praktyki Kościoła chrześcijańskiego. Po wnikliwej debacie uznano, że modlitwy za zmarłych pomagają im dostać się do nieba. Postanowiono także, że dusza zmarłego może odpokutować niektóre grzechy w czyśćcu, cierpiąc przez określony czas męki potępienia.";
+"Rome.Override.SMT_THROUGH_A_GLASS_CLEARLY_BODY" = "Hieronim ukończył przekład Starego i Nowego Testamentu z hebrajskiego i aramejskiego na łacinę. To ogromne dzieło, zwane versio vulgata, czyli Wulgatą, wkrótce stanie się powszechnie używaną wersją Biblii w Kościele. Niestety, pośpiech pozostawił w przekładzie błędy i nieścisłości.";
+"Rome.Override.SMT_STAR_CATALOGUE_BODY" = "Sobór zwołany w Efezie potępił nauki chrześcijańskiego uczonego Nestoriusza jako heretyckie i sprzeczne z wiarą Kościoła. Nestoriusz twierdził, nieco zbyt otwarcie, że ludzka i boska natura Chrystusa są od siebie całkowicie oddzielone.";
+"Rome.Override.SMT_DE_RERUM_NATURA_BODY" = "Tytus Lukrecjusz Karus był dotąd znany przede wszystkim jako poeta i filozof. W dziele De rerum natura, czyli „O naturze rzeczy”, okazuje się mistrzem myśli epikurejskiej. Twierdzi również, że materia składa się z maleńkich cząstek zwanych atomami.";
+"Rome.Override.STOIC_PHILOSOPHY_BODY" = "Aryston z Chios zaczyna nauczać stoickiego sposobu życia. Nazwa tej filozofii pochodzi od portyku na ateńskiej agorze, Stoa Poikile. To tam pierwsi stoicy spotykali się i głosili, że emocje takie jak zawiść czy namiętność wynikają z błędnych osądów. Kto osiągnie doskonałość moralną i intelektualną, uwolni się od takich uczuć.";
+"Rome.Override.SMT_STOIC_PHILOSOPHY_TITLE" = "Zburzono Serapeum";
+"Rome.Override.SMT_GREEK_LOGIC_TITLE" = "Patryk przynosi chrześcijaństwo do Irlandii";
+"Rome.Override.SMT_PHILOSOPHY_IS_FOPPISH_TITLE" = "Filozofia jest dla fircyków!";
+"Rome.Override.PHILOSOPHY_IS_FOPPISH_TITLE" = "Filozofia jest dla fircyków!";
+"Rome.Override.SMT_ROMAN_STOICISM_TITLE" = "Rzymski stoicyzm";
+"Rome.Override.ROMAN_STOICISM_TITLE" = "Rzymski stoicyzm";
+"Rome.Override.SMT_DE_RERUM_NATURA_TITLE" = "O naturze rzeczy";
+"Rome.Override.DE_RERUM_NATURA_TITLE" = "O naturze rzeczy";
+"Rome.Override.SMT_THE_AENEID_TITLE" = "Eneida";
+"Rome.Override.THE_AENEID_TITLE" = "Eneida";
+"Rome.Override.SMT_STOIC_PHILOSOPHY_BODY" = "Chcąc położyć kres wpływom pogaństwa w Aleksandrii, tamtejszy biskup zabrał skarby z pogańskich świątyń i wystawił je w swoich kościołach. Podczas zamieszek poganie zabarykadowali się w Serapeum, wspaniałej świątyni poświęconej świętemu bykowi Apisowi. Pozwolono im bezpiecznie odejść, po czym złamano obietnicę ocalenia świątyni. Chrześcijański tłum burzył ją kamień po kamieniu.";
+"Rome.Override.SMT_GREEK_LOGIC_BODY" = "Patrycjusz, zwany Patrykiem, powrócił do Irlandii z chrześcijańską Ewangelią. Wcześniej przebywał tam jako niewolnik. W wieku szesnastu lat Maewyn Succat zbiegł, pobierał nauki w klasztorach na kontynencie i przyjął imię Patrycjusz. Do Irlandii wrócił na polecenie, które otrzymał we śnie.";
+"Rome.Override.SMT_PHILOSOPHY_IS_FOPPISH_BODY" = "Po uchwaleniu ustawy Lex Fannia Rzym wypędza greckich filozofów. Ustawa zakazuje wydelikaconej i wstrętnej greckiej praktyki zwanej „filozofią”. Od tej pory należy oddawać się bardziej męskim zajęciom, godnym prawdziwych Rzymian i wymagającym znacznie mniej myślenia.";
+"Rome.Override.PHILOSOPHY_IS_FOPPISH_BODY" = "Po uchwaleniu ustawy Lex Fannia Rzym wypędza greckich filozofów. Ustawa zakazuje wydelikaconej i wstrętnej greckiej praktyki zwanej „filozofią”. Od tej pory należy oddawać się bardziej męskim zajęciom, godnym prawdziwych Rzymian i wymagającym znacznie mniej myślenia.";
+"Rome.Override.SMT_ROMAN_STOICISM_BODY" = "Wizyta wybitnego greckiego stoika Panajtiosa w Rzymie robi wrażenie na rzymskiej elicie. Jego idee przyjmują się głównie dlatego, że stoicyzm uchodzi za zgodny z naturalnym i właściwym Rzymianom sposobem życia.";
+"Rome.Override.ROMAN_STOICISM_BODY" = "Wizyta wybitnego greckiego stoika Panajtiosa w Rzymie robi wrażenie na rzymskiej elicie. Jego idee przyjmują się głównie dlatego, że stoicyzm uchodzi za zgodny z naturalnym i właściwym Rzymianom sposobem życia.";
+"Rome.Override.SMT_THE_AENEID_BODY" = "Wergiliusz ukończył poemat o dziejach Rzymu na wzór dzieł Homera. To dzieło geniusza, które Rzymianie cenią za poetycką wierność szczegółom.";
+"Rome.Override.THE_AENEID_BODY" = "Wergiliusz ukończył poemat o dziejach Rzymu na wzór dzieł Homera. To dzieło geniusza, które Rzymianie cenią za poetycką wierność szczegółom.";
+"Rome.Override.STOIC_PHILOSOPHY_TITLE" = "Filozofia stoicka";
+"Rome.Override.GREEK_LOGIC_TITLE" = "Grecka logika";
+"Rome.Override.GREEK_LOGIC_BODY" = "Teorie Platona i Arystotelesa połączono w nowy system myślenia zwany logiką. Zajmuje się zasadami rozumowania w sporach. Jako narzędzie racjonalnego myślenia pozwala filozofom rozważać i sprawdzać idee z niespotykaną dotąd dokładnością.";
+"Rome.Override.DE_RERUM_NATURA_BODY" = "Tytus Lukrecjusz Karus był dotąd znany przede wszystkim jako poeta i filozof. W dziele De rerum natura, czyli „O naturze rzeczy”, okazuje się mistrzem myśli epikurejskiej. Twierdzi również, że materia składa się z maleńkich cząstek zwanych atomami.";
+"Rome.Override.SMT_ESPIONAGE_IN_CARTHAGE_TITLE" = "Ustalono kanon Nowego Testamentu";
+"Rome.Override.SMT_ESPIONAGE_IN_CARTHAGE_BODY" = "Atanazy ukończył prace nad swoim wydaniem Nowego Testamentu i przedstawił kanon liczący 27 ksiąg. Pominięte teksty zaczęto nazywać apokryfami. Krążą pogłoski, że o wyborze ksiąg bardziej przesądziły interesy przywódców Kościoła niż sama doktryna.";
+
+/* Wydarzenia regionalne i zarazy historyczne */
+"Rome.Override.SMT_CONCRETE_INVENTED_TITLE" = "Pojawili się Słowianie";
+"Rome.Override.SMT_CONCRETE_INVENTED_BODY" = "Na dalekiej północy pojawiła się nowa frakcja. Plemiona słowiańskie połączyły siły i teraz wędrują na południe. Zapewne zaczną szukać łatwego łupu w cieplejszych stronach Europy… i przy okazji wyprą tych, którzy akurat tam mieszkają.";
+"Rome.Override.SMT_TROUBLE_IN_JUDEA_BODY" = "Zależny władca Judei chyba postradał zmysły. Rozkazał zabić wszystkie nowo narodzone dzieci na swoich ziemiach. Wydał ten przerażający rozkaz po wizycie trzech filozofów zaratusztriańskich, przez którą spędził wiele bezsennych nocy.";
+"Rome.Override.TROUBLE_IN_JUDEA_BODY" = "Zależny władca Judei chyba postradał zmysły. Rozkazał zabić wszystkie nowo narodzone dzieci na swoich ziemiach. Wydał ten przerażający rozkaz po wizycie trzech filozofów zaratusztriańskich, przez którą spędził wiele bezsennych nocy.";
+"Rome.Override.SMT_TROUBLE_IN_JUDEA_TITLE" = "Niepokoje w Judei";
+"Rome.Override.TROUBLE_IN_JUDEA_TITLE" = "Niepokoje w Judei";
+"Rome.Override.ESPIONAGE_IN_CARTHAGE_TITLE" = "Szpiegostwo w Kartaginie";
+"Rome.Override.PLAGUE_IN_MACEDONIA_TITLE" = "Zaraza w Macedonii";
+"Rome.Override.PLAGUE_IN_ALEXANDRIA_TITLE" = "Zaraza w Aleksandrii";
+"Rome.Override.PLAGUE_IN_ITALY_TITLE" = "Zaraza w Italii";
+"Rome.Override.PLAGUE_IN_ASIA_MINOR_TITLE" = "Zaraza w Azji Mniejszej";
+"Rome.Override.ESPIONAGE_IN_CARTHAGE_BODY" = "Rzymianie zaprzeczają, jakoby wysłali do Kartaginy szpiegów, by wykraść tajemnicę wytwarzania poszukiwanego purpurowego barwnika. Twierdzą, że skoro Kartagińczycy nie chcą podzielić się odkryciem ze światem, nie mogą dziwić się szpiegostwu. Kartagińczycy pojmali dwóch nieszczęśników, którzy przyznali się po ledwie kilku chwilach tortur. Obu ukrzyżowano.";
+"Rome.Override.PLAGUE_IN_MACEDONIA_BODY" = "Straszliwa zaraza w Macedonii grozi rozprzestrzenieniem się na południe, do Grecji. Prawie na pewno sprowadzili ją Celtowie i inni barbarzyńcy.";
+"Rome.Override.PLAGUE_IN_ALEXANDRIA_BODY" = "Na Aleksandrię spadła klątwa Seta i trudno zliczyć zmarłych. Egipcjanie wracają do kultu dawnych bogów w nadziei, że Izyda uchroni ich przed zarazą. Greccy bogowie sprowadzeni przez dynastię Ptolemeuszy najwyraźniej tego nie zdołali uczynić!";
+"Rome.Override.PLAGUE_IN_ITALY_BODY" = "W całej Italii tysiące ludzi padły ofiarą kolejnej zarazy, którą przywlekli odrażający barbarzyńcy. Rzymski Senat nakazał zamknąć wszystkie miasta na 40 dni, podtrzymywać ogień dla oczyszczenia powietrza i składać ofiary w świątyniach w wyznaczonych porach.";
+"Rome.Override.PLAGUE_IN_ASIA_MINOR_BODY" = "Zaraza przetoczyła się przez miasta i miasteczka Azji Mniejszej, zbierając obfite żniwo. Przezornie mieszkańcy miast greckich, italskich i egipskich zamknęli już bramy i porty przed wszystkimi przybyszami z tego regionu.";
+"Rome.Override.THE_SLAVS_EMERGE_TITLE" = "Pojawili się Słowianie";
+"Rome.Override.THE_SLAVS_EMERGE_BODY" = "Na dalekiej północy pojawiła się nowa frakcja. Plemiona słowiańskie połączyły siły i teraz wędrują na południe. Zapewne zaczną szukać łatwego łupu w cieplejszych stronach Europy… i przy okazji wyprą tych, którzy akurat tam mieszkają.";
+
 /* Budynki administracji i obsługa osad */
 "Rome.Override.generic_repair" = "Napraw";
 "Rome.Override.generic_repair_desc" = "Napraw uszkodzenia budynku.";
