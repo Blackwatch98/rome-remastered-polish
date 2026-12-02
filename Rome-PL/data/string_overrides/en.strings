@@ -5538,6 +5538,22 @@
 "Rome.InGame.WIN.FirstTime_SettlementTrade_Title" = "Dochód osady";
 "Rome.InGame.FirstTime_SettlementTrade_Title_02" = "Gospodarka osady (ciąg dalszy)";
 
+/* Powiadomienia o oblężeniu i zajęciu osad */
+"Rome.Override.settlement_besieged" = "Osada oblężona";
+"Rome.Override.settlement_occupied" = "Osada zajęta";
+"Rome.Override.settlement_besieged_body_roman" = "Oby oręż Rzymu okazał się dostatecznie silny, a klęska nie splamiła rzymskiej dumy!";
+"Rome.Override.settlement_besieged_body_barbarian" = "Osada jest otoczona i oblegana. Jej wojownicy muszą kryć się za murami, choć woleliby stanąć do walki z mieczami w dłoniach!";
+"Rome.Override.settlement_besieged_body_carthaginian" = "Osada jest oblężona. Bogowie patrzą na to z dezaprobatą, nasi ludzie są uwięzieni w środku, a kupcy lamentują nad kosztami!";
+"Rome.Override.settlement_besieged_body_greek" = "Prośmy bogów, by pobłogosławili grecki oręż i męstwo oraz dali nam siłę potrzebną do przetrwania oblężenia!";
+"Rome.Override.settlement_besieged_body_egyptian" = "Osada jest otoczona i oblegana. Miejmy nadzieję, że umiejętności naszych żołnierzy, doskonalone od zamierzchłych czasów, wystarczą, by sprostać temu zadaniu.";
+"Rome.Override.settlement_besieged_body_eastern" = "Błagajmy bogów, aby dali naszym wojownikom siłę potrzebną do przetrwania oblężenia!";
+"Rome.Override.settlement_occupied_body_roman" = "Zajęto twoją osadę, czym znieważono godność Rzymu. Jej mieszkańców zmuszono do pracy na rzecz zdobywców.";
+"Rome.Override.settlement_occupied_body_barbarian" = "Naszemu ludowi odebrano ziemię! Mieszkańcy nie mogą już decydować o swoim życiu, a ich domy, dobytek i mienie są w cudzych rękach. Zdobywca obwołał się ich panem i władcą!";
+"Rome.Override.settlement_occupied_body_carthaginian" = "Wróg zajął naszą osadę, odbierając mieszkańcom ziemię i wolność. Oby zdobywcom niewiele to dało!";
+"Rome.Override.settlement_occupied_body_greek" = "Osadę zajęli barbarzyńcy, którym brak ogłady i wiedzy, a nasz lud cierpi pod surowymi rządami zdobywców!";
+"Rome.Override.settlement_occupied_body_egyptian" = "Ku nieukojonemu żalowi faraona osada została zajęta, a jego poddani cierpią teraz z powodu jawnych i licznych okrucieństw zdobywcy.";
+"Rome.Override.settlement_occupied_body_eastern" = "Zdobywca zawłaszczył osadę, a nasz lud w rozpaczy cierpi przez jego liczne okrucieństwa!";
+
 /* Budynki administracji i obsługa osad */
 "Rome.Override.generic_repair" = "Napraw";
 "Rome.Override.generic_repair_desc" = "Napraw uszkodzenia budynku.";
