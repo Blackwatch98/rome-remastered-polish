@@ -5776,6 +5776,39 @@
 "Rome.Override.THE_SERAPEUM_DESTROYED_BODY" = "Chcąc położyć kres wpływom pogaństwa w Aleksandrii, tamtejszy biskup zabrał skarby z pogańskich świątyń i wystawił je w swoich kościołach. Podczas zamieszek poganie zabarykadowali się w Serapeum, wspaniałej świątyni poświęconej świętemu bykowi Apisowi. Pozwolono im bezpiecznie odejść, po czym złamano obietnicę ocalenia świątyni. Chrześcijański tłum burzył ją kamień po kamieniu.";
 "Rome.Override.FINAL_OLYMPIC_GAMES_HELD_BODY" = "Igrzyska olimpijskie, urządzane co cztery lata od co najmniej tysiąca lat, dobiegły końca. Cesarz uznał je za święto pogańskie.";
 
+/* Prawo, ustawy i reformy kalendarza */
+"Rome.Override.SMT_LEX_ADULTERIIS_COERCENDIS_BODY" = "Senat rzymski uchwalił ustawę, która uznaje niewierność małżeńską za przestępstwo publiczne. Cudzołóstwo jest odtąd karane śmiercią, a w niektórych przypadkach kochanków skazuje się na wygnanie z Rzymu.";
+"Rome.Override.SMT_LEX_FUFIA_CANINIA_BODY" = "Senat rzymski uchwalił ustawę regulującą wyzwalanie niewolników w testamentach ich zmarłych właścicieli. Masowe wyzwalanie jest odtąd zabronione. W testamencie wolno przyznać wolność jedynie części swoich niewolników.";
+"Rome.Override.SMT_PLAGUE_IN_ALEXANDRIA_BODY" = "Całemu rzymskiemu prawu nadano wreszcie przejrzystą formę. Ustawy, przepisy i dekrety z tysiąca lat zebrano, uporządkowano i ujęto w kodeks. Starsze przepisy, które później zastąpiono, ułożono chronologicznie. Ułatwi to wykładnię prawa w obu częściach cesarstwa i wzmocni poczucie wspólnoty w całym świecie rzymskim.";
+"Rome.Override.SMT_PLAGUE_IN_ALEXANDRIA_TITLE" = "Nowelizacja kodeksu prawnego";
+"Rome.Override.LEGAL_CODE_REVISED_TITLE" = "Nowelizacja kodeksu prawnego";
+"Rome.Override.SMT_LEX_PAPIRA_TITLE" = "Lex Papiria";
+"Rome.Override.LEX_PAPIRA_TITLE" = "Lex Papiria";
+"Rome.Override.SMT_JULIAN_CALENDAR_TITLE" = "Kalendarz juliański";
+"Rome.Override.JULIAN_CALENDAR_TITLE" = "Kalendarz juliański";
+"Rome.Override.SMT_LEX_AEBUTIA_BODY" = "Ta ustawa porządkuje dotychczasową praktykę prawną i nadaje jej spójną formę. Do tej pory prawo rzymskie opierało się w dużej mierze na doraźnych rozwiązaniach.";
+"Rome.Override.LEX_AEBUTIA_BODY" = "Ta ustawa porządkuje dotychczasową praktykę prawną i nadaje jej spójną formę. Do tej pory prawo rzymskie opierało się w dużej mierze na doraźnych rozwiązaniach.";
+"Rome.Override.SMT_LEX_PAPIRA_BODY" = "Aby zapobiegać korupcji i nadużyciom, nowa ustawa nakazuje przyjmować przepisy w tajnym głosowaniu. Ma to zapobiec fałszowaniu wyników.";
+"Rome.Override.LEX_PAPIRA_BODY" = "Aby zapobiegać korupcji i nadużyciom, nowa ustawa nakazuje przyjmować przepisy w tajnym głosowaniu. Ma to zapobiec fałszowaniu wyników.";
+"Rome.Override.SMT_LEX_POMPEIA_BODY" = "Nowa ustawa nadaje pewnym cudzoziemcom prawo do zawierania małżeństw i handlu z obywatelami Rzymu. Otwiera przed nimi nawet drogę do uzyskania rzymskiego obywatelstwa!";
+"Rome.Override.LEX_POMPEIA_BODY" = "Nowa ustawa nadaje pewnym cudzoziemcom prawo do zawierania małżeństw i handlu z obywatelami Rzymu. Otwiera przed nimi nawet drogę do uzyskania rzymskiego obywatelstwa!";
+"Rome.Override.SMT_JULIAN_CALENDAR_BODY" = "Po długim namyśle zatwierdzono nowy kalendarz dla ziem rzymskich. Stary kalendarz zupełnie rozminął się z porami roku. Nowy przywraca właściwy układ roku, a dodanie jednego dnia co cztery lata pozwala utrzymać zgodność lat księżycowych i słonecznych.";
+"Rome.Override.JULIAN_CALENDAR_BODY" = "Po długim namyśle zatwierdzono nowy kalendarz dla ziem rzymskich. Stary kalendarz zupełnie rozminął się z porami roku. Nowy przywraca właściwy układ roku, a dodanie jednego dnia co cztery lata pozwala utrzymać zgodność lat księżycowych i słonecznych.";
+"Rome.Override.LEX_ADULTERIIS_COERCENDIS_BODY" = "Senat rzymski uchwalił ustawę, która uznaje niewierność małżeńską za przestępstwo publiczne. Cudzołóstwo jest odtąd karane śmiercią, a w niektórych przypadkach kochanków skazuje się na wygnanie z Rzymu.";
+"Rome.Override.LEX_FUFIA_CANINIA_BODY" = "Senat rzymski uchwalił ustawę regulującą wyzwalanie niewolników w testamentach ich zmarłych właścicieli. Masowe wyzwalanie jest odtąd zabronione. W testamencie wolno przyznać wolność jedynie części swoich niewolników.";
+"Rome.Override.LEGAL_CODE_REVISED_BODY" = "Całemu rzymskiemu prawu nadano wreszcie przejrzystą formę. Ustawy, przepisy i dekrety z tysiąca lat zebrano, uporządkowano i ujęto w kodeks. Starsze przepisy, które później zastąpiono, ułożono chronologicznie. Ułatwi to wykładnię prawa w obu częściach cesarstwa i wzmocni poczucie wspólnoty w całym świecie rzymskim.";
+
+/* Reformy Mariusza i urzędy cesarstwa */
+"Rome.InGame.Marian_reform_filter" = "Różne: reformy Mariusza";
+"Rome.Override.SMT_A_NEW_MAN__GAIUS_MARIUS_TITLE" = "Nowy człowiek — Gajusz Mariusz";
+"Rome.Override.A_NEW_MAN_GAIUS_MARIUS_TITLE" = "Nowy człowiek — Gajusz Mariusz";
+"Rome.Override.SMT_A_NEW_MAN__GAIUS_MARIUS_BODY" = "Gajusz Mariusz przedstawił pakiet ustaw, które pozwalają najuboższym obywatelom wstępować do zreorganizowanej armii rzymskiej. W nagrodę za wieloletnią służbę każdy żołnierz ma otrzymać ziemię na utrzymanie po odejściu z armii. Zgromadzenie ludowe przyjęło reformę bez zgody Senatu. To odwołanie się do ludu, choć popularne, na dłuższą metę z pewnością nie przysporzy Mariuszowi przyjaciół!\n\nDostępne do rekrutacji rodzaje oddziałów odzwierciedlają teraz organizację nowej armii zawodowej. Szczegóły znajdziesz w panelu rekrutacji.";
+"Rome.Override.A_NEW_MAN_GAIUS_MARIUS_BODY" = "Gajusz Mariusz przedstawił pakiet ustaw, które pozwalają najuboższym obywatelom wstępować do zreorganizowanej armii rzymskiej. W nagrodę za wieloletnią służbę każdy żołnierz ma otrzymać ziemię na utrzymanie po odejściu z armii. Zgromadzenie ludowe przyjęło reformę bez zgody Senatu. To odwołanie się do ludu, choć popularne, na dłuższą metę z pewnością nie przysporzy Mariuszowi przyjaciół!\n\nDostępne do rekrutacji rodzaje oddziałów odzwierciedlają teraz organizację nowej armii zawodowej. Szczegóły znajdziesz w panelu rekrutacji.";
+"Rome.Override.THE_NOTITIA_DIGNITARUM_TITLE" = "Notitia Dignitatum";
+"Rome.Override.THE_NOTITIA_DIGNITARUM_BODY" = "Ukończono obszerny wykaz dostojników, sprawowanych przez nich urzędów oraz rozmieszczenia i składu sił zbrojnych. Notitia Dignitatum wymienia wszystkie urzędy w obu częściach cesarstwa i określa uprawnienia oraz obowiązki każdego z nich.";
+"Rome.Override.SMT_GREAT_LIBRARY_COMPLETED_TITLE" = "Notitia Dignitatum";
+"Rome.Override.SMT_GREAT_LIBRARY_COMPLETED_BODY" = "Ukończono obszerny wykaz dostojników, sprawowanych przez nich urzędów oraz rozmieszczenia i składu sił zbrojnych. Notitia Dignitatum wymienia wszystkie urzędy w obu częściach cesarstwa i określa uprawnienia oraz obowiązki każdego z nich.";
+
 /* Budynki administracji i obsługa osad */
 "Rome.Override.generic_repair" = "Napraw";
 "Rome.Override.generic_repair_desc" = "Napraw uszkodzenia budynku.";
