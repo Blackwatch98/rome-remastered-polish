@@ -22,11 +22,11 @@ Planowane tłumaczenie obejmuje:
 
 | Gra lub dodatek | Opracowane | Sprawdzone w grze | Status |
 | --- | ---: | ---: | --- |
-| Rome (gra podstawowa) | 8005 | 8001 | Suma wpisów z tabeli podstawowego Rome, także z rozpoczętych obszarów |
+| Rome (gra podstawowa) | 8361 | 8357 | Suma wpisów z tabeli podstawowego Rome, także z rozpoczętych obszarów |
 | Barbarian Invasion | 104 | 104 | Dyplomacja Hunów i nomadów |
 | Alexander | 0 | 0 | Zinwentaryzowana kolejka dodatku jest poniżej |
 
-Pliki źródłowe moda zawierają łącznie **8131 kluczy**, liczonych osobno w obrębie każdego pliku. To 7071 w `en.strings`, 33 w `battle_descriptions.txt`, 42 w `expanded_bi.txt`, 190 w `shortcut.txt` i 795 w `export_units.txt`. Ta liczba obejmuje także rozpoczęte obszary i uwzględnia sytuacje, w których ten sam napis ma klucze w kilku plikach lub wariantach platformowych.
+Pliki źródłowe moda zawierają łącznie **8487 kluczy**, liczonych osobno w obrębie każdego pliku. To 7427 w `en.strings`, 33 w `battle_descriptions.txt`, 42 w `expanded_bi.txt`, 190 w `shortcut.txt` i 795 w `export_units.txt`. Ta liczba obejmuje także rozpoczęte obszary i uwzględnia sytuacje, w których ten sam napis ma klucze w kilku plikach lub wariantach platformowych.
 
 ### Rome (gra podstawowa)
 
@@ -109,6 +109,18 @@ Pliki źródłowe moda zawierają łącznie **8131 kluczy**, liczonych osobno w 
 | Pożary i powiadomienia o klęskach | 23/23 (100%) | 23/23 (100%) | Raporty o pożarach, ofiarach klęsk i zamieszkach oraz porady po otrzymaniu wiadomości o klęsce. |
 | Głód i niedobory żywności | 14/14 (100%) | 14/14 (100%) | Poziomy zagrożenia głodem, filtr powiadomień i kulturowe warianty raportów. |
 | Niepokoje, bunty załóg, najazdy i rozbój | 40/40 (100%) | 40/40 (100%) | Powiadomienia i warianty kulturowe opisów niepokojów, buntów załóg, hord barbarzyńców, piratów i rozbójników. |
+| Religia osad i nawracanie | 28/28 (100%) | 28/28 (100%) | Panel wyznania, nawracanie, źródła wpływu religijnego i wpływ wyznań na porządek publiczny. |
+| Zmiany wyznania i niepokoje religijne | 8/8 (100%) | 8/8 (100%) | Religia oficjalna i dominująca, powiadomienia oraz porady o niepokojach religijnych. |
+| Rozwój religii i pisma chrześcijańskie | 14/14 (100%) | 14/14 (100%) | Rozprzestrzenianie się religii, prymat papieża, kanon Nowego Testamentu, Wulgata i zaginięcie Pelagiusza. |
+| Sobory i synody | 10/10 (100%) | 10/10 (100%) | Konstantynopol, Kartagina, Efez i Chalcedon, wraz z wariantem pierwszego soboru zapisanym pod kluczem zarazy. |
+| Prześladowania i zakazy kultu | 20/20 (100%) | 20/20 (100%) | Męczeństwa, śmierć Hypatii, zakaz bachanaliów, zburzenie Serapeum i ostatnie igrzyska olimpijskie. |
+| Prawo, ustawy i reformy kalendarza | 20/20 (100%) | 20/20 (100%) | Ustawy i kodyfikacja prawa oraz kalendarz juliański. Cztery łacińskie tytuły ustaw, występujące pod ośmioma kluczami, zachowano w oryginale poza licznikiem. |
+| Reformy Mariusza i urzędy cesarstwa | 9/9 (100%) | 9/9 (100%) | Reforma armii Gajusza Mariusza, filtr powiadomień i wykaz urzędów Notitia Dignitatum. |
+| Nauka, technika i Biblioteka Aleksandryjska | 22/22 (100%) | 22/22 (100%) | Wynalazki, odkrycia astronomiczne, dzieło Dioskurydesa oraz rozwój Biblioteki Aleksandryjskiej. |
+| Filozofia, literatura i warianty wydarzeń religijnych | 36/36 (100%) | 36/36 (100%) | Stoicyzm, logika, Eneida i pisma Lukrecjusza oraz dodatkowe warianty wydarzeń religijnych rozpoznane po treści. |
+| Wydarzenia regionalne i zarazy historyczne | 18/18 (100%) | 18/18 (100%) | Kartagina, Judea, pojawienie się Słowian oraz zarazy w Macedonii, Aleksandrii, Italii i Azji Mniejszej. |
+| Życie rodzinne i śmierć postaci | 105/105 (100%) | 105/105 (100%) | Narodziny, pełnoletność, małżeństwo, adopcja, wieści rodzinne i zgony postaci w sześciu wariantach kulturowych. |
+| Sukcesja, nominacje i awanse | 66/66 (100%) | 66/66 (100%) | Następcy i przywódcy frakcji, obwołanie imperatorem, nominacje, awanse i śmierć generałów. Tytuł „Imperator” zachowano w oryginale poza licznikiem. |
 | Krótkie opisy frakcji i ich armii | 47 | 47 | 26 wpisów w `en.strings` i 21 w `expanded_bi.txt`. |
 | Nazwy frakcji | 21 | 21 | Nazwy podstawowego Rome w `expanded_bi.txt`, używane m.in. nad komunikatem blokady. |
 | Nazwy akcji i kategorii skrótów | 190/190 (100%) | 190/190 (100%) | `shortcut.txt`, 203 wpisy z uwzględnieniem powtórzonych kluczy. |
@@ -147,10 +159,10 @@ Liczniki poniżej obejmują wskazane pliki lub rodziny kluczy. Opracowane wpisy 
 | --- | ---: | ---: | --- |
 | Klasyczne ustawienia grafiki | 34/105 (32%) | 34/105 (32%) | Etykiety i komunikaty z rodzin UI_VIDEO, ST_VIDEO, ST_GFX i ST_SCREEN. Potwierdzić dostępność sprzętowego T&L i trybu 32-bitowego. Starsze opcje dźwięku są ujęte w wierszu „Ustawienia dźwięku”. |
 | Menu gry wieloosobowej i komunikaty sieciowe | 324/324 (100%) | 324/324 (100%) | 272 unikalne klucze z rodzin menu Steam i Feral oraz 57 dodatkowych okien i podpowiedzi. Pięć oznaczeń, m.in. MB i nazwy gier, zachowano poza licznikiem tłumaczeń. |
-| Interfejs kampanii i dyplomacji | 792/3277 (24%) | 736/3277 (22%) | Klucze z strat.txt, expanded.txt i expanded_bi.txt. Przypisane testy obejmują m.in. ekrany kampanii, dyplomacji, finansów i handlu, obsługę agentów, armii i flot, mapę, Senat, raporty, przygotowanie do bitwy, podsumowanie frakcji, drzewo genealogiczne, misje Senatu, zarządzanie osadami i rekrutację, zakończenie kampanii oraz komunikaty o niepokojach i klęskach. |
+| Interfejs kampanii i dyplomacji | 876/3277 (27%) | 820/3277 (25%) | Klucze z strat.txt, expanded.txt i expanded_bi.txt. Przypisane testy obejmują m.in. ekrany kampanii, dyplomacji, finansów i handlu, obsługę agentów, armii i flot, mapę, Senat, raporty, przygotowanie do bitwy, podsumowanie frakcji, drzewo genealogiczne, misje Senatu, zarządzanie osadami i rekrutację, zakończenie kampanii, komunikaty o niepokojach i klęskach, religię i wydarzenia historyczne. |
 | Interfejs bitwy | 440/440 (100%) | 440/440 (100%) | Klucze z battle.txt i building_battle.txt. Przypisane testy obejmują rozstawianie, rozkazy, posiłki, odwrót, zakończenie bitwy, stany oddziałów i zdolności specjalne oraz wcześniejsze wpisy kart i typów jednostek. Opracowano wszystkie 292 wpisy z battle.txt i 148 nazw z building_battle.txt, w tym cztery zatwierdzone w oryginale. |
 | Podpowiedzi sterowania i interfejsu | 54/241 (22%) | 53/241 (22%) | Klucze z cursor_action_tooltips.txt i tooltips.txt. |
-| Wydarzenia kampanii | 149/1575 (9,5%) | 149/1575 (9,5%) | Nagłówki, treść i warianty raportów z event_strings.txt, event_titles.txt, historic_events.txt i major_events.txt. |
+| Wydarzenia kampanii | 398/1575 (25,3%) | 398/1575 (25,3%) | Nagłówki, treść i warianty raportów z event_strings.txt, event_titles.txt, historic_events.txt i major_events.txt. |
 | Cechy postaci | 1/1944 (0,1%) | 1/1944 (0,1%) | Nazwy poziomów, opisy i efekty z export_vnvs.txt. Osobno sprawdzić uzupełnienia Feral. |
 | Świta i przedmioty | 2/756 (0,3%) | 0/756 (0%) | Nazwy, opisy i efekty z export_ancillaries.txt. |
 | Imiona i przydomki | 2/3223 (0,1%) | 0/3223 (0%) | Klucze z names.txt i names_feral.txt. Do pracy zalicza się też zatwierdzanie oryginalnych form. |
@@ -172,15 +184,15 @@ Liczniki poniżej obejmują wskazane pliki lub rodziny kluczy. Opracowane wpisy 
 <details>
 <summary>Inwentaryzacja kluczy w plikach Rome</summary>
 
-W 43 angielskich plikach z `data/text` jest **23 895 poprawnych kluczy liczonych osobno w każdym pliku**. Dla **5834** znaleziono ten sam klucz w odpowiadającym pliku moda lub bezpośrednie nadpisanie `Rome.Override.<klucz>` w `en.strings`. Pozostałe **18 061** kluczy ujęto w kolumnie **Bez bezpośredniego pokrycia**. Kolumna obejmuje również wpisy techniczne, aliasy, nazwy już zatwierdzone i teksty dostępne pod innymi kluczami Feral. Procent całego spolszczenia będzie można ustalić po sprawdzeniu tych przypadków w grze.
+W 43 angielskich plikach z `data/text` jest **23 895 poprawnych kluczy liczonych osobno w każdym pliku**. Dla **6168** znaleziono ten sam klucz w odpowiadającym pliku moda lub bezpośrednie nadpisanie `Rome.Override.<klucz>` w `en.strings`. Pozostałe **17 727** kluczy ujęto w kolumnie **Bez bezpośredniego pokrycia**. Kolumna obejmuje również wpisy techniczne, aliasy, nazwy już zatwierdzone i teksty dostępne pod innymi kluczami Feral. Procent całego spolszczenia będzie można ustalić po sprawdzeniu tych przypadków w grze.
 
 | Grupa | Klucze | Bez bezpośredniego pokrycia | Zakres pozostałych prac |
 | --- | ---: | ---: | --- |
-| Menu, ustawienia i wspólne okna | 1432 | 631 | `menu_english_stm.txt`, `shared.txt`. Do przeglądu pozostałe wspólne okna dialogowe. W klasycznej tabeli grafiki sprawdzić dostępność starszych opcji, np. sprzętowego T&L i 32-bitowego koloru. W klasycznej tabeli dźwięku sprawdzić dostępność opcji DirectSound, EAX, Dolby Surround i wyboru sterownika. |
-| Interfejs kampanii i dyplomacji | 3277 | 2485 | `strat.txt`, `expanded.txt`, `expanded_bi.txt`. Równoległe epilogi frakcji z Barbarian Invasion wymagają osobnego opracowania. Osobnego przeglądu wymagają dalsze warianty zarządzania kampanią, komunikaty, porady powiązane z ekranami i klucze techniczne. `expanded_bi.txt` występuje również w podstawowym Rome. |
+| Menu, ustawienia i wspólne okna | 1432 | 630 | `menu_english_stm.txt`, `shared.txt`. Do przeglądu pozostałe wspólne okna dialogowe. W klasycznej tabeli grafiki sprawdzić dostępność starszych opcji, np. sprzętowego T&L i 32-bitowego koloru. W klasycznej tabeli dźwięku sprawdzić dostępność opcji DirectSound, EAX, Dolby Surround i wyboru sterownika. |
+| Interfejs kampanii i dyplomacji | 3277 | 2401 | `strat.txt`, `expanded.txt`, `expanded_bi.txt`. Równoległe epilogi frakcji z Barbarian Invasion wymagają osobnego opracowania. Osobnego przeglądu wymagają dalsze warianty zarządzania kampanią, komunikaty, porady powiązane z ekranami i klucze techniczne. `expanded_bi.txt` występuje również w podstawowym Rome. |
 | Interfejs bitwy | 440 | 4 | `battle.txt`, `building_battle.txt`. Rozstawienie i rozkazy, formacje, posiłki, oblężenia, pauza, wynik i statystyki bitwy oraz etykiety obiektów na mapie. Wszystkie cztery nazwy obiektów bez nadpisania zatwierdzono w oryginale. |
 | Podpowiedzi sterowania i interfejsu | 241 | 187 | `cursor_action_tooltips.txt`, `tooltips.txt`. Akcje kursora, przyciski, informacje kontekstowe i skróty pokazywane w podpowiedziach. |
-| Wydarzenia kampanii | 1575 | 1426 | `event_strings.txt` (1298), `event_titles.txt` (167), `historic_events.txt` (104), `major_events.txt` (6). Nagłówki, treść i warianty kulturowe raportów, wydarzenia historyczne, klęski, reformy i kryzysy. Sprawdzić odpowiedniki Feral. Następna grupa to religia, zmiany wyznania i związane z nimi wydarzenia historyczne. Warianty raportów Hunów i nomadów pozostają w zakresie Barbarian Invasion. |
+| Wydarzenia kampanii | 1575 | 1177 | `event_strings.txt` (1298), `event_titles.txt` (167), `historic_events.txt` (104), `major_events.txt` (6). Nagłówki, treść i warianty kulturowe raportów, wydarzenia historyczne, klęski, reformy i kryzysy. Sprawdzić odpowiedniki Feral. Następna grupa to karty postaci, cechy i rekomendacje doradców. Warianty raportów Hunów i nomadów pozostają w zakresie Barbarian Invasion. |
 | Cechy postaci | 1944 | 1943 | `export_vnvs.txt`. Nazwy poziomów cech, opisy, skutki i specjalne warianty. Sprawdzić uzupełnienia Feral, w tym cechy kupców. |
 | Świta i przedmioty | 756 | 754 | `export_ancillaries.txt`. Nazwy, opisy i efekty świty oraz przedmiotów, również w oknach przekazywania świty. |
 | Imiona i przydomki | 3223 | 3221 | `names.txt`, `names_feral.txt`. Ustalić polskie formy tam, gdzie są przyjęte, i zatwierdzić pozostałe nazwy według kultur. |
@@ -219,8 +231,8 @@ Poniższe liczby dotyczą `en.lproj/Localizable_Game.strings` i obejmują klucze
 
 | Grupa kluczy Feral | Klucze | Bez tego samego klucza w modzie | Co sprawdzić i dokończyć |
 | --- | ---: | ---: | --- |
-| `Rome.InGame` | 3656 | 2266 | Gra wieloosobowa i sieciowa (dołączanie, lobby, czat, filtry, gotowość, utrata połączenia, turnieje), zapisy i powtórki, pauza, komunikaty zwycięstwa i porażki, handel i kupcy, panele kampanii, ustawienia, samouczek i pierwsze uruchomienia ekranów. |
-| `Rome.Override` | 2551 | 1143 | Zmiany Feral w tekstach klasycznych, w tym porady i samouczek, wydarzenia, cechy, interfejs i kwestie zależne od platformy. Porównać wartość z angielskim `data/text` i sprawdzić, który wariant wyświetla gra. |
+| `Rome.InGame` | 3656 | 2243 | Gra wieloosobowa i sieciowa (dołączanie, lobby, czat, filtry, gotowość, utrata połączenia, turnieje), zapisy i powtórki, pauza, komunikaty zwycięstwa i porażki, handel i kupcy, panele kampanii, ustawienia, samouczek i pierwsze uruchomienia ekranów. |
+| `Rome.Override` | 2551 | 1114 | Zmiany Feral w tekstach klasycznych, w tym porady i samouczek, wydarzenia, cechy, interfejs i kwestie zależne od platformy. Porównać wartość z angielskim `data/text` i sprawdzić, który wariant wyświetla gra. |
 | `Rome.Annotations` | 503 | 502 | Opisy punktów w nakładkach pomocy do mapy, bitew, osad, jednostek, agentów i dyplomacji. Sprawdzić dostępność podpowiedzi sterowania na PC. |
 | `Rome.LoadingTips` | 64 | 64 | Wskazówki na ekranach wczytywania kampanii i bitew, z wariantami Windows. |
 | `Rome.Startup` | 35 | 34 | Wybór gry i dodatku, opcje startowe, błędy i ostrzeżenia, wybór moda, konflikt modów i publikacja w Warsztacie. |
