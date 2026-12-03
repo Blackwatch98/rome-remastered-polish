@@ -22,7 +22,7 @@ Planowane tłumaczenie obejmuje:
 
 | Gra lub dodatek | Opracowane | Sprawdzone w grze | Status |
 | --- | ---: | ---: | --- |
-| Rome (gra podstawowa) | 15917 | 14899 | Suma wpisów z tabeli podstawowego Rome, także z rozpoczętych obszarów |
+| Rome (gra podstawowa) | 15917 | 15300 | Suma wpisów z tabeli podstawowego Rome, także z rozpoczętych obszarów |
 | Barbarian Invasion | 104 | 104 | Dyplomacja Hunów i nomadów |
 | Alexander | 0 | 0 | Zinwentaryzowana kolejka dodatku jest poniżej |
 
@@ -191,14 +191,14 @@ Pliki źródłowe moda zawierają łącznie **14129 kluczy**, liczonych osobno w
 | Imiona i przydomki Iberii | 120/120 (100%) | 120/120 (100%) | Imiona iberyjskie oraz przydomki plemienne i geograficzne. Spolszczono 56 wpisów, 64 zachowano w oryginale. |
 | Uzupełnienia rzymskie i imiona niewolników | 23/23 (100%) | 23/23 (100%) | Klucze z list poszczególnych frakcji rzymskich i list imion niewolników. Spolszczono 14 wpisów, 9 zachowano w oryginale. |
 | Wpis techniczny i wcześniejsze nadpisania | 3/3 (100%) | 3/3 (100%) | Zachowano techniczny klucz women i ujęto w przeglądzie dwa wcześniejsze nadpisania, Cyrena i Korduba. Cyrenę i Kordubę sprawdzono w grze. Techniczny klucz women zaliczono jako sprawdzony po zachowaniu oryginału. |
-| Buntownicy z definicji gry | 92/92 (100%) | 0/92 (0%) | Nazwy ludów i frakcji używane przez definicje w descr_rebel_factions.txt. |
-| Pozostałe nazwy buntowników | 50/50 (100%) | 0/50 (0%) | Klucze z rebel_faction_descr.txt, których nie wskazuje opis frakcji w descr_rebel_factions.txt. |
-| Powstania, bandyci i piraci | 4/4 (100%) | 0/4 (0%) | Powstanie niewolników, powstanie gladiatorów oraz nazwy bandytów i piratów. |
-| Cytaty klasyczne o wojnie i dowodzeniu | 76/76 (100%) | 0/76 (0%) | Pierwsza seria cytatów klasycznych, klucze Quote_1–Quote_77 występujące w tabeli. |
-| Podpisy autorów cytatów klasycznych | 76/76 (100%) | 8/76 (10,5%) | Podpisy do pierwszej serii. Spolszczono 68 wpisów, 8 zachowano w oryginale. |
-| Pozostałe cytaty o wojnie i dowodzeniu | 52/52 (100%) | 0/52 (0%) | Sentencje drugiej serii w tym warianty Remastered, np. cytaty o karności i organizacji armii. |
+| Buntownicy z definicji gry | 92/92 (100%) | 92/92 (100%) | Nazwy ludów i frakcji używane przez definicje w descr_rebel_factions.txt. |
+| Pozostałe nazwy buntowników | 50/50 (100%) | 50/50 (100%) | Klucze z rebel_faction_descr.txt, których nie wskazuje opis frakcji w descr_rebel_factions.txt. |
+| Powstania, bandyci i piraci | 4/4 (100%) | 4/4 (100%) | Powstanie niewolników, powstanie gladiatorów oraz nazwy bandytów i piratów. |
+| Cytaty klasyczne o wojnie i dowodzeniu | 76/76 (100%) | 76/76 (100%) | Pierwsza seria cytatów klasycznych, klucze Quote_1–Quote_77 występujące w tabeli. |
+| Podpisy autorów cytatów klasycznych | 76/76 (100%) | 76/76 (100%) | Podpisy do pierwszej serii. Spolszczono 68 wpisów, 8 zachowano w oryginale. |
+| Pozostałe cytaty o wojnie i dowodzeniu | 52/52 (100%) | 52/52 (100%) | Sentencje drugiej serii w tym warianty Remastered, np. cytaty o karności i organizacji armii. |
 | Sentencje łacińskie i ich przekłady | 32/32 (100%) | 32/32 (100%) | Szesnaście par kluczy. Łacinę i polski przekład połączono w polach quote. Osobne pola trans pozostawiono puste. Potwierdzono poprawne wyświetlanie na ekranie ładowania. |
-| Podpisy autorów i źródła sentencji | 68/68 (100%) | 9/68 (13,2%) | Podpisy drugiej serii, w tym odwołania do Pisma Świętego i Szekspira. Spolszczono 59 podpisów, 9 zachowano w oryginale. |
+| Podpisy autorów i źródła sentencji | 68/68 (100%) | 68/68 (100%) | Podpisy drugiej serii, w tym odwołania do Pisma Świętego i Szekspira. Spolszczono 59 podpisów, 9 zachowano w oryginale. |
 | Krótkie opisy frakcji i ich armii | 47 | 47 | 26 wpisów w `en.strings` i 21 w `expanded_bi.txt`. |
 | Nazwy frakcji | 21 | 21 | Nazwy podstawowego Rome w `expanded_bi.txt`, używane m.in. nad komunikatem blokady. |
 | Nazwy akcji i kategorii skrótów | 190/190 (100%) | 190/190 (100%) | `shortcut.txt`, 203 wpisy z uwzględnieniem powtórzonych kluczy. |
@@ -251,12 +251,12 @@ Liczniki poniżej obejmują wskazane pliki lub rodziny kluczy. Opracowane wpisy 
 | Regiony i osady samouczka Synowie Marsa | 8/25 (32%) | 0/25 (0%) | Nazwy w tabeli sons_of_mars_regions_and_settlement_names.txt. |
 | Tabele map Scipio i Caesar in Gaul | 37/230 (16%) | 0/230 (0%) | Wpisy dwóch map pomocniczych. Sprawdzić, czy są używane w dostępnych scenariuszach. |
 | Klimat, punkty orientacyjne i zasoby | 18/96 (19%) | 18/96 (19%) | Nazwy z climates.txt, landmarks.txt i resources.txt. |
-| Frakcje buntowników | 146/146 (100%) | 0/146 (0%) | Nazwy ludów i lokalnych buntowników, powstań, bandytów i piratów z rebel_faction_descr.txt. |
+| Frakcje buntowników | 146/146 (100%) | 146/146 (100%) | Nazwy ludów i lokalnych buntowników, powstań, bandytów i piratów z rebel_faction_descr.txt. |
 | Porady kampanii i bitew | 396/2273 (17%) | 396/2273 (17%) | Wpisy klasycznych doradców z export_advice.txt. Przypisać nadpisania Feral do sytuacji w grze. |
 | Samouczek klasyczny | 0/619 (0%) | 0/619 (0%) | Klucze z export_prologue.txt. |
 | Samouczek Remastered | 0/480 (0%) | 0/480 (0%) | Rodzina RemasteredTutorial w Rome.InGame, w tym odmiany Windows. Identyfikatory z export_prologue_feral.txt odsyłają do tej rodziny. |
 | Napisy do filmów, bitew i przemów | 0/1909 (0%) | 0/1909 (0%) | Cztery klasyczne tabele napisów, obejmujące m.in. wprowadzenia frakcji i przemowy generałów. |
-| Cytaty | 304/304 (100%) | 49/304 (16,1%) | Obie serie cytatów, przekładów i podpisów z quotes.txt, z uwzględnieniem dziewięciu wariantów Feral. Siedemnaście podpisów zachowano w oryginale i zaliczono jako sprawdzone. |
+| Cytaty | 304/304 (100%) | 304/304 (100%) | Obie serie cytatów, przekładów i podpisów z quotes.txt, z uwzględnieniem dziewięciu wariantów Feral. Siedemnaście podpisów zachowano w oryginale i zaliczono jako sprawdzone. |
 | Edytor bitew | 0/245 (0%) | 0/245 (0%) | Klucze z battle_ed.txt. Potwierdzić dostępność edytora na Steam. |
 | Format daty i czasu | 0/2 (0%) | 0/2 (0%) | Dwa formaty w data/text/date_format.txt. Sprawdzić użycie względem formatu daty bitew. |
 | Nagłówki przewijanej listy twórców | 0/69 (0%) | 0/69 (0%) | Wiersze nagłówków w data/credits.txt. Sprawdzić, którą listę wyświetla wersja Steam. |
