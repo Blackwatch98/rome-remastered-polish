@@ -22,7 +22,7 @@ Planowane tłumaczenie obejmuje:
 
 | Gra lub dodatek | Opracowane | Sprawdzone w grze | Status |
 | --- | ---: | ---: | --- |
-| Rome (gra podstawowa) | 11415 | 11208 | Suma wpisów z tabeli podstawowego Rome, także z rozpoczętych obszarów |
+| Rome (gra podstawowa) | 11415 | 11411 | Suma wpisów z tabeli podstawowego Rome, także z rozpoczętych obszarów |
 | Barbarian Invasion | 104 | 104 | Dyplomacja Hunów i nomadów |
 | Alexander | 0 | 0 | Zinwentaryzowana kolejka dodatku jest poniżej |
 
@@ -159,10 +159,10 @@ Pliki źródłowe moda zawierają łącznie **11541 kluczy**, liczonych osobno w
 | Intrygi, uczciwość i dyskrecja | 106/106 (100%) | 106/106 (100%) | Oszustwa, korupcja, podatność na przekupstwo, perswazja, spiski i dochowywanie tajemnic. |
 | Zdrowie, temperament i zachowanie w walce | 119/119 (100%) | 119/119 (100%) | Kondycja, cztery temperamenty, obłęd, gniew, reakcje na krew i pogoń za chwałą. |
 | Wykształcenie, igrzyska i obyczaje | 97/97 (100%) | 97/97 (100%) | Poezja, filozofia, inteligencja, igrzyska gladiatorów, wyścigi rydwanów i rozpusta. |
-| Talent handlowy, bezpieczeństwo, rywalizacja i gildie | 86/86 (100%) | 0/86 (0%) | Umiejętności finansowe kupców, wykup interesów, ochrona i rywalizacja, podróże oraz wpływ gildii. |
-| Monopole, prawo i upodobania kupców | 30/30 (100%) | 0/30 (0%) | Monopol, znajomość prawa handlowego, zbytek oraz kolekcjonowanie szkła i ceramiki. |
-| Sieci handlowe kupców | 27/27 (100%) | 0/27 (0%) | Wiedza kupców o dziewięciu grupach towarów i związane z nią premie finansowe. |
-| Wpływ kultów na handel kupców | 60/60 (100%) | 0/60 (0%) | Premie i kary do finansów kupców przy handlu poszczególnymi towarami. |
+| Talent handlowy, bezpieczeństwo, rywalizacja i gildie | 86/86 (100%) | 86/86 (100%) | Umiejętności finansowe kupców, wykup interesów, ochrona i rywalizacja, podróże oraz wpływ gildii. |
+| Monopole, prawo i upodobania kupców | 30/30 (100%) | 30/30 (100%) | Monopol, znajomość prawa handlowego, zbytek oraz kolekcjonowanie szkła i ceramiki. |
+| Sieci handlowe kupców | 27/27 (100%) | 27/27 (100%) | Wiedza kupców o dziewięciu grupach towarów i związane z nią premie finansowe. |
+| Wpływ kultów na handel kupców | 60/60 (100%) | 60/60 (100%) | Premie i kary do finansów kupców przy handlu poszczególnymi towarami. |
 | Krótkie opisy frakcji i ich armii | 47 | 47 | 26 wpisów w `en.strings` i 21 w `expanded_bi.txt`. |
 | Nazwy frakcji | 21 | 21 | Nazwy podstawowego Rome w `expanded_bi.txt`, używane m.in. nad komunikatem blokady. |
 | Nazwy akcji i kategorii skrótów | 190/190 (100%) | 190/190 (100%) | `shortcut.txt`, 203 wpisy z uwzględnieniem powtórzonych kluczy. |
@@ -206,7 +206,7 @@ Liczniki poniżej obejmują wskazane pliki lub rodziny kluczy. Opracowane wpisy 
 | Podpowiedzi sterowania i interfejsu | 54/241 (22%) | 53/241 (22%) | Klucze z cursor_action_tooltips.txt i tooltips.txt. |
 | Wydarzenia kampanii | 1096/1575 (69,6%) | 1091/1575 (69,3%) | Mianownik obejmuje wszystkie wpisy w tabelach współdzielonych. Opracowany zakres podstawowego Rome obejmuje nowe tłumaczenia i tytuły zachowane w oryginale. W inwentaryzacji wyodrębniono 358 tekstów Barbarian Invasion i 121 wpisów technicznych. |
 | Cechy postaci | 1944/1944 (100%) | 1944/1944 (100%) | Nazwy poziomów, opisy i efekty z export_vnvs.txt. |
-| Cechy kupców w Remastered | 203/203 (100%) | 0/203 (0%) | Klucze Feral przypisane do 45 rodzin cech kupców. Zakres obejmuje talent handlowy, bezpieczeństwo, rywalizację i gildie, monopole, prawo, upodobania, sieci handlowe oraz wpływ kultów na handel. |
+| Cechy kupców w Remastered | 203/203 (100%) | 203/203 (100%) | Klucze Feral przypisane do 45 rodzin cech kupców. Zakres obejmuje talent handlowy, bezpieczeństwo, rywalizację i gildie, monopole, prawo, upodobania, sieci handlowe oraz wpływ kultów na handel. |
 | Świta i przedmioty | 2/756 (0,3%) | 0/756 (0%) | Nazwy, opisy i efekty z export_ancillaries.txt. |
 | Imiona i przydomki | 2/3223 (0,1%) | 0/3223 (0%) | Klucze z names.txt i names_feral.txt. Do pracy zalicza się też zatwierdzanie oryginalnych form. |
 | Tytuły i opisy kampanii | 26/33 (79%) | 26/33 (79%) | Klucze z campaign_descriptions.txt. Obejmuje Synów Marsa i wpisy Caesar in Gaul do sprawdzenia. |
