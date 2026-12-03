@@ -22,11 +22,11 @@ Planowane tłumaczenie obejmuje:
 
 | Gra lub dodatek | Opracowane | Sprawdzone w grze | Status |
 | --- | ---: | ---: | --- |
-| Rome (gra podstawowa) | 15467 | 13944 | Suma wpisów z tabeli podstawowego Rome, także z rozpoczętych obszarów |
+| Rome (gra podstawowa) | 15917 | 14899 | Suma wpisów z tabeli podstawowego Rome, także z rozpoczętych obszarów |
 | Barbarian Invasion | 104 | 104 | Dyplomacja Hunów i nomadów |
 | Alexander | 0 | 0 | Zinwentaryzowana kolejka dodatku jest poniżej |
 
-Pliki źródłowe moda zawierają łącznie **13696 kluczy**, liczonych osobno w obrębie każdego pliku. To 12630 w `en.strings`, 33 w `battle_descriptions.txt`, 42 w `expanded_bi.txt`, 190 w `shortcut.txt`, 795 w `export_units.txt`, 4 w `export_ancillaries.txt` i 2 w `export_buildings.txt`. Ta liczba obejmuje także rozpoczęte obszary i uwzględnia sytuacje, w których ten sam napis ma klucze w kilku plikach lub wariantach platformowych.
+Pliki źródłowe moda zawierają łącznie **14129 kluczy**, liczonych osobno w obrębie każdego pliku. To 12917 w `en.strings`, 33 w `battle_descriptions.txt`, 42 w `expanded_bi.txt`, 190 w `shortcut.txt`, 795 w `export_units.txt`, 4 w `export_ancillaries.txt`, 2 w `export_buildings.txt` i 146 w `rebel_faction_descr.txt`. Ta liczba obejmuje także rozpoczęte obszary i uwzględnia sytuacje, w których ten sam napis ma klucze w kilku plikach lub wariantach platformowych.
 
 ### Rome (gra podstawowa)
 
@@ -180,17 +180,25 @@ Pliki źródłowe moda zawierają łącznie **13696 kluczy**, liczonych osobno w
 | Rzymskie imiona męskie | 42/42 (100%) | 42/42 (100%) | Lista roman_men i wariant Feral imienia Gnejusz. Spolszczono 29 wpisów, 13 zachowano w oryginale. |
 | Rzymskie nazwy rodowe i przydomki | 404/404 (100%) | 404/404 (100%) | Lista roman_surnames po odjęciu kluczy ujętych przy imionach męskich. Spolszczono 118 wpisów, 286 zachowano w oryginale. |
 | Rzymskie imiona żeńskie | 88/88 (100%) | 88/88 (100%) | Lista roman_women po odjęciu powtórzeń. Spolszczono 29 wpisów, 59 zachowano w oryginale. |
-| Greckie i hellenistyczne imiona męskie | 911/911 (100%) | 0/911 (0%) | Imiona z list greckiej, macedońskiej i seleukidzkiej. Spolszczono 274 wpisy, 637 zachowano w oryginale. |
-| Greckie i hellenistyczne imiona żeńskie | 381/381 (100%) | 0/381 (0%) | Wspólna lista grecka oraz uzupełnienia frakcji. Spolszczono 121 wpisów, 260 zachowano w oryginale. |
+| Greckie i hellenistyczne imiona męskie | 911/911 (100%) | 637/911 (69,9%) | Imiona z list greckiej, macedońskiej i seleukidzkiej. Spolszczono 274 wpisy, 637 zachowano w oryginale. |
+| Greckie i hellenistyczne imiona żeńskie | 381/381 (100%) | 260/381 (68,2%) | Wspólna lista grecka oraz uzupełnienia frakcji. Spolszczono 121 wpisów, 260 zachowano w oryginale. |
 | Greckie przydomki od miejsc | 127/127 (100%) | 0/127 (0%) | Przydomki od miast, wysp i krain. Spolszczono wszystkie 127 wpisów. |
-| Seleukidzkie przydomki rodowe i geograficzne | 101/101 (100%) | 0/101 (0%) | Przydomki dworskie i określenia pochodzenia. Spolszczono 93 wpisy, 8 zachowano w oryginale. |
+| Seleukidzkie przydomki rodowe i geograficzne | 101/101 (100%) | 8/101 (7,9%) | Przydomki dworskie i określenia pochodzenia. Spolszczono 93 wpisy, 8 zachowano w oryginale. |
 | Imiona i przydomki Egiptu, Kartaginy i Numidii | 261/261 (100%) | 261/261 (100%) | Imiona egipskie, punickie i numidyjskie oraz kartagińskie nazwy pochodzenia. Spolszczono 80 wpisów, 181 zachowano w oryginale. Klucze Cirta i Thapsus zachowują formy z mapy kampanii. |
 | Imiona i przydomki Partii, Pontu i Armenii | 299/299 (100%) | 299/299 (100%) | Imiona irańskie, pontyjskie i armeńskie oraz określenia pochodzenia. Spolszczono 174 wpisów, 125 zachowano w oryginale. Klucz Xanthos zachowuje formę z mapy Scypiona. |
 | Imiona Tracji, Dacji i Scytii | 98/98 (100%) | 98/98 (100%) | Imiona z list trackich, dackich i scytyjskich. Spolszczono 14 wpisów, 84 zachowano w oryginale. |
 | Imiona i przydomki Galii, Brytanii i Germanii | 365/365 (100%) | 365/365 (100%) | Imiona, nazwy plemienne i przydomki od miejsc w Galii, Brytanii i Germanii. Spolszczono 196 wpisów, 169 zachowano w oryginale. |
 | Imiona i przydomki Iberii | 120/120 (100%) | 120/120 (100%) | Imiona iberyjskie oraz przydomki plemienne i geograficzne. Spolszczono 56 wpisów, 64 zachowano w oryginale. |
 | Uzupełnienia rzymskie i imiona niewolników | 23/23 (100%) | 23/23 (100%) | Klucze z list poszczególnych frakcji rzymskich i list imion niewolników. Spolszczono 14 wpisów, 9 zachowano w oryginale. |
-| Wpis techniczny i wcześniejsze nadpisania | 3/3 (100%) | 2/3 (66,7%) | Zachowano techniczny klucz women i ujęto w przeglądzie dwa wcześniejsze nadpisania, Cyrena i Korduba. Cyrenę i Kordubę sprawdzono w grze. Klucz women jest techniczny. |
+| Wpis techniczny i wcześniejsze nadpisania | 3/3 (100%) | 3/3 (100%) | Zachowano techniczny klucz women i ujęto w przeglądzie dwa wcześniejsze nadpisania, Cyrena i Korduba. Cyrenę i Kordubę sprawdzono w grze. Techniczny klucz women zaliczono jako sprawdzony po zachowaniu oryginału. |
+| Buntownicy z definicji gry | 92/92 (100%) | 0/92 (0%) | Nazwy ludów i frakcji używane przez definicje w descr_rebel_factions.txt. |
+| Pozostałe nazwy buntowników | 50/50 (100%) | 0/50 (0%) | Klucze z rebel_faction_descr.txt, których nie wskazuje opis frakcji w descr_rebel_factions.txt. |
+| Powstania, bandyci i piraci | 4/4 (100%) | 0/4 (0%) | Powstanie niewolników, powstanie gladiatorów oraz nazwy bandytów i piratów. |
+| Cytaty klasyczne o wojnie i dowodzeniu | 76/76 (100%) | 0/76 (0%) | Pierwsza seria cytatów klasycznych, klucze Quote_1–Quote_77 występujące w tabeli. |
+| Podpisy autorów cytatów klasycznych | 76/76 (100%) | 8/76 (10,5%) | Podpisy do pierwszej serii. Spolszczono 68 wpisów, 8 zachowano w oryginale. |
+| Pozostałe cytaty o wojnie i dowodzeniu | 52/52 (100%) | 0/52 (0%) | Sentencje drugiej serii w tym warianty Remastered, np. cytaty o karności i organizacji armii. |
+| Sentencje łacińskie i ich przekłady | 32/32 (100%) | 32/32 (100%) | Szesnaście par kluczy. Łacinę i polski przekład połączono w polach quote. Osobne pola trans pozostawiono puste. Potwierdzono poprawne wyświetlanie na ekranie ładowania. |
+| Podpisy autorów i źródła sentencji | 68/68 (100%) | 9/68 (13,2%) | Podpisy drugiej serii, w tym odwołania do Pisma Świętego i Szekspira. Spolszczono 59 podpisów, 9 zachowano w oryginale. |
 | Krótkie opisy frakcji i ich armii | 47 | 47 | 26 wpisów w `en.strings` i 21 w `expanded_bi.txt`. |
 | Nazwy frakcji | 21 | 21 | Nazwy podstawowego Rome w `expanded_bi.txt`, używane m.in. nad komunikatem blokady. |
 | Nazwy akcji i kategorii skrótów | 190/190 (100%) | 190/190 (100%) | `shortcut.txt`, 203 wpisy z uwzględnieniem powtórzonych kluczy. |
@@ -203,7 +211,7 @@ Pliki źródłowe moda zawierają łącznie **13696 kluczy**, liczonych osobno w
 | Interfejs dyplomacji | 173 | 173 | Teksty ofert, żądań, deklaracji, statusów i podpowiedzi. Pełny zakres w ustalaniu. |
 | Regiony i osady kampanii imperialnej | 207/207 (100%) | 207/207 (100%) | Przejrzano wszystkie nazwy z `imperial_campaign_regions_and_settlement_names.txt`. W `en.strings` jest 136 nadpisań. Pozostałe 71 nazw zachowano w oryginale. |
 
-Zapis **x/y** odnosi się do zakresu podanego w danym wierszu. Gdy cały obszar jest nadal inwentaryzowany, w tabeli głównej podajemy dotychczasową liczbę potwierdzonych wpisów. Dalsze prace mają własne liczniki dla wskazanych plików lub rodzin kluczy. Opracowane teksty obejmują tłumaczenia i świadomie zatwierdzone nazwy w oryginale, jeśli wskazano je w zakresie. Po zmianie tekstu lub sposobu wyświetlania wpis wraca do weryfikacji w grze.
+Zapis **x/y** odnosi się do zakresu podanego w danym wierszu. Gdy cały obszar jest nadal inwentaryzowany, w tabeli głównej podajemy dotychczasową liczbę potwierdzonych wpisów. Dalsze prace mają własne liczniki dla wskazanych plików lub rodzin kluczy. Opracowane teksty obejmują tłumaczenia i świadomie zatwierdzone nazwy w oryginale, jeśli wskazano je w zakresie. Wpisy zachowane w oryginale zaliczamy do sprawdzonych bez ponownego testu wyświetlania. Po zmianie tekstu lub sposobu wyświetlania wpis wraca do weryfikacji w grze.
 
 Szczegółowy wykaz pozostałych grup i źródeł znajduje się w sekcji [Co pozostało do przetłumaczenia](#co-pozostało-do-przetłumaczenia).
 
@@ -237,18 +245,18 @@ Liczniki poniżej obejmują wskazane pliki lub rodziny kluczy. Opracowane wpisy 
 | Cechy kupców w Remastered | 203/203 (100%) | 203/203 (100%) | Klucze Feral przypisane do 45 rodzin cech kupców. Zakres obejmuje talent handlowy, bezpieczeństwo, rywalizację i gildie, monopole, prawo, upodobania, sieci handlowe oraz wpływ kultów na handel. |
 | Świta i przedmioty | 756/756 (100%) | 756/756 (100%) | Nazwy, opisy i efekty z export_ancillaries.txt. Dwie nazwy i dwa opisy rozdzielono od kluczy budynków w natywnych tabelach. |
 | Świta i przedmioty w Remastered | 75/75 (100%) | 75/75 (100%) | Dodatkowe klucze Feral przypisane do podstawowego Rome, w tym nagrody regionalne, wpisy kupieckie i wariant poety dla Windows. |
-| Imiona i przydomki | 3223/3223 (100%) | 1702/3223 (52,8%) | Opracowano wszystkie klucze z names.txt i names_feral.txt, w tym formy zachowane w oryginale i techniczny klucz women. |
+| Imiona i przydomki | 3223/3223 (100%) | 2608/3223 (80,9%) | Opracowano wszystkie klucze z names.txt i names_feral.txt, w tym formy zachowane w oryginale i techniczny klucz women. |
 | Tytuły i opisy kampanii | 26/33 (79%) | 26/33 (79%) | Klucze z campaign_descriptions.txt. Obejmuje Synów Marsa i wpisy Caesar in Gaul do sprawdzenia. |
 | Tytuły i opisy scenariuszy bitewnych | 36/65 (55%) | 20/65 (31%) | Klucze z battle_descriptions.txt. Testy obejmują tytuł i opis każdego z 10 potwierdzonych scenariuszy jednoosobowych. |
 | Regiony i osady samouczka Synowie Marsa | 8/25 (32%) | 0/25 (0%) | Nazwy w tabeli sons_of_mars_regions_and_settlement_names.txt. |
 | Tabele map Scipio i Caesar in Gaul | 37/230 (16%) | 0/230 (0%) | Wpisy dwóch map pomocniczych. Sprawdzić, czy są używane w dostępnych scenariuszach. |
 | Klimat, punkty orientacyjne i zasoby | 18/96 (19%) | 18/96 (19%) | Nazwy z climates.txt, landmarks.txt i resources.txt. |
-| Frakcje buntowników | 0/146 (0%) | 0/146 (0%) | Nazwy i opisy z rebel_faction_descr.txt. |
+| Frakcje buntowników | 146/146 (100%) | 0/146 (0%) | Nazwy ludów i lokalnych buntowników, powstań, bandytów i piratów z rebel_faction_descr.txt. |
 | Porady kampanii i bitew | 396/2273 (17%) | 396/2273 (17%) | Wpisy klasycznych doradców z export_advice.txt. Przypisać nadpisania Feral do sytuacji w grze. |
 | Samouczek klasyczny | 0/619 (0%) | 0/619 (0%) | Klucze z export_prologue.txt. |
 | Samouczek Remastered | 0/480 (0%) | 0/480 (0%) | Rodzina RemasteredTutorial w Rome.InGame, w tym odmiany Windows. Identyfikatory z export_prologue_feral.txt odsyłają do tej rodziny. |
 | Napisy do filmów, bitew i przemów | 0/1909 (0%) | 0/1909 (0%) | Cztery klasyczne tabele napisów, obejmujące m.in. wprowadzenia frakcji i przemowy generałów. |
-| Cytaty | 0/304 (0%) | 0/304 (0%) | Klucze z quotes.txt. Przejrzeć także podpisy autorów i warianty Feral. |
+| Cytaty | 304/304 (100%) | 49/304 (16,1%) | Obie serie cytatów, przekładów i podpisów z quotes.txt, z uwzględnieniem dziewięciu wariantów Feral. Siedemnaście podpisów zachowano w oryginale i zaliczono jako sprawdzone. |
 | Edytor bitew | 0/245 (0%) | 0/245 (0%) | Klucze z battle_ed.txt. Potwierdzić dostępność edytora na Steam. |
 | Format daty i czasu | 0/2 (0%) | 0/2 (0%) | Dwa formaty w data/text/date_format.txt. Sprawdzić użycie względem formatu daty bitew. |
 | Nagłówki przewijanej listy twórców | 0/69 (0%) | 0/69 (0%) | Wiersze nagłówków w data/credits.txt. Sprawdzić, którą listę wyświetla wersja Steam. |
@@ -256,7 +264,7 @@ Liczniki poniżej obejmują wskazane pliki lub rodziny kluczy. Opracowane wpisy 
 <details>
 <summary>Inwentaryzacja kluczy w plikach Rome</summary>
 
-W 43 angielskich plikach z `data/text` jest **23 895 poprawnych kluczy liczonych osobno w każdym pliku**. Dla **10 975** znaleziono ten sam klucz w odpowiadającym pliku moda lub bezpośrednie nadpisanie `Rome.Override.<klucz>` w `en.strings`. Pozostałe **12 920** kluczy ujęto w kolumnie **Bez bezpośredniego pokrycia**. Kolumna obejmuje również wpisy techniczne, aliasy, nazwy już zatwierdzone i teksty dostępne pod innymi kluczami Feral. Procent całego spolszczenia będzie można ustalić po sprawdzeniu tych przypadków w grze.
+W 43 angielskich plikach z `data/text` jest **23 895 poprawnych kluczy liczonych osobno w każdym pliku**. Dla **11 408** znaleziono ten sam klucz w odpowiadającym pliku moda lub bezpośrednie nadpisanie `Rome.Override.<klucz>` w `en.strings`. Pozostałe **12 487** kluczy ujęto w kolumnie **Bez bezpośredniego pokrycia**. Kolumna obejmuje również wpisy techniczne, aliasy, nazwy już zatwierdzone i teksty dostępne pod innymi kluczami Feral. Procent całego spolszczenia będzie można ustalić po sprawdzeniu tych przypadków w grze.
 
 | Grupa | Klucze | Bez bezpośredniego pokrycia | Zakres pozostałych prac |
 | --- | ---: | ---: | --- |
@@ -273,11 +281,11 @@ W 43 angielskich plikach z `data/text` jest **23 895 poprawnych kluczy liczonych
 | Regiony i osady kampanii oraz samouczka | 232 | 88 | `imperial_campaign_regions_and_settlement_names.txt` i `sons_of_mars_regions_and_settlement_names.txt`. W kampanii imperialnej 71 nazw już zatwierdzono w oryginale. Do przejrzenia jest 17 pozostałych nazw z tabeli Synów Marsa. |
 | Tabele innych map | 230 | 193 | `scipio_campaign_regions_and_settlement_names.txt` i `caesar_in_gaul_wip_5_regions_and_settlement_names.txt`. Przed tłumaczeniem ustalić, czy dostępne scenariusze korzystają z tych tabel. Część kluczy pokrywa się z kampanią imperialną. |
 | Klimat, punkty orientacyjne i zasoby | 96 | 78 | `climates.txt`, `landmarks.txt`, `resources.txt`. Nazwy terenu, miejsc, towarów handlowych i surowców. |
-| Frakcje buntowników | 146 | 146 | `rebel_faction_descr.txt`. Nazwy ludów i lokalnych buntowników oraz ich opisy. |
+| Frakcje buntowników | 146 | 0 | `rebel_faction_descr.txt`. Cała tabela jest przetłumaczona. Kolejny obszar to cytaty. |
 | Doradcy | 2273 | 1877 | `export_advice.txt` i pusty angielski `export_advice_feral.txt`. Porady kampanii i bitew, ostrzeżenia, instrukcje i warianty zależne od sytuacji. Ustalić, kiedy gra wybiera tekst z `Rome.Override`. |
 | Samouczek kampanii i bitew | 917 | 917 | `export_prologue.txt` (619), `export_prologue_feral.txt` (298) i `Rome.InGame.RemasteredTutorial*`. W pliku Feral 291 kluczy ma odpowiednik w `Rome.InGame`, gdzie znajduje się tekst. Pominąć dodatkowy błędny znacznik z podwójnym otwarciem klamry przy `RemasteredTutorial188_DiplomacyHeader`. |
 | Napisy do filmów, bitew i przemów | 1909 | 1909 | `factionintrosubtitles.txt` (180), `historic_battles_subtitles.txt` (306), `battle_event_subtitles.txt` (656), `prebattle_speeches_subtitles.txt` (767). Sprawdzić podpięcie kluczy i synchronizację z filmem oraz wypowiedzią. |
-| Cytaty | 304 | 304 | `quotes.txt` i odpowiadające nadpisania Feral. Przejrzeć również podpisy autorów. |
+| Cytaty | 304 | 17 | `quotes.txt`. Opracowano całą tabelę. Wszystkie klucze bez bezpośredniego nadpisania zachowano w oryginale. Kolejny obszar to porady kampanii i bitew. |
 | Edytor bitew | 245 | 245 | `battle_ed.txt` i okna edytora w menu. Pliki występują w instalacji Steam. Dostępność edytora dla gracza i jego miejsce w zakresie projektu wymagają potwierdzenia. |
 | Klasyczne kwestie dyplomatyczne | 408 | 0 | `diplomacy.txt`. Pokrycie obejmuje 306 kwestii Rome i 102 kwestie Hunów i nomadów przypisane do BI. |
 | Jednostki, budynki i skróty | 4149 | 1540 | `export_units.txt`, `export_buildings.txt`, `shortcut.txt`. Wszystkie 1540 kluczy bez bezpośredniego pokrycia to przejrzane wpisy techniczne budynków zachowane w oryginale. |
@@ -304,7 +312,7 @@ Poniższe liczby dotyczą `en.lproj/Localizable_Game.strings` i obejmują klucze
 | Grupa kluczy Feral | Klucze | Bez tego samego klucza w modzie | Co sprawdzić i dokończyć |
 | --- | ---: | ---: | --- |
 | `Rome.InGame` | 3656 | 1856 | Gra wieloosobowa i sieciowa (dołączanie, lobby, czat, filtry, gotowość, utrata połączenia, turnieje), zapisy i powtórki, pauza, komunikaty zwycięstwa i porażki, handel i kupcy, panele kampanii, ustawienia, samouczek i pierwsze uruchomienia ekranów. |
-| `Rome.Override` | 2551 | 944 | Zmiany Feral w tekstach klasycznych, w tym porady i samouczek, wydarzenia, cechy, interfejs i kwestie zależne od platformy. Porównać wartość z angielskim `data/text` i sprawdzić, który wariant wyświetla gra. |
+| `Rome.Override` | 2551 | 935 | Zmiany Feral w tekstach klasycznych, w tym porady i samouczek, wydarzenia, cechy, interfejs i kwestie zależne od platformy. Porównać wartość z angielskim `data/text` i sprawdzić, który wariant wyświetla gra. |
 | `Rome.Annotations` | 503 | 502 | Opisy punktów w nakładkach pomocy do mapy, bitew, osad, jednostek, agentów i dyplomacji. Sprawdzić dostępność podpowiedzi sterowania na PC. |
 | `Rome.LoadingTips` | 64 | 64 | Wskazówki na ekranach wczytywania kampanii i bitew, z wariantami Windows. |
 | `Rome.Startup` | 35 | 34 | Wybór gry i dodatku, opcje startowe, błędy i ostrzeżenia, wybór moda, konflikt modów i publikacja w Warsztacie. |
