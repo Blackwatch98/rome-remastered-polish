@@ -22,11 +22,11 @@ Planowane tłumaczenie obejmuje:
 
 | Gra lub dodatek | Opracowane | Sprawdzone w grze | Status |
 | --- | ---: | ---: | --- |
-| Rome (gra podstawowa) | 14300 | 12776 | Suma wpisów z tabeli podstawowego Rome, także z rozpoczętych obszarów |
+| Rome (gra podstawowa) | 15467 | 13944 | Suma wpisów z tabeli podstawowego Rome, także z rozpoczętych obszarów |
 | Barbarian Invasion | 104 | 104 | Dyplomacja Hunów i nomadów |
 | Alexander | 0 | 0 | Zinwentaryzowana kolejka dodatku jest poniżej |
 
-Pliki źródłowe moda zawierają łącznie **13162 klucze**, liczonych osobno w obrębie każdego pliku. To 12096 w `en.strings`, 33 w `battle_descriptions.txt`, 42 w `expanded_bi.txt`, 190 w `shortcut.txt`, 795 w `export_units.txt`, 4 w `export_ancillaries.txt` i 2 w `export_buildings.txt`. Ta liczba obejmuje także rozpoczęte obszary i uwzględnia sytuacje, w których ten sam napis ma klucze w kilku plikach lub wariantach platformowych.
+Pliki źródłowe moda zawierają łącznie **13696 kluczy**, liczonych osobno w obrębie każdego pliku. To 12630 w `en.strings`, 33 w `battle_descriptions.txt`, 42 w `expanded_bi.txt`, 190 w `shortcut.txt`, 795 w `export_units.txt`, 4 w `export_ancillaries.txt` i 2 w `export_buildings.txt`. Ta liczba obejmuje także rozpoczęte obszary i uwzględnia sytuacje, w których ten sam napis ma klucze w kilku plikach lub wariantach platformowych.
 
 ### Rome (gra podstawowa)
 
@@ -184,6 +184,13 @@ Pliki źródłowe moda zawierają łącznie **13162 klucze**, liczonych osobno w
 | Greckie i hellenistyczne imiona żeńskie | 381/381 (100%) | 0/381 (0%) | Wspólna lista grecka oraz uzupełnienia frakcji. Spolszczono 121 wpisów, 260 zachowano w oryginale. |
 | Greckie przydomki od miejsc | 127/127 (100%) | 0/127 (0%) | Przydomki od miast, wysp i krain. Spolszczono wszystkie 127 wpisów. |
 | Seleukidzkie przydomki rodowe i geograficzne | 101/101 (100%) | 0/101 (0%) | Przydomki dworskie i określenia pochodzenia. Spolszczono 93 wpisy, 8 zachowano w oryginale. |
+| Imiona i przydomki Egiptu, Kartaginy i Numidii | 261/261 (100%) | 261/261 (100%) | Imiona egipskie, punickie i numidyjskie oraz kartagińskie nazwy pochodzenia. Spolszczono 80 wpisów, 181 zachowano w oryginale. Klucze Cirta i Thapsus zachowują formy z mapy kampanii. |
+| Imiona i przydomki Partii, Pontu i Armenii | 299/299 (100%) | 299/299 (100%) | Imiona irańskie, pontyjskie i armeńskie oraz określenia pochodzenia. Spolszczono 174 wpisów, 125 zachowano w oryginale. Klucz Xanthos zachowuje formę z mapy Scypiona. |
+| Imiona Tracji, Dacji i Scytii | 98/98 (100%) | 98/98 (100%) | Imiona z list trackich, dackich i scytyjskich. Spolszczono 14 wpisów, 84 zachowano w oryginale. |
+| Imiona i przydomki Galii, Brytanii i Germanii | 365/365 (100%) | 365/365 (100%) | Imiona, nazwy plemienne i przydomki od miejsc w Galii, Brytanii i Germanii. Spolszczono 196 wpisów, 169 zachowano w oryginale. |
+| Imiona i przydomki Iberii | 120/120 (100%) | 120/120 (100%) | Imiona iberyjskie oraz przydomki plemienne i geograficzne. Spolszczono 56 wpisów, 64 zachowano w oryginale. |
+| Uzupełnienia rzymskie i imiona niewolników | 23/23 (100%) | 23/23 (100%) | Klucze z list poszczególnych frakcji rzymskich i list imion niewolników. Spolszczono 14 wpisów, 9 zachowano w oryginale. |
+| Wpis techniczny i wcześniejsze nadpisania | 3/3 (100%) | 2/3 (66,7%) | Zachowano techniczny klucz women i ujęto w przeglądzie dwa wcześniejsze nadpisania, Cyrena i Korduba. Cyrenę i Kordubę sprawdzono w grze. Klucz women jest techniczny. |
 | Krótkie opisy frakcji i ich armii | 47 | 47 | 26 wpisów w `en.strings` i 21 w `expanded_bi.txt`. |
 | Nazwy frakcji | 21 | 21 | Nazwy podstawowego Rome w `expanded_bi.txt`, używane m.in. nad komunikatem blokady. |
 | Nazwy akcji i kategorii skrótów | 190/190 (100%) | 190/190 (100%) | `shortcut.txt`, 203 wpisy z uwzględnieniem powtórzonych kluczy. |
@@ -230,7 +237,7 @@ Liczniki poniżej obejmują wskazane pliki lub rodziny kluczy. Opracowane wpisy 
 | Cechy kupców w Remastered | 203/203 (100%) | 203/203 (100%) | Klucze Feral przypisane do 45 rodzin cech kupców. Zakres obejmuje talent handlowy, bezpieczeństwo, rywalizację i gildie, monopole, prawo, upodobania, sieci handlowe oraz wpływ kultów na handel. |
 | Świta i przedmioty | 756/756 (100%) | 756/756 (100%) | Nazwy, opisy i efekty z export_ancillaries.txt. Dwie nazwy i dwa opisy rozdzielono od kluczy budynków w natywnych tabelach. |
 | Świta i przedmioty w Remastered | 75/75 (100%) | 75/75 (100%) | Dodatkowe klucze Feral przypisane do podstawowego Rome, w tym nagrody regionalne, wpisy kupieckie i wariant poety dla Windows. |
-| Imiona i przydomki | 2056/3223 (63,8%) | 534/3223 (16,6%) | Klucze z names.txt i names_feral.txt. Opracowano trzy listy rzymskie oraz imiona i przydomki z list greckich, macedońskich i seleukidzkich. Do pracy zalicza się też zatwierdzanie oryginalnych form. |
+| Imiona i przydomki | 3223/3223 (100%) | 1702/3223 (52,8%) | Opracowano wszystkie klucze z names.txt i names_feral.txt, w tym formy zachowane w oryginale i techniczny klucz women. |
 | Tytuły i opisy kampanii | 26/33 (79%) | 26/33 (79%) | Klucze z campaign_descriptions.txt. Obejmuje Synów Marsa i wpisy Caesar in Gaul do sprawdzenia. |
 | Tytuły i opisy scenariuszy bitewnych | 36/65 (55%) | 20/65 (31%) | Klucze z battle_descriptions.txt. Testy obejmują tytuł i opis każdego z 10 potwierdzonych scenariuszy jednoosobowych. |
 | Regiony i osady samouczka Synowie Marsa | 8/25 (32%) | 0/25 (0%) | Nazwy w tabeli sons_of_mars_regions_and_settlement_names.txt. |
@@ -249,7 +256,7 @@ Liczniki poniżej obejmują wskazane pliki lub rodziny kluczy. Opracowane wpisy 
 <details>
 <summary>Inwentaryzacja kluczy w plikach Rome</summary>
 
-W 43 angielskich plikach z `data/text` jest **23 895 poprawnych kluczy liczonych osobno w każdym pliku**. Dla **10 441** znaleziono ten sam klucz w odpowiadającym pliku moda lub bezpośrednie nadpisanie `Rome.Override.<klucz>` w `en.strings`. Pozostałe **13 454** kluczy ujęto w kolumnie **Bez bezpośredniego pokrycia**. Kolumna obejmuje również wpisy techniczne, aliasy, nazwy już zatwierdzone i teksty dostępne pod innymi kluczami Feral. Procent całego spolszczenia będzie można ustalić po sprawdzeniu tych przypadków w grze.
+W 43 angielskich plikach z `data/text` jest **23 895 poprawnych kluczy liczonych osobno w każdym pliku**. Dla **10 975** znaleziono ten sam klucz w odpowiadającym pliku moda lub bezpośrednie nadpisanie `Rome.Override.<klucz>` w `en.strings`. Pozostałe **12 920** kluczy ujęto w kolumnie **Bez bezpośredniego pokrycia**. Kolumna obejmuje również wpisy techniczne, aliasy, nazwy już zatwierdzone i teksty dostępne pod innymi kluczami Feral. Procent całego spolszczenia będzie można ustalić po sprawdzeniu tych przypadków w grze.
 
 | Grupa | Klucze | Bez bezpośredniego pokrycia | Zakres pozostałych prac |
 | --- | ---: | ---: | --- |
@@ -260,7 +267,7 @@ W 43 angielskich plikach z `data/text` jest **23 895 poprawnych kluczy liczonych
 | Wydarzenia kampanii | 1575 | 484 | `event_strings.txt`, `event_titles.txt`, `historic_events.txt`, `major_events.txt`. Z 778 przejrzanych pozycji dodano 294 nadpisań dla podstawowego Rome i zachowano pięć łacińskich nazw. Pozostałe 358 pozycji przypisano do Barbarian Invasion, a 121 oznaczono jako techniczne. |
 | Cechy postaci | 1944 | 0 | `export_vnvs.txt`. Przetłumaczono całą tabelę. Cechy kupców mają osobny licznik Remastered. Kolejny obszar to świta i przedmioty. |
 | Świta i przedmioty | 756 | 0 | `export_ancillaries.txt`. Przetłumaczono całą tabelę. Sprawdzono w grze świtę szkutnika i inżyniera oblężniczego oraz odpowiadające im budynki. Kolejny obszar to imiona i przydomki. |
-| Imiona i przydomki | 3223 | 2430 | `names.txt`, `names_feral.txt`. Do opracowania zostało 1167 wpisów. W liczbie kluczy bez bezpośredniego pokrycia ujęto także formy zatwierdzone w oryginale. Następne grupy to imiona egipskie, kartagińskie i numidyjskie. |
+| Imiona i przydomki | 3223 | 1896 | `names.txt`, `names_feral.txt`. Opracowano wszystkie wpisy. Liczba kluczy bez bezpośredniego pokrycia obejmuje formy zachowane w oryginale i techniczny klucz `women`. Kolejny obszar to frakcje buntowników. |
 | Tytuły i opisy kampanii | 33 | 7 | `campaign_descriptions.txt`. Tytuł kampanii imperialnej, tytuł i opis rodu Julii w samouczku Synowie Marsa oraz wpisy Caesar in Gaul do potwierdzenia w grze. |
 | Tytuły i opisy scenariuszy bitewnych | 65 | 29 | `battle_descriptions.txt`. Przypisać pozostałe wpisy do dostępnych wariantów bitew i samouczka, w tym warianty `Battle_Tutorial_*` i `BATTLE_TUTORIAL_*`. Dziesięć sprawdzonych scenariuszy jednoosobowych jest ujętych w tabeli postępu. |
 | Regiony i osady kampanii oraz samouczka | 232 | 88 | `imperial_campaign_regions_and_settlement_names.txt` i `sons_of_mars_regions_and_settlement_names.txt`. W kampanii imperialnej 71 nazw już zatwierdzono w oryginale. Do przejrzenia jest 17 pozostałych nazw z tabeli Synów Marsa. |
