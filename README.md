@@ -22,11 +22,11 @@ Planowane tłumaczenie obejmuje:
 
 | Gra lub dodatek | Opracowane | Sprawdzone w grze | Status |
 | --- | ---: | ---: | --- |
-| Rome (gra podstawowa) | 17154 | 16537 | Suma wpisów z tabeli podstawowego Rome, także z rozpoczętych obszarów |
+| Rome (gra podstawowa) | 17812 | 17195 | Suma wpisów z tabeli podstawowego Rome, także z rozpoczętych obszarów |
 | Barbarian Invasion | 104 | 104 | Dyplomacja Hunów i nomadów |
 | Alexander | 0 | 0 | Zinwentaryzowana kolejka dodatku jest poniżej |
 
-Pliki źródłowe moda zawierają łącznie **15366 kluczy**, liczonych osobno w obrębie każdego pliku. To 14154 w `en.strings`, 33 w `battle_descriptions.txt`, 42 w `expanded_bi.txt`, 190 w `shortcut.txt`, 795 w `export_units.txt`, 4 w `export_ancillaries.txt`, 2 w `export_buildings.txt` i 146 w `rebel_faction_descr.txt`. Ta liczba obejmuje także rozpoczęte obszary i uwzględnia sytuacje, w których ten sam napis ma klucze w kilku plikach lub wariantach platformowych.
+Pliki źródłowe moda zawierają łącznie **16024 kluczy**, liczonych osobno w obrębie każdego pliku. To 14812 w `en.strings`, 33 w `battle_descriptions.txt`, 42 w `expanded_bi.txt`, 190 w `shortcut.txt`, 795 w `export_units.txt`, 4 w `export_ancillaries.txt`, 2 w `export_buildings.txt` i 146 w `rebel_faction_descr.txt`. Ta liczba obejmuje także rozpoczęte obszary i uwzględnia sytuacje, w których ten sam napis ma klucze w kilku plikach lub wariantach platformowych.
 
 ### Rome (gra podstawowa)
 
@@ -219,6 +219,14 @@ Pliki źródłowe moda zawierają łącznie **15366 kluczy**, liczonych osobno w
 | Zalecenia rekrutacji wojsk rzymskich | 56/56 (100%) | 56/56 (100%) | Nagłówki i uzasadnienia zaleceń rekrutacyjnych dla wojsk rzymskich. |
 | Zalecenia rekrutacji wojsk greckich | 45/45 (100%) | 45/45 (100%) | Nagłówki i uzasadnienia zaleceń rekrutacyjnych dla jednostek z greckiej puli wojsk. |
 | Zalecenia rekrutacji wojsk egipskich | 25/25 (100%) | 25/25 (100%) | Nagłówki i uzasadnienia zaleceń rekrutacyjnych dla wojsk egipskich. |
+| Szyki, rozkazy i ekrany bitwy | 55/55 (100%) | 55/55 (100%) | Szyki grupowe, rozkazy, sterowanie SI, statystyki, zakończenie bitwy i minimapa. |
+| Manewry, teren i działania oddziałów | 174/174 (100%) | 174/174 (100%) | Atak, obrona, zasadzki, oskrzydlanie, zmęczenie i dobór pozycji. |
+| Ostrzał, oblężenia i jednostki specjalne | 127/127 (100%) | 127/127 (100%) | Ostrzał, machiny, słonie, psy bojowe, druidzi, morale i zdolności w walce. |
+| Ekrany kampanii i informacje o jednostkach | 84/84 (100%) | 84/84 (100%) | Panele osad, armii, postaci, budynków, Senatu i zapisywania gry. |
+| Strategia kampanii, Senat i powiadomienia | 61/61 (100%) | 61/61 (100%) | Początki kampanii, prowadzenie wojny, dyplomacja, wiadomości i wydarzenia rzymskie. |
+| Ruch armii, skarbiec i stan osad | 29/29 (100%) | 29/29 (100%) | Zasięg ruchu, zniszczenia, zaopatrzenie, podatki i stan garnizonów. |
+| Zalecenia rekrutacji wojsk barbarzyńskich | 54/54 (100%) | 54/54 (100%) | Nagłówki i zalecenia dla wojsk barbarzyńskich, trackich i hiszpańskich. |
+| Zalecenia rekrutacji wojsk kartagińskich, numidyjskich i wschodnich | 74/74 (100%) | 74/74 (100%) | Nagłówki i zalecenia dla pozostałych wojsk oraz ogólne wskazówki o dostępności rekrutacji. |
 | Krótkie opisy frakcji i ich armii | 47 | 47 | 26 wpisów w `en.strings` i 21 w `expanded_bi.txt`. |
 | Nazwy frakcji | 21 | 21 | Nazwy podstawowego Rome w `expanded_bi.txt`, używane m.in. nad komunikatem blokady. |
 | Nazwy akcji i kategorii skrótów | 190/190 (100%) | 190/190 (100%) | `shortcut.txt`, 203 wpisy z uwzględnieniem powtórzonych kluczy. |
@@ -272,7 +280,7 @@ Liczniki poniżej obejmują wskazane pliki lub rodziny kluczy. Opracowane wpisy 
 | Tabele map Scipio i Caesar in Gaul | 37/230 (16%) | 0/230 (0%) | Wpisy dwóch map pomocniczych. Sprawdzić, czy są używane w dostępnych scenariuszach. |
 | Klimat, punkty orientacyjne i zasoby | 18/96 (19%) | 18/96 (19%) | Nazwy z climates.txt, landmarks.txt i resources.txt. |
 | Frakcje buntowników | 146/146 (100%) | 146/146 (100%) | Nazwy ludów i lokalnych buntowników, powstań, bandytów i piratów z rebel_faction_descr.txt. |
-| Porady kampanii i bitew | 1626/2273 (71,5%) | 1626/2273 (71,5%) | Wpisy klasycznych doradców z export_advice.txt. Opracowano m.in. porady bitewne, obsługę paneli, komunikaty doradcy, zalecenia budowy oraz zalecenia rekrutacji dla wojsk rzymskich, greckich i egipskich. Kolejne są pozostałe zalecenia rekrutacji. |
+| Porady kampanii i bitew | 2273/2273 (100%) | 2273/2273 (100%) | Wpisy klasycznych doradców z export_advice.txt. Przetłumaczono wszystkie klucze z tej tabeli. Dodatkowe warianty Remastered, w tym 11 końcowych wariantów Windows, ujęto w licznikach grup. Kolejny obszar to samouczek klasyczny. |
 | Samouczek klasyczny | 0/619 (0%) | 0/619 (0%) | Klucze z export_prologue.txt. |
 | Samouczek Remastered | 0/480 (0%) | 0/480 (0%) | Rodzina RemasteredTutorial w Rome.InGame, w tym odmiany Windows. Identyfikatory z export_prologue_feral.txt odsyłają do tej rodziny. |
 | Napisy do filmów, bitew i przemów | 0/1909 (0%) | 0/1909 (0%) | Cztery klasyczne tabele napisów, obejmujące m.in. wprowadzenia frakcji i przemowy generałów. |
@@ -284,7 +292,7 @@ Liczniki poniżej obejmują wskazane pliki lub rodziny kluczy. Opracowane wpisy 
 <details>
 <summary>Inwentaryzacja kluczy w plikach Rome</summary>
 
-W 43 angielskich plikach z `data/text` jest **23 895 poprawnych kluczy liczonych osobno w każdym pliku**. Dla **12 638** znaleziono ten sam klucz w odpowiadającym pliku moda lub bezpośrednie nadpisanie `Rome.Override.<klucz>` w `en.strings`. Pozostałe **11 257** kluczy ujęto w kolumnie **Bez bezpośredniego pokrycia**. Kolumna obejmuje również wpisy techniczne, aliasy, nazwy już zatwierdzone i teksty dostępne pod innymi kluczami Feral. Procent całego spolszczenia będzie można ustalić po sprawdzeniu tych przypadków w grze.
+W 43 angielskich plikach z `data/text` jest **23 895 poprawnych kluczy liczonych osobno w każdym pliku**. Dla **13 285** znaleziono ten sam klucz w odpowiadającym pliku moda lub bezpośrednie nadpisanie `Rome.Override.<klucz>` w `en.strings`. Pozostałe **10 610** kluczy ujęto w kolumnie **Bez bezpośredniego pokrycia**. Kolumna obejmuje również wpisy techniczne, aliasy, nazwy już zatwierdzone i teksty dostępne pod innymi kluczami Feral. Procent całego spolszczenia będzie można ustalić po sprawdzeniu tych przypadków w grze.
 
 | Grupa | Klucze | Bez bezpośredniego pokrycia | Zakres pozostałych prac |
 | --- | ---: | ---: | --- |
@@ -302,7 +310,7 @@ W 43 angielskich plikach z `data/text` jest **23 895 poprawnych kluczy liczonych
 | Tabele innych map | 230 | 193 | `scipio_campaign_regions_and_settlement_names.txt` i `caesar_in_gaul_wip_5_regions_and_settlement_names.txt`. Przed tłumaczeniem ustalić, czy dostępne scenariusze korzystają z tych tabel. Część kluczy pokrywa się z kampanią imperialną. |
 | Klimat, punkty orientacyjne i zasoby | 96 | 78 | `climates.txt`, `landmarks.txt`, `resources.txt`. Nazwy terenu, miejsc, towarów handlowych i surowców. |
 | Frakcje buntowników | 146 | 0 | `rebel_faction_descr.txt`. Cała tabela jest przetłumaczona. Kolejny obszar to cytaty. |
-| Doradcy | 2273 | 647 | `export_advice.txt` i pusty angielski `export_advice_feral.txt`. Porady kampanii i bitew, ostrzeżenia, instrukcje i warianty zależne od sytuacji. Ustalić, kiedy gra wybiera tekst z `Rome.Override`. |
+| Doradcy | 2273 | 0 | `export_advice.txt` jest w całości pokryty tłumaczeniem. Angielski `export_advice_feral.txt` jest pusty. Klasyczne porady i opracowane dodatkowe warianty Windows sprawdzono w grze. |
 | Samouczek kampanii i bitew | 917 | 917 | `export_prologue.txt` (619), `export_prologue_feral.txt` (298) i `Rome.InGame.RemasteredTutorial*`. W pliku Feral 291 kluczy ma odpowiednik w `Rome.InGame`, gdzie znajduje się tekst. Pominąć dodatkowy błędny znacznik z podwójnym otwarciem klamry przy `RemasteredTutorial188_DiplomacyHeader`. |
 | Napisy do filmów, bitew i przemów | 1909 | 1909 | `factionintrosubtitles.txt` (180), `historic_battles_subtitles.txt` (306), `battle_event_subtitles.txt` (656), `prebattle_speeches_subtitles.txt` (767). Sprawdzić podpięcie kluczy i synchronizację z filmem oraz wypowiedzią. |
 | Cytaty | 304 | 17 | `quotes.txt`. Opracowano całą tabelę. Wszystkie klucze bez bezpośredniego nadpisania zachowano w oryginale. Kolejny obszar to porady kampanii i bitew. |
@@ -332,7 +340,7 @@ Poniższe liczby dotyczą `en.lproj/Localizable_Game.strings` i obejmują klucze
 | Grupa kluczy Feral | Klucze | Bez tego samego klucza w modzie | Co sprawdzić i dokończyć |
 | --- | ---: | ---: | --- |
 | `Rome.InGame` | 3656 | 1854 | Gra wieloosobowa i sieciowa (dołączanie, lobby, czat, filtry, gotowość, utrata połączenia, turnieje), zapisy i powtórki, pauza, komunikaty zwycięstwa i porażki, handel i kupcy, panele kampanii, ustawienia, samouczek i pierwsze uruchomienia ekranów. |
-| `Rome.Override` | 2551 | 824 | Zmiany Feral w tekstach klasycznych, w tym porady i samouczek, wydarzenia, cechy, interfejs i kwestie zależne od platformy. Porównać wartość z angielskim `data/text` i sprawdzić, który wariant wyświetla gra. |
+| `Rome.Override` | 2551 | 640 | Zmiany Feral w tekstach klasycznych, w tym porady i samouczek, wydarzenia, cechy, interfejs i kwestie zależne od platformy. Porównać wartość z angielskim `data/text` i sprawdzić, który wariant wyświetla gra. |
 | `Rome.Annotations` | 503 | 502 | Opisy punktów w nakładkach pomocy do mapy, bitew, osad, jednostek, agentów i dyplomacji. Sprawdzić dostępność podpowiedzi sterowania na PC. |
 | `Rome.LoadingTips` | 64 | 64 | Wskazówki na ekranach wczytywania kampanii i bitew, z wariantami Windows. |
 | `Rome.Startup` | 35 | 34 | Wybór gry i dodatku, opcje startowe, błędy i ostrzeżenia, wybór moda, konflikt modów i publikacja w Warsztacie. |
