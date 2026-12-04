@@ -22001,3 +22001,87 @@
 "Rome.Override.BET_LEGION_NAME" = "Nazwa legionu";
 "Rome.Override.BET_WORLD_MAP_POS" = "Położenie na mapie świata:";
 "Rome.Override.BET_SETTLEMENT_OWNER_NOT_AT_HOME" = "W bitwie umieszczono zwykłą osadę, ale jej właściciel nie ma armii na polu bitwy.";
+
+/* Nazwy i krótkie opisy frakcji podstawowego Rome z expanded_bi.txt */
+"Rome.Override.ROMANS_JULII" = "Ród Juliuszów";
+"Rome.Override.ROMANS_BRUTII" = "Ród Brutusów";
+"Rome.Override.ROMANS_SCIPII" = "Ród Scypionów";
+"Rome.Override.ROMANS_SENATE" = "S.P.Q.R.";
+"Rome.Override.MACEDON" = "Macedonia";
+"Rome.Override.EGYPT" = "Egipt";
+"Rome.Override.SELEUCID" = "Państwo Seleucydów";
+"Rome.Override.CARTHAGE" = "Kartagina";
+"Rome.Override.PARTHIA" = "Partia";
+"Rome.Override.PONTUS" = "Pont";
+"Rome.Override.GAULS" = "Galia";
+"Rome.Override.GERMANS" = "Germania";
+"Rome.Override.BRITONS" = "Brytania";
+"Rome.Override.ARMENIA" = "Armenia";
+"Rome.Override.DACIA" = "Dacja";
+"Rome.Override.GREEK_CITIES" = "Miasta greckie";
+"Rome.Override.NUMIDIA" = "Numidia";
+"Rome.Override.SCYTHIA" = "Scytia";
+"Rome.Override.SPAIN" = "Hiszpania";
+"Rome.Override.THRACE" = "Tracja";
+"Rome.Override.SLAVE" = "Buntownicy";
+"Rome.Override.MACEDON_DESCR" = "Macedończycy\nHoplici, falangi uzbrojone w piki i silna jazda";
+"Rome.Override.EGYPT_DESCR" = "Egipcjanie\nDobrzy włócznicy i piesi łucznicy, a także szybka jazda i rydwany";
+"Rome.Override.SELEUCID_DESCR" = "Seleucydzi\nSilne oddziały falangi, ciężka jazda katafraktów i słonie bojowe";
+"Rome.Override.CARTHAGE_DESCR" = "Kartagińczycy\nWszechstronny wybór jednostek wszystkich typów oraz potężne słonie bojowe!";
+"Rome.Override.PARTHIA_DESCR" = "Partowie\nJazda, w tym konni łucznicy i potężni katafrakci, oraz słaba piechota";
+"Rome.Override.PONTUS_DESCR" = "Mieszkańcy Pontu\nWszechstronna armia z lekką piechotą, falangami, ciężką jazdą i rydwanami";
+"Rome.Override.GAULS_DESCR" = "Galowie\nSilna piechota do walki wręcz, ale bardzo mały wybór jazdy";
+"Rome.Override.GERMANS_DESCR" = "Germanie\nTopornicy i wyspecjalizowana piechota, ale niewielki wybór jazdy";
+"Rome.Override.BRITONS_DESCR" = "Brytowie\nFanatyczna piechota barbarzyńska i szybkie rydwany";
+"Rome.Override.DACIA_DESCR" = "Dakowie\nBarbarzyńska piechota do walki wręcz, w tym wojownicy z falxami, i bardzo mało jazdy";
+"Rome.Override.GREEK_CITIES_DESCR" = "Grecy\nLiczne falangi hoplitów, w tym Spartan, i wsparcie oddziałów strzeleckich, lecz niewielki wybór jazdy";
+"Rome.Override.NUMIDIA_DESCR" = "Numidyjczycy\nLekka piechota pustynna i dobra jazda, w tym wyspecjalizowane oddziały na wielbłądach";
+"Rome.Override.SCYTHIA_DESCR" = "Scytowie\nZnakomici jeźdźcy i łucznicy, lecz niemal zupełny brak piechoty do walki wręcz";
+"Rome.Override.SPAIN_DESCR" = "Hiszpanie\nDobre połączenie fanatycznych barbarzyńców i zorganizowanej piechoty ze wsparciem jazdy";
+"Rome.Override.THRACE_DESCR" = "Trakowie\nDuży wybór falang hoplitów i barbarzyńskich oddziałów do walki wręcz, lecz niewiele jazdy";
+"Rome.Override.SLAVE_DESCR" = "Niewolnicy i buntownicy\nGladiatorzy oraz tani, choć słabi, chłopi";
+
+/* Nadpisania z battle_descriptions.txt */
+"Rome.Override.BATTLE_OF_ASCULUM_DESCR" = "Pyrrus, król Epiru, parał się wojaczką właściwie od dwunastego roku życia. Po kądzieli był krewnym Aleksandra Wielkiego, a po jego śmierci wciągnęły go wojny diadochów. Stracił i odzyskał tron Epiru, po czym ogłoszono go królem Macedonii, skąd wkrótce również go wypędzono. Pyrrus świadomie wzorował się na Aleksandrze i utrzymywał nawet, że ten przemawia do niego we śnie. Nawet po utracie macedońskiego tronu wciąż szukał nowych ziem do podbicia, tak jak jego bohater...\n\nWtedy właśnie przybyli posłowie z Tarentu z prośbą o pomoc przeciwko „barbarzyńcom” z zachodu, którzy nazywali siebie Rzymianami. Pyrrusa nie trzeba było długo namawiać. W 280 roku p.n.e. wylądował w Italii. Rzymianie odrzucili jego propozycję mediacji między nimi a mieszkańcami Tarentu. Zwycięstwo pod Herakleą nie wystarczyło do wygrania wojny, nawet gdy Pyrrus ruszył na Rzym. Appiusz Klaudiusz, jego przeciwnik spod Heraklei, jako pierwszy poddał rzymskie wojsko nowej karze, dziesiątkowaniu. Pyrrus miał nadzieję przeciągnąć na swoją stronę sprzymierzeńców Rzymu i zależne od niego miasta, lecz wszystkie zamknęły przed nim bramy. Musiał przezimować w Kampanii, choć wcześniej podszedł do Rzymu tak blisko, że widział na horyzoncie dym unoszący się nad miastem.\n\nW 279 roku p.n.e. Pyrrus znów ruszył do natarcia. Tym razem posuwał się wzdłuż wybrzeża Adriatyku, zdobywając kolejno tamtejsze rzymskie kolonie. Być może liczył na to, że miejscowa ludność powstanie i do niego dołączy. Rzymianie również ruszyli do działania i wysłali przeciw niemu armię pod dowództwem Publiusza Sulpicjusza Sawerriona i Publiusza Decjusza Musa. Obie armie stanęły naprzeciw siebie w pobliżu rzeki Aufidus, w górę rzeki od miejsca, gdzie 63 lata później miała rozegrać się równie krwawa bitwa pod Kannami...\n\nOd bitwy pod Ausculum pochodzi określenie „pyrrusowe zwycięstwo”, czyli wygrana okupiona tak wielkimi stratami, że graniczy z klęską. Jak miał powiedzieć sam Pyrrus: „Jeśli zwyciężymy Rzymian w jeszcze jednej bitwie, będziemy zgubieni”.";
+"Rome.Override.BATTLE_OF_ASCULUM_TITLE" = "Bitwa pod Ausculum";
+"Rome.Override.CARRHAE_DESCR" = "Do bitwy pod Karrami wcale nie musiało dojść.\n\nTo sukcesy Juliusza Cezara w Galii popchnęły jego rywala, Licyniusza Krassusa, do wyprawy przeciw Partom. Cezarowi wiodło się aż nazbyt dobrze. Krassus zasiadał z nim i Pompejuszem w pierwszym triumwiracie, a później był konsulem wraz z Pompejuszem. Groziło mu, że osiągnięcia rywali przyćmią jego własne.\n\nW 55 roku p.n.e. Krassus udał się do Syrii, którą otrzymał przy podziale prowincji, z zamiarem rozpoczęcia wojny. Imperium Partów na wschodzie kusiło sławą i bogactwem, choć wojna była zbędna i zapewne przekraczała jego zdolności. Krassus był przyzwoitym dowódcą, ale nie dorównywał Cezarowi ani Pompejuszowi. Prawdopodobnie wiedział, że miejsce w triumwiracie zawdzięczał olbrzymiej fortunie. Można też wątpić w szczerość Cezara, który listownie nakłaniał go do wojny.\n\nW 53 roku p.n.e. Krassus dopiął swego. Odrzucił jednak rady miejscowych, by nacierać przez góry Armenii, i pomaszerował prosto w głąb ziem Partów. Legiony przekroczyły Eufrat pod Zeugmą i ruszyły na wschód. Gdy dotarły wieści o bliskości wroga, Krassus ustawił armię w ogromny czworobok marszowy. Naprzeciw niego stanęli konni łucznicy i jazda pod wodzą Sureny. Rzymska piechota trwała w szyku, a Partowie rozpoczęli bitwę ogłuszającym biciem w bębny, by podkopać morale nieprzyjaciela. Potem spadł grad strzał...\n\nChoć zwykle nie zdradzamy wyniku bitwy, którą masz rozegrać, warto poznać los Krassusa. Partowie pojmali go i stracili. Prawdopodobnie był najbogatszym człowiekiem w świecie rzymskim. Zwycięzcy wlali mu do gardła stopione złoto. Zabili też rannych Rzymian, ocalałych wzięli do niewoli, a na domiar upokorzenia zdobyli wiele znaków bojowych, w tym orły legionowe.";
+"Rome.Override.CARRHAE_TITLE" = "Bitwa pod Karrami";
+"Rome.Override.CYNOCEPHALAE_DESCR" = "Po pokonaniu Kartaginy pod Zamą i zwycięskim zakończeniu drugiej wojny punickiej Rzym zwrócił uwagę na inne sprawy.\nW Grecji Filip Macedoński, dawny sprzymierzeniec Kartaginy, ściągał na siebie wrogość Rzymu samym swym istnieniem. Rzymianie nie zapominali i nie wybaczali sprzeciwu, nawet jeśli okazał się nieskuteczny. Tytus Kwinkcjusz Flamininus bez trudu przekonał Senat, że pora wyrównać rachunki z Filipem.\n\nW 200 roku p.n.e. armia rzymska wylądowała w Tesalii. Po ostrożnych manewrach obie strony rozbiły obozy po przeciwnych stronach grzbietów i pagórków, zwanych od kształtu Psimi Głowami. W bitwie szala zwycięstwa przechylała się raz na jedną, raz na drugą stronę, aż przewagę zdobyli Rzymianie.\n\nWpływy Filipa w Grecji zostały złamane. Po kilku mniejszych kampaniach Flamininusa greckie miasta do 196 roku p.n.e. w znacznej mierze uniezależniły się od Macedonii. Flamininusa okrzyknięto wyzwolicielem, ponieważ powstrzymał się od przejęcia ich w imieniu Rzymu. W praktyce żadne z miast nie mogło jednak sprzeciwić się woli Rzymian.";
+"Rome.Override.CYNOCEPHALAE_TITLE" = "Bitwa pod Kynoskefalaj";
+"Rome.Override.GERGOVIA_DESCR" = "Juliusz Cezar został prokonsulem Ilirii oraz Galii Przedalpejskiej i Zaalpejskiej. Był to rozległy obszar, ale wciąż mu nie wystarczał. Na szczęście dowodził jedną z najlepszych armii swoich czasów, złożoną z zahartowanych legionistów biegłych w inżynierii wojskowej.\n\nWszystko szło dobrze do 54 roku p.n.e., kiedy wybuchło powstanie pod wodzą Wercyngetoryksa, arystokraty z plemienia Arwernów. Zaskoczony Cezar musiał przez pewien czas odpowiadać na posunięcia Galów, zamiast narzucać im własne. Zimą na przełomie 54 i 53 roku p.n.e. Galowie rozbili jeden z jego legionów, a widmo klęski nie ustępowało. Powstanie stało się dla Rzymian poważnym problemem.\n\nW 52 roku p.n.e. Galowie i Rzymianie spotkali się pod Gergowią, twierdzą na szczycie wzgórza. Obawiając się nadejścia galijskich posiłków, Cezar wysłał legion na tyły twierdzy. Wercyngetoryks dostrzegł ten manewr i ruszył za legionem z całą armią, otwierając Cezarowi drogę do umocnień. Rzymski wódz nakazał natarcie, lecz Galowie zdążyli wrócić, odeprzeć atak i otoczyć rzymską armię.";
+"Rome.Override.GERGOVIA_TITLE" = "Oblężenie Gergowii";
+"Rome.Override.LAKE_TRASIMENE_DESCR" = "Wzrost potęgi Rzymu nie był przesądzony. Gdy Rzymianie umacniali panowanie na Półwyspie Apenińskim, Kartagińczycy budowali własne imperium w Hiszpanii i Afryce Północnej. Prędzej czy później obie rosnące potęgi musiały się zetrzeć. Nad zachodnim Morzem Śródziemnym nie było dość miejsca dla obu imperiów.\n\nKartagińczycy mieli jednak Hannibala, dowódcę o nieprzeciętnym talencie wojskowym. W 218 roku p.n.e. poprowadził armię z Hiszpanii przez Alpy do północnej Italii, by bezpośrednio zagrozić rzymskiej potędze. Jeszcze tego samego roku pokonał Rzymian nad Trebią i zmusił ich do obrony.\n\nHannibal nie zwalniał tempa i zaskoczył rzymską armię nad Jeziorem Trazymeńskim. Miał kolejną okazję wykazać się przeciw całej armii konsularnej Gajusza Flaminiusza. Nad Trebią pokazał już, jak sprawnie dowodzi oddziałami różnego rodzaju, podczas gdy rzymski dowódca polegał na sile bezpośredniego natarcia. Teraz zamierzał udzielić Rzymianom kolejnej bolesnej lekcji. Nie miała to być ostatnia lekcja dowodzenia, jakiej im udzielił.";
+"Rome.Override.LAKE_TRASIMENE_TITLE" = "Bitwa nad Jeziorem Trazymeńskim";
+"Rome.Override.RAPHIA_TITLE" = "Bitwa pod Rafią";
+"Rome.Override.TELAMON_TITLE" = "Bitwa pod Telamonem";
+"Rome.Override.TEUTOBURGERWALD_TITLE" = "Bitwa w Lesie Teutoburskim";
+"Rome.Override.THE_SIEGE_OF_SPARTA_DESCR" = "Pyrrus, król Epiru, lubił myśleć o sobie jako o ostatnim z długiego rodu królów, wielkim wojowniku na miarę Aleksandra Wielkiego i godnym miejsca wśród bohaterów dawnej Grecji.\n\nRzeczywistość wyglądała inaczej.\n\nPo pierwszych sukcesach w walkach z greckimi i macedońskimi sąsiadami szczęście odwróciło się od niego pod Ausculum, gdzie w 279 roku p.n.e. starł się z Rzymianami. Wygrał bitwę, lecz stracił tylu ludzi, że do dziś mówi się o „pyrrusowym zwycięstwie”, gdy triumf jest okupiony ogromnymi stratami.\n\nPo krwawych wyprawach w Italii i na Sycylii Pyrrus wrócił do Epiru i zebrał nową armię, by podbić Grecję i Macedonię. Szybko odniósł zwycięstwa nad macedońskim królem Antygonem, a następnie skierował się na południe, ku Grecji, gdzie czekała na niego cenna zdobycz: Sparta.\n\nMiasto-państwo było już tylko cieniem dawnej potęgi. Czasy świetności spartańskich wojowników dawno minęły, ale ziemie Sparty wciąż były warte zdobycia. Co ważniejsze, Sparta zawsze polegała w obronie na elitarnych hoplitach, szkolonych od dziecka wyłącznie do walki. Dlatego miasto nie miało murów. Nigdy ich nie potrzebowało!\n\nWiększość spartańskiej armii przebywała na wyprawie z królem Areusem, więc miasto wydawało się wyjątkowo bezbronne...";
+"Rome.Override.THE_SIEGE_OF_SPARTA_TITLE" = "Oblężenie Sparty";
+"Rome.Override.TREBIA_DESCR" = "Gdy Rzym umacniał władzę na Półwyspie Apenińskim, Kartagina budowała imperium w Hiszpanii i Afryce Północnej. Obie rosnące potęgi nieuchronnie zmierzały do starcia o panowanie nad zachodnim Morzem Śródziemnym. Kartagina potrzebowała przestrzeni dla handlu i swojego morskiego imperium, a Rzymianie widzieli w niej kolejne zagrożenie. Prędzej czy później musiało dojść do wojny.\n\nKartagińczycy mieli po swojej stronie Hannibala Barkasa, jednego z najwybitniejszych wodzów w dziejach. Wyruszył z Hiszpanii, ominął rzymską armię i przez Alpy dotarł do północnej Italii. Zdołał przeprowadzić przez góry nawet słonie. Zamierzał ruszyć na Rzym i złamać rzymską potęgę w jej sercu. Liczył również, że po drodze pozyska sprzymierzeńców wśród ludów zniechęconych rzymską dominacją.\n\nPo dwóch miesiącach walk nad Trebią zastąpiła mu drogę rzymska armia. Hannibal zwabił ją za lodowatą rzekę pozorowanym odwrotem jazdy. Mimo zimowego wezbrania Rzymianie przeprawili się i ruszyli prosto na jego wojsko. Hannibal był gotowy i rozgromił rzymską armię. Uszli tylko nieliczni, którzy przebili się przez zamykające się szeregi Kartagińczyków i nie przestali uciekać!";
+
+/* Nadpisania z caesar_in_gaul_wip_5_regions_and_settlement_names.txt */
+"Rome.Override.Carnutes" = "Karnutowie";
+"Rome.Override.Helvetii" = "Helweci";
+"Rome.Override.Nervii" = "Nerwiowie";
+"Rome.Override.Belgae" = "Belgowie";
+"Rome.Override.Sequani" = "Sekwanowie";
+"Rome.Override.Bituriges" = "Biturygowie";
+"Rome.Override.Aedui" = "Eduowie";
+"Rome.Override.Arverni" = "Arwernowie";
+
+/* Nadpisania z scipio_campaign_regions_and_settlement_names.txt */
+"Rome.Override.Brigantes" = "Brygantowie";
+"Rome.Override.Chatti" = "Chattowie";
+"Rome.Override.Marcomanni" = "Markomanowie";
+"Rome.Override.Iazyges" = "Jazygowie";
+"Rome.Override.Treveri" = "Trewerowie";
+"Rome.Override.Getae" = "Getowie";
+"Rome.Override.Boii" = "Bojowie";
+"Rome.Override.Allobroges" = "Allobrogowie";
+"Rome.Override.Cantabri" = "Kantabrowie";
+"Rome.Override.Delmatae" = "Delmatowie";
+"Rome.Override.Tectosages" = "Tektosagowie";
+"Rome.Override.Heruli" = "Herulowie";
+"Rome.Override.Lugii" = "Lugiowie";
+"Rome.Override.Gaetuli" = "Getulowie";
+"Rome.Override.Xanthos" = "Ksantos";
