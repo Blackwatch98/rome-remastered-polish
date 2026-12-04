@@ -20,13 +20,13 @@ Planowane tłumaczenie obejmuje:
 
 ## Postęp tłumaczenia
 
-| Gra lub dodatek | Opracowane | Sprawdzone w grze | Status |
+| Gra lub dodatek | Opracowane | Sprawdzone | Status |
 | --- | ---: | ---: | --- |
-| Rome (gra podstawowa) | 24192 | 23703 | Suma wpisów z tabeli podstawowego Rome, także z rozpoczętych obszarów |
-| Barbarian Invasion | 104 | 104 | Dyplomacja Hunów i nomadów |
-| Alexander | 0 | 0 | Zinwentaryzowana kolejka dodatku jest poniżej |
+| Rome (gra podstawowa) | 24626 | 24137 | Suma wpisów podstawowego Rome, w tym 118 stron instrukcji sprawdzonych w podglądzie HTML |
+| Barbarian Invasion | 119 | 119 | Dyplomacja Hunów i nomadów oraz 15 stron instrukcji sprawdzonych w podglądzie HTML |
+| Alexander | 3 | 3 | Trzy strony instrukcji sprawdzone w podglądzie HTML |
 
-Pliki źródłowe moda zawierają łącznie **22079 kluczy**, liczonych osobno w obrębie każdego pliku. To 20842 w `en.strings`, 33 w `battle_descriptions.txt`, 42 w `expanded_bi.txt`, 190 w `shortcut.txt`, 795 w `export_units.txt`, 4 w `export_ancillaries.txt`, 2 w `export_buildings.txt`, 146 w `rebel_faction_descr.txt`, 17 w `scipio_campaign_regions_and_settlement_names.txt` i 8 w `caesar_in_gaul_wip_5_regions_and_settlement_names.txt`. Ta liczba obejmuje także rozpoczęte obszary i uwzględnia sytuacje, w których ten sam napis ma klucze w kilku plikach lub wariantach platformowych.
+Pliki źródłowe moda zawierają łącznie **22323 kluczy**, liczonych osobno w obrębie każdego pliku. To 21086 w `en.strings`, 33 w `battle_descriptions.txt`, 42 w `expanded_bi.txt`, 190 w `shortcut.txt`, 795 w `export_units.txt`, 4 w `export_ancillaries.txt`, 2 w `export_buildings.txt`, 146 w `rebel_faction_descr.txt`, 17 w `scipio_campaign_regions_and_settlement_names.txt` i 8 w `caesar_in_gaul_wip_5_regions_and_settlement_names.txt`. Ta liczba obejmuje także rozpoczęte obszary i uwzględnia sytuacje, w których ten sam napis ma klucze w kilku plikach lub wariantach platformowych.
 
 ### Rome (gra podstawowa)
 
@@ -377,14 +377,14 @@ Liczniki poniżej obejmują wskazane pliki lub rodziny kluczy. Opracowane wpisy 
 | Napisy do filmów, bitew i przemów | 1909/1909 (100%) | 1909/1909 (100%) | Opracowano 180 wprowadzeń, 656 zdarzeń bitewnych, 306 napisów bitew historycznych i 767 przemów przed bitwą. We wprowadzeniach zatwierdzono dwa okrzyki w oryginale. Ukończono wszystkie przemowy dowódców, w tym kwestie o poszczególnych przeciwnikach i sprzymierzeńcach. |
 | Przemowy dowódców przed bitwą | 767/767 (100%) | 767/767 (100%) | Warianty rzymskie, greckie, barbarzyńskie i wschodnie z prebattle_speeches_subtitles.txt. W dwóch kwestiach o sprzymierzeńcach zachowano Pont wymieniony w angielskim tekście mimo sąsiedztwa klucza o Partach. |
 | Cytaty | 304/304 (100%) | 304/304 (100%) | Obie serie cytatów, przekładów i podpisów z quotes.txt, z uwzględnieniem dziewięciu wariantów Feral. Siedemnaście podpisów zachowano w oryginale i zaliczono jako sprawdzone. |
-| Edytor bitew | 0/245 (0%) | 0/245 (0%) | Klucze z battle_ed.txt. Potwierdzić dostępność edytora na Steam. |
-| Format daty i czasu | 0/2 (0%) | 0/2 (0%) | Dwa formaty w data/text/date_format.txt. Sprawdzić użycie względem formatu daty bitew. |
-| Nagłówki przewijanej listy twórców | 0/69 (0%) | 0/69 (0%) | Wiersze nagłówków w data/credits.txt. Sprawdzić, którą listę wyświetla wersja Steam. |
+| Edytor bitew | 245/245 (100%) | 245/245 (100%) | Przetłumaczono 244 wpisy z battle_ed.txt. Nazwę „Region” zatwierdzono w oryginale. Menu edytora i parametr `-enable_editor` znaleziono w instalacji Steam dla Windows. |
+| Format daty i czasu | 2/2 (100%) | 2/2 (100%) | W `data/text/date_format.txt` ustawiono dzień, miesiąc i czterocyfrowy rok rozdzielone kropkami. Zatwierdzono dotychczasowy zapis czasu w trybie 24-godzinnym. |
+| Nagłówki przewijanej listy twórców | 69/69 (100%) | 69/69 (100%) | W `data/credits.txt` przetłumaczono 59 nagłówków, a 10 pozostawiono w oryginale. Zachowano nazwiska, układ kolumn i informacje o prawach autorskich. |
 
 <details>
 <summary>Inwentaryzacja kluczy w plikach Rome</summary>
 
-W 43 angielskich plikach z `data/text` jest **23 895 poprawnych kluczy liczonych osobno w każdym pliku**. Dla **18 299** znaleziono ten sam klucz w odpowiadającym pliku moda lub bezpośrednie nadpisanie `Rome.Override.<klucz>` w `en.strings`. Pozostałe **5 596** kluczy ujęto w kolumnie **Bez bezpośredniego pokrycia**. Kolumna obejmuje również wpisy techniczne, aliasy, nazwy już zatwierdzone i teksty dostępne pod innymi kluczami Feral. Procent całego spolszczenia będzie można ustalić po sprawdzeniu tych przypadków w grze.
+W 43 angielskich plikach z `data/text` jest **23 895 poprawnych kluczy liczonych osobno w każdym pliku**. Dla **18 543** znaleziono ten sam klucz w odpowiadającym pliku moda lub bezpośrednie nadpisanie `Rome.Override.<klucz>` w `en.strings`. Pozostałe **5 352** kluczy ujęto w kolumnie **Bez bezpośredniego pokrycia**. Kolumna obejmuje również wpisy techniczne, aliasy, nazwy już zatwierdzone i teksty dostępne pod innymi kluczami Feral. Procent całego spolszczenia będzie można ustalić po sprawdzeniu tych przypadków w grze.
 
 | Grupa | Klucze | Bez bezpośredniego pokrycia | Zakres pozostałych prac |
 | --- | ---: | ---: | --- |
@@ -406,23 +406,23 @@ W 43 angielskich plikach z `data/text` jest **23 895 poprawnych kluczy liczonych
 | Samouczek kampanii i bitew | 917 | 433 | `export_prologue.txt` (619), `export_prologue_feral.txt` (298) i `Rome.InGame.RemasteredTutorial*`. W pliku Feral 291 kluczy ma odpowiednik w `Rome.InGame`, gdzie znajduje się tekst. Pominąć dodatkowy błędny znacznik z podwójnym otwarciem klamry przy `RemasteredTutorial188_DiplomacyHeader`. |
 | Napisy do filmów, bitew i przemów | 1909 | 2 | `factionintrosubtitles.txt` (180), `historic_battles_subtitles.txt` (306), `battle_event_subtitles.txt` (656), `prebattle_speeches_subtitles.txt` (767). Sprawdzić podpięcie kluczy i synchronizację z filmem oraz wypowiedzią. |
 | Cytaty | 304 | 17 | `quotes.txt`. Opracowano całą tabelę. Wszystkie klucze bez bezpośredniego nadpisania zachowano w oryginale. Kolejny obszar to porady kampanii i bitew. |
-| Edytor bitew | 245 | 245 | `battle_ed.txt` i okna edytora w menu. Pliki występują w instalacji Steam. Dostępność edytora dla gracza i jego miejsce w zakresie projektu wymagają potwierdzenia. |
+| Edytor bitew | 245 | 1 | `battle_ed.txt`. Jedyny klucz bez nadpisania to `BET_REGION`, zatwierdzony w oryginale. Okna menu edytora mają osobne klucze w spolszczeniu. |
 | Klasyczne kwestie dyplomatyczne | 408 | 0 | `diplomacy.txt`. Pokrycie obejmuje 306 kwestii Rome i 102 kwestie Hunów i nomadów przypisane do BI. |
 | Jednostki, budynki i skróty | 4149 | 1540 | `export_units.txt`, `export_buildings.txt`, `shortcut.txt`. Wszystkie 1540 kluczy bez bezpośredniego pokrycia to przejrzane wpisy techniczne budynków zachowane w oryginale. |
 
-Wpisy z `date_format.txt` i `credits.txt` w `data/text` nie mają kluczy w klamrach i są poza liczbami w tabeli. Sprawdzić format daty i czasu oraz nagłówek i tekst przewijanej listy twórców w `data/credits.txt`. W zestawieniu tabel uwzględniono menu Steam (`menu_english_stm.txt`). Pominięto pliki innych języków, `menu_english.txt`, archiwalną tabelę `old_imperial_*` i ustawienia przypisań z `descr_shortcuts.txt`.
+Formaty w `data/text/date_format.txt` i nagłówki przewijanej listy twórców w `data/credits.txt` są zapisane bez kluczy w klamrach i liczone osobno od inwentaryzacji kluczy. Plik wykonywalny Steam dla Windows zawiera odwołania do obu plików. W zestawieniu tabel uwzględniono menu Steam (`menu_english_stm.txt`). Pominięto pliki innych języków, `menu_english.txt`, archiwalną tabelę `old_imperial_*` i ustawienia przypisań z `descr_shortcuts.txt`.
 
 </details>
 
 #### Feral, launcher i pomoc w grze
 
-| Obszar | Opracowane | Sprawdzone w grze | Zakres |
+| Obszar | Opracowane | Sprawdzone | Zakres |
 | --- | ---: | ---: | --- |
 | Wskazówki na ekranach wczytywania w Steam | 57/57 (100%) | 57/57 (100%) | Klucze użyteczne na PC, obejmujące wpisy wspólne i Windows z Rome.LoadingTips. Siedem odpowiedników dotyczy sterowania dotykowego lub ustawień iOS. |
 | Nakładki pomocy | 507/507 (100%) | 507/507 (100%) | Opracowano całą rodzinę Rome.Annotations, w tym podpisy filmów pomocy, warianty platformowe i instrukcje gestów. Wcześniejsze i nowe tłumaczenia potwierdzono. Pięć wpisów zatwierdzono w oryginale, w tym nazwę ROME Shell i techniczny klucz z dopiskiem w identyfikatorze. |
 | Pomoc i pierwsze użycie | 487/487 (100%) | 487/487 (100%) | Rodziny BattleManual, CampaignManual, HelpSheet, CribSheet, FirstTime i First_Time w Rome.InGame. Arkusz pomocy PC ma 41/41 przetłumaczonych i sprawdzonych, w tym cztery klucze HELP_SHEET poza tym licznikiem. Uzupełniono 110 wpisów arkusza sterowania dotykowego. Uzupełniono także 28 kluczy instrukcji bitwy i 47 kluczy instrukcji kampanii. Przetłumaczono 14 ostatnich porad i etykiet pierwszego użycia. Zachowano siedem odsyłaczy do zasobów oraz zatwierdzoną wcześniej nazwę RomeShell. |
 | Launcher i wybór dodatku | 29/39 (74,4%) | 29/39 (74,4%) | Uzupełniono 21 tekstów z Rome.Startup i Rome.DLC. Siedem nazw zachowano w oryginale. Dziewięć wpisów dotyczy innych platform lub starszego uruchamiania. Tekst przycisku Warsztatu ładowany jest spod osobnego klucza z Localizable.strings. Odczyt nowych tekstów w launcherze przed włączeniem moda wymaga sprawdzenia. |
-| Instrukcja HTML | 0/136 (0%) | 0/136 (0%) | Licznik stron instrukcji z instalacji gry, w tym rozdziałów obu dodatków. Sprawdzić, czy gra otwiera kopię dostarczoną przez mod. |
+| Instrukcja HTML | 136/136 (100%) | 136/136 (100%) | W podglądzie HTML sprawdzono 118 stron podstawki, 15 Barbarian Invasion i 3 Alexander. Część akapitów przetłumaczono z pomocą lokalnego modelu. |
 
 <details>
 <summary>Inwentaryzacja kluczy Feral</summary>
@@ -432,14 +432,14 @@ Poniższe liczby dotyczą `en.lproj/Localizable_Game.strings` i obejmują klucze
 | Grupa kluczy Feral | Klucze | Bez tego samego klucza w modzie | Co sprawdzić i dokończyć |
 | --- | ---: | ---: | --- |
 | `Rome.InGame` | 3656 | 1040 | Gra wieloosobowa i sieciowa (dołączanie, lobby, czat, filtry, gotowość, utrata połączenia, turnieje), zapisy i powtórki, pauza, komunikaty zwycięstwa i porażki, handel i kupcy, panele kampanii, ustawienia, samouczek i pierwsze uruchomienia ekranów. |
-| `Rome.Override` | 2551 | 249 | Zmiany Feral w tekstach klasycznych, w tym porady i samouczek, wydarzenia, cechy, interfejs i kwestie zależne od platformy. Porównać wartość z angielskim `data/text` i sprawdzić, który wariant wyświetla gra. |
+| `Rome.Override` | 2551 | 247 | Zmiany Feral w tekstach klasycznych, w tym porady i samouczek, wydarzenia, cechy, interfejs i kwestie zależne od platformy. Porównać wartość z angielskim `data/text` i sprawdzić, który wariant wyświetla gra. |
 | `Rome.Annotations` | 507 | 5 | Pięć wpisów zachowano w oryginale. Pozostałe źródłowe klucze mają nadpisanie. |
 | `Rome.LoadingTips` | 64 | 7 | Wskazówki na ekranach wczytywania kampanii i bitew. Przetłumaczono 57 tekstów wspólnych i Windows. Siedem pozostałych dotyczy sterowania dotykowego lub ustawień iOS. |
 | `Rome.Startup` | 35 | 15 | Dodano 19 tłumaczeń. Pięć nazw zachowano w oryginale. Pozostałe klucze to dziewięć wpisów innych platform lub starszego uruchamiania oraz techniczne odwołanie do tekstu Warsztatu. |
 
 - **Launcher i Warsztat Steam.** Sprawdzić także `Rome.DLC`, ekran pomocy i pomniejsze grupy Feral oraz wspólne `Localizable.strings`. Ten ostatni ma 2016 kluczy. Dotyczą m.in. opcji uruchamiania, Mod Managera, przycisków, komunikatów, nazw klawiszy, sieci i ostrzeżeń sprzętowych. Widoki `FeralUI/GamePGOW` odwołują się do tych tabel. W `Game.strings` są wpisy `CriticalFiles` wymagające sprawdzenia w scenariuszach błędów.
 - **Pomoc wyświetlana w grze.** Opracowano `BattleManual_*`, `CampaignManual_*`, `HelpSheet_*`, `CribSheet_*`, komunikaty pierwszego użycia i podpisy filmów instruktażowych. Sprawdzić też napisy lub etykiety w samych materiałach z `data/fmv/tutorial`. Źródła i czasy napisów do filmów można prześledzić w `descr_subtitles.txt`, plikach `*_lookup.txt` i `text/fmv_timings`.
-- **Osobna instrukcja HTML.** Instalacja zawiera **136 stron** w `Data/manual/en`, w tym rozdziały obu dodatków. `index.html` wczytuje `json-blob.js`, który zawiera treść stron HTML w zakodowanych danych. Treść da się przetłumaczyć. Przed włączeniem instrukcji do paczki trzeba sprawdzić, czy gra i launcher mogą otworzyć kopię dostarczoną przez mod. Katalogu `manual/` nie ma w bazowym `Data/filelist.json`.
+- **Osobna instrukcja HTML.** Instalacja zawiera 136 stron w `Data/manual/en`. Podstawka ma 118 stron, Barbarian Invasion ma 15, a Alexander ma 3. Tłumaczenia są w [manual/pl.json](manual/pl.json). Z katalogu repozytorium polecenie `node manual/build.cjs "<katalog Data/manual z instalacji gry>"` przygotowuje podgląd w `dist/instrukcja-pl/en/index.html`. Podgląd korzysta z lokalnych plików gry. Bazowy manifest Steam pomija katalog instrukcji, więc otwieranie polskiej kopii z gry pozostaje do ustalenia.
 - **Weryfikacja w grze.** Dla tekstów obecnych pod kilkoma kluczami sprawdzić źródło, platformę i ekran, który je wykorzystuje. Dla tekstów widocznych wyłącznie w filmach, grafikach lub danych scenariusza zapisać ścieżkę do zasobu oraz sprawdzić możliwość nadpisania z moda.
 
 </details>
