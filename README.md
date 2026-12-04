@@ -22,11 +22,11 @@ Planowane tłumaczenie obejmuje:
 
 | Gra lub dodatek | Opracowane | Sprawdzone | Status |
 | --- | ---: | ---: | --- |
-| Rome (gra podstawowa) | 24626 | 24137 | Suma wpisów podstawowego Rome, w tym 118 stron instrukcji sprawdzonych w podglądzie HTML |
+| Rome (gra podstawowa) | 24621 | 24132 | Suma wpisów podstawowego Rome, w tym 118 stron instrukcji sprawdzonych w podglądzie HTML |
 | Barbarian Invasion | 119 | 119 | Dyplomacja Hunów i nomadów oraz 15 stron instrukcji sprawdzonych w podglądzie HTML |
 | Alexander | 3 | 3 | Trzy strony instrukcji sprawdzone w podglądzie HTML |
 
-Pliki źródłowe moda zawierają łącznie **22323 kluczy**, liczonych osobno w obrębie każdego pliku. To 21086 w `en.strings`, 33 w `battle_descriptions.txt`, 42 w `expanded_bi.txt`, 190 w `shortcut.txt`, 795 w `export_units.txt`, 4 w `export_ancillaries.txt`, 2 w `export_buildings.txt`, 146 w `rebel_faction_descr.txt`, 17 w `scipio_campaign_regions_and_settlement_names.txt` i 8 w `caesar_in_gaul_wip_5_regions_and_settlement_names.txt`. Ta liczba obejmuje także rozpoczęte obszary i uwzględnia sytuacje, w których ten sam napis ma klucze w kilku plikach lub wariantach platformowych.
+Pliki źródłowe moda zawierają łącznie **25534 klucze**, liczonych osobno w obrębie każdego pliku. To 24397 w `en.strings`, 190 w `shortcut.txt`, 795 w `export_units.txt`, 146 w `rebel_faction_descr.txt` i 6 w poprawkach do tabel budynków i świty w `patches/text`. Ta liczba obejmuje także rozpoczęte obszary i uwzględnia sytuacje, w których ten sam napis ma klucze w kilku plikach lub wariantach platformowych.
 
 ### Rome (gra podstawowa)
 
@@ -92,7 +92,7 @@ Pliki źródłowe moda zawierają łącznie **22323 kluczy**, liczonych osobno w
 | Bitwa niestandardowa | 456 | 456 | Konfiguracja warunków bitwy, drużyn i armii oraz zapis ustawień. Pełny zakres w ustalaniu. |
 | Lokacje bitew niestandardowych | 51 | 51 | 38 nazw w menu i 13 tytułów lokacji w `en.strings`. Tytuły są także w źródłowym `battle_descriptions.txt`. |
 | Bitwy historyczne | 38 | 34 | Menu wyboru bitwy i armii, podpowiedzi oraz zidentyfikowane opisy bitew podstawowego Rome. Pełny zakres w ustalaniu. |
-| Tytuły i opisy bitew historycznych | 20/20 (100%) | 20/20 (100%) | Tytuł i opis każdego z 10 scenariuszy jednoosobowych podstawowego Rome w `Rome-PL/data/text/battle_descriptions.txt`. |
+| Tytuły i opisy bitew historycznych | 20/20 (100%) | 20/20 (100%) | Tytuł i opis każdego z 10 scenariuszy jednoosobowych podstawowego Rome z `battle_descriptions.txt` zapisano jako nadpisania w `en.strings`. |
 | Karty jednostek w bitwach | 102 | 102 | Statystyki, podpowiedzi, cechy i zdolności jednostek. |
 | Rodzaje jednostek | 14/14 (100%) | 14/14 (100%) | Polskie nadpisania `Rome.Override.BMT_UNIT_*` w `en.strings` dla kluczy z `battle.txt`. |
 | Rozstawianie jednostek i wydawanie rozkazów | 171/171 (100%) | 171/171 (100%) | Rozstawianie, ruch, formacje, przypisywanie sprzętu oblężniczego i podstawowe tryby walki. Licznik obejmuje 78 wariantów platformowych. |
@@ -314,12 +314,12 @@ Pliki źródłowe moda zawierają łącznie **22323 kluczy**, liczonych osobno w
 | Samouczek Remastered — Mediolanum i Patavium | 61/61 (100%) | 61/61 (100%) | Oblężenia, dalsza rozbudowa i zakończenie kampanii szkoleniowej. |
 | Samouczek Remastered — polecenia ćwiczeń | 153/153 (100%) | 153/153 (100%) | Instrukcje sterowania, kliknięć i zadań na kolejnych ekranach. |
 | Samouczek Remastered — działania końcowe | 56/56 (100%) | 56/56 (100%) | Flota, oblężenia, końcowe tury i dodatkowe wskazówki. |
-| Krótkie opisy frakcji i ich armii | 47 | 47 | 26 wpisów w `en.strings` i 21 w `expanded_bi.txt`. |
-| Nazwy frakcji | 21 | 21 | Nazwy podstawowego Rome w `expanded_bi.txt`, używane m.in. nad komunikatem blokady. |
+| Krótkie opisy frakcji i ich armii | 42 | 42 | Wpisy w `en.strings`. Pięć kluczy współdzielonych przez `expanded.txt` i `expanded_bi.txt` ma jedno nadpisanie. |
+| Nazwy frakcji | 21 | 21 | Nadpisania w `en.strings` dla nazw z `expanded_bi.txt`, używanych m.in. nad komunikatem blokady. |
 | Nazwy akcji i kategorii skrótów | 190/190 (100%) | 190/190 (100%) | `shortcut.txt`, 203 wpisy z uwzględnieniem powtórzonych kluczy. |
 | Nazwy jednostek | 265/265 (100%) | 265/265 (100%) | Wszystkie klucze nazw jednostek i okrętów z `export_units.txt` |
 | Opisy jednostek | 530/530 (100%) | 530/530 (100%) | Wszystkie klucze krótkich i pełnych opisów jednostek oraz okrętów z `export_units.txt`, w tym dwanaście znaczników braku pełnego opisu. Dla 72 kluczy dodano polskie nadpisania Feral w `en.strings`. |
-| Budynki i ulepszenia | 1624/1624 (100%) | 1624/1624 (100%) | Naprawa, rozbiórka, awans osady, siedziby zarządców, budynki porządkowe, mury, koszary, budynki kawalerii, strzeleckie i oblężnicze, kuźnie, targi, fora, szlaki karawanowe, porty, gospodarstwa, kopalnie, drogi, kanalizacja, łaźnie, wodociągi, budynki edukacyjne, amfiteatry, teatry, karczmy oraz świątynie Aresa, Hebeleyzisa, Teutatesa, Vahagana, Hefajstosa, Wulkana, Zalmoksisa, Nike, Andrasty, Marsa, Heraklesa, Donara, Demeter, Tanit, Bendis, Ceres, Izydy, Frei, Asklepiosa, Imhotepa, Junony, Brigantii, Artemidy, Abnoby, Zeusa, Baala, Seta, Esusa, Horusa, Saturna, Papaja, Ateny, Jowisza, Armazda, Zaratusztry, Hermesa, Merkurego, Melkarta, Brytanii, Neptuna, Epony, Kolaksaisa, Wodana, Anahit, Bachusa, Dionizosa, Ozyrysa, Afrodyty i Api. Przejrzano wszystkie 3164 klucze z `export_buildings.txt`, w tym 1540 wpisów technicznych zachowanych w oryginale. Tłumaczenia zapisano w `en.strings`. Dwie nazwy przeniesiono do `data/text/export_buildings.txt` i ponownie sprawdzono w grze. |
+| Budynki i ulepszenia | 1624/1624 (100%) | 1624/1624 (100%) | Naprawa, rozbiórka, awans osady, siedziby zarządców, budynki porządkowe, mury, koszary, budynki kawalerii, strzeleckie i oblężnicze, kuźnie, targi, fora, szlaki karawanowe, porty, gospodarstwa, kopalnie, drogi, kanalizacja, łaźnie, wodociągi, budynki edukacyjne, amfiteatry, teatry, karczmy oraz świątynie Aresa, Hebeleyzisa, Teutatesa, Vahagana, Hefajstosa, Wulkana, Zalmoksisa, Nike, Andrasty, Marsa, Heraklesa, Donara, Demeter, Tanit, Bendis, Ceres, Izydy, Frei, Asklepiosa, Imhotepa, Junony, Brigantii, Artemidy, Abnoby, Zeusa, Baala, Seta, Esusa, Horusa, Saturna, Papaja, Ateny, Jowisza, Armazda, Zaratusztry, Hermesa, Merkurego, Melkarta, Brytanii, Neptuna, Epony, Kolaksaisa, Wodana, Anahit, Bachusa, Dionizosa, Ozyrysa, Afrodyty i Api. Przejrzano wszystkie 3164 klucze z `export_buildings.txt`, w tym 1540 wpisów technicznych zachowanych w oryginale. Tłumaczenia zapisano w `en.strings`. Dwie nazwy zapisano osobno w `patches/text/export_buildings.txt`. Skrypt budowania nakłada je na pełną tabelę z instalacji gry. |
 | Budynki i ulepszenia w Remastered | 3 | 3 | Dodatkowe klucze dotyczące stajni kawalerii i nazwy dużych kopalń. |
 | Kwestie dyplomatyczne | 306/306 (100%) | 306/306 (100%) | Po 51 kwestii rzymskich, barbarzyńskich, kartagińskich, greckich, egipskich i wschodnich. Nadpisania kluczy z `diplomacy.txt` są w `en.strings`. Surowy plik zawiera również 102 klucze Hunów i nomadów, przypisane w konfiguracji do Barbarian Invasion. |
 | Kwestie dyplomatyczne w Remastered | 13 | 13 | Dodatkowe kwestie Feral używane w podstawowym Rome. |
@@ -423,19 +423,23 @@ Formaty w `data/text/date_format.txt` i nagłówki przewijanej listy twórców w
 | Pomoc i pierwsze użycie | 487/487 (100%) | 487/487 (100%) | Rodziny BattleManual, CampaignManual, HelpSheet, CribSheet, FirstTime i First_Time w Rome.InGame. Arkusz pomocy PC ma 41/41 przetłumaczonych i sprawdzonych, w tym cztery klucze HELP_SHEET poza tym licznikiem. Uzupełniono 110 wpisów arkusza sterowania dotykowego. Uzupełniono także 28 kluczy instrukcji bitwy i 47 kluczy instrukcji kampanii. Przetłumaczono 14 ostatnich porad i etykiet pierwszego użycia. Zachowano siedem odsyłaczy do zasobów oraz zatwierdzoną wcześniej nazwę RomeShell. |
 | Launcher i wybór dodatku | 29/39 (74,4%) | 29/39 (74,4%) | Uzupełniono 21 tekstów z Rome.Startup i Rome.DLC. Siedem nazw zachowano w oryginale. Dziewięć wpisów dotyczy innych platform lub starszego uruchamiania. Tekst przycisku Warsztatu ładowany jest spod osobnego klucza z Localizable.strings. Odczyt nowych tekstów w launcherze przed włączeniem moda wymaga sprawdzenia. |
 | Instrukcja HTML | 136/136 (100%) | 136/136 (100%) | W podglądzie HTML sprawdzono 118 stron podstawki, 15 Barbarian Invasion i 3 Alexander. Część akapitów przetłumaczono z pomocą lokalnego modelu. |
+| Uzupełnienia interfejsu kampanii | 222/222 (100%) | 222/222 (100%) | Pula po przeglądzie interfejsu. Nakładka mapy, agenci, osady, finanse, Senat, ranking, powiadomienia, podatki, budynki, nazwy kultur i klawiszy. Poprawiono łamanie etykiety automatycznego zarządzania. |
+| Uzupełnienia interfejsu bitew, list i handlu | 101/101 (100%) | 101/101 (100%) | Rozkazy w bitwie, nagłówki strat, listy osad, armii, flot i agentów, handel, drogi, zasoby oraz finanse. Skrócono etykietę szans powodzenia do „Szansa” i ujednolicono tekst braku danych o cechach oraz świcie. |
+| Wspólne okno zakończenia gry | 10/10 (100%) | 10/10 (100%) | Potwierdzenia, ostrzeżenie o niezapisanych zmianach i przyciski z rodziny `GenericUI` w tabeli Feral. |
+| Pozostałe klucze Localizable_Game.strings | 2920/2920 (100%) | 2920/2920 (100%) | Uzupełniono klucze wspólne, warianty platformowe oraz napisy obu dodatków. Tabela źródłowa ma 9402/9402 kluczy z nadpisaniem. Wykorzystano istniejące tłumaczenia i lokalny model. Część wpisów to nazwy, puste wartości i odsyłacze techniczne. |
 
 <details>
 <summary>Inwentaryzacja kluczy Feral</summary>
 
-Poniższe liczby dotyczą `en.lproj/Localizable_Game.strings` i obejmują klucze wspólne oraz jawne warianty `WIN`. Pominięto przedrostki innych platform i sklepów. Część wspólnych kluczy dotyczy dodatków lub funkcji, których dostępność na Steam wymaga potwierdzenia. Klucze z `Rome.Override` mogą mieć odpowiednik w `data/text`, dlatego tych liczb nie sumujemy z tabelą Rome.
+Poniższe liczby dotyczą angielskiego `en.lproj/Localizable_Game.strings` z instalacji Steam i obejmują wszystkie jego warianty platformowe. Cała tabela ma 9402/9402 kluczy z nadpisaniem, w tym 503 w pozostałych rodzinach. Liczniki pokazują zgodność kluczy z plikami, a test wyświetlania na danej platformie jest osobnym etapem. Klucze `Rome.Override` mogą mieć odpowiedniki w `data/text`, dlatego tych liczb nie sumujemy z tabelą Rome.
 
 | Grupa kluczy Feral | Klucze | Bez tego samego klucza w modzie | Co sprawdzić i dokończyć |
 | --- | ---: | ---: | --- |
-| `Rome.InGame` | 3656 | 1040 | Gra wieloosobowa i sieciowa (dołączanie, lobby, czat, filtry, gotowość, utrata połączenia, turnieje), zapisy i powtórki, pauza, komunikaty zwycięstwa i porażki, handel i kupcy, panele kampanii, ustawienia, samouczek i pierwsze uruchomienia ekranów. |
-| `Rome.Override` | 2551 | 247 | Zmiany Feral w tekstach klasycznych, w tym porady i samouczek, wydarzenia, cechy, interfejs i kwestie zależne od platformy. Porównać wartość z angielskim `data/text` i sprawdzić, który wariant wyświetla gra. |
-| `Rome.Annotations` | 507 | 5 | Pięć wpisów zachowano w oryginale. Pozostałe źródłowe klucze mają nadpisanie. |
-| `Rome.LoadingTips` | 64 | 7 | Wskazówki na ekranach wczytywania kampanii i bitew. Przetłumaczono 57 tekstów wspólnych i Windows. Siedem pozostałych dotyczy sterowania dotykowego lub ustawień iOS. |
-| `Rome.Startup` | 35 | 15 | Dodano 19 tłumaczeń. Pięć nazw zachowano w oryginale. Pozostałe klucze to dziewięć wpisów innych platform lub starszego uruchamiania oraz techniczne odwołanie do tekstu Warsztatu. |
+| `Rome.InGame` | 3786 | 0 | Gra wieloosobowa i sieciowa (dołączanie, lobby, czat, filtry, gotowość, utrata połączenia, turnieje), zapisy i powtórki, pauza, komunikaty zwycięstwa i porażki, handel i kupcy, panele kampanii, ustawienia, samouczek i pierwsze uruchomienia ekranów. |
+| `Rome.Override` | 4487 | 0 | Zmiany Feral w tekstach klasycznych, w tym porady i samouczek, wydarzenia, cechy, interfejs i kwestie zależne od platformy. Porównać wartość z angielskim `data/text` i sprawdzić, który wariant wyświetla gra. |
+| `Rome.Annotations` | 507 | 0 | Nadpisania obejmują też wpisy zachowane w oryginale. |
+| `Rome.LoadingTips` | 81 | 0 | Wskazówki na ekranach wczytywania kampanii i bitew. Nadpisano teksty wspólne, warianty Windows oraz wskazówki pozostałych platform. |
+| `Rome.Startup` | 38 | 0 | Uwzględniono pozostałe platformy, starsze komunikaty uruchamiania i odwołanie do tekstu Warsztatu. |
 
 - **Launcher i Warsztat Steam.** Sprawdzić także `Rome.DLC`, ekran pomocy i pomniejsze grupy Feral oraz wspólne `Localizable.strings`. Ten ostatni ma 2016 kluczy. Dotyczą m.in. opcji uruchamiania, Mod Managera, przycisków, komunikatów, nazw klawiszy, sieci i ostrzeżeń sprzętowych. Widoki `FeralUI/GamePGOW` odwołują się do tych tabel. W `Game.strings` są wpisy `CriticalFiles` wymagające sprawdzenia w scenariuszach błędów.
 - **Pomoc wyświetlana w grze.** Opracowano `BattleManual_*`, `CampaignManual_*`, `HelpSheet_*`, `CribSheet_*`, komunikaty pierwszego użycia i podpisy filmów instruktażowych. Sprawdzić też napisy lub etykiety w samych materiałach z `data/fmv/tutorial`. Źródła i czasy napisów do filmów można prześledzić w `descr_subtitles.txt`, plikach `*_lookup.txt` i `text/fmv_timings`.
@@ -491,9 +495,10 @@ Dla obu dodatków trzeba sprawdzić wspólny launcher, wybór kampanii, wpisy Fe
 
 ### Test lokalny na Windows
 
-1. Skopiuj cały folder [`Rome-PL`](Rome-PL) do `%LOCALAPPDATA%\Feral Interactive\Total War ROME REMASTERED\Mods\My Mods\`. Plik `modinfo.json` powinien być bezpośrednio w folderze `My Mods\Rome-PL`.
-2. Uruchom grę przez Steam. W oknie startowym otwórz **Mod Manager**, wybierz **ROME REMASTERED - Spolszczenie** i włącz mod. Do wygenerowania manifestu (`filelist.json`) użyj przycisku **Regenerate Manifest**. Powtórz ten krok po zmianie plików moda.
-3. Uruchom podstawowe **Rome** z angielskim językiem gry. W menu głównym przycisk **Load Game** powinien wyświetlać **Wczytaj grę**.
+1. Z katalogu repozytorium uruchom `node build-mod.cjs "<katalog Contents/Resources/Data z instalacji gry>"`. Skrypt tworzy gotowy folder `Rome-PL` w nowym podkatalogu `dist` i wypisuje jego ścieżkę. Uzupełnia pełne tabele budynków i świty z lokalnych plików gry.
+2. Skopiuj przygotowany folder `Rome-PL` do `%LOCALAPPDATA%\Feral Interactive\Total War ROME REMASTERED\Mods\My Mods\`. Jeśli aktualizujesz lokalną kopię, zastąp cały folder zamiast scalać zawartość. Skopiowanie na wierzch zostawiłoby stare, skrócone tabele. Plik `modinfo.json` powinien być bezpośrednio w folderze `My Mods\Rome-PL`.
+3. Uruchom grę przez Steam. W oknie startowym otwórz **Mod Manager**, wybierz **ROME REMASTERED - Spolszczenie** i włącz mod. Do wygenerowania manifestu (`filelist.json`) użyj przycisku **Regenerate Manifest**. Powtórz ten krok po zmianie plików moda.
+4. Uruchom podstawowe **Rome** z angielskim językiem gry. W menu głównym przycisk **Load Game** powinien wyświetlać **Wczytaj grę**.
 
 ## 🤝 Współpraca
 
