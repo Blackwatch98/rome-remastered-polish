@@ -19489,6 +19489,62 @@
 "Rome.Override.Greek_Generic_15" = "Jeśli czujecie tęgi smród, to cuchną wasi wrogowie. Tak kończą słabeusze przed dumnymi synami Heraklesa! Spójrzcie, co już im zrobiliście!";
 "Rome.Override.Roman_Generic_15" = "Jeśli czujecie tęgi smród, to cuchną wasi wrogowie. Boją się i trudno to ukryć. Co za niegodny sposób na spędzenie nocy przed bitwą! Ale tak już strach działa na słabeuszy.";
 
+/* Synowie Marsa — regiony i osady */
+"Rome.Override.Gallia_Cispadana" = "Galia Cispadańska";
+"Rome.Override.Illyricum" = "Iliria";
+"Rome.Override.Magna_Graecia" = "Wielka Grecja";
+"Rome.Override.Sicilia" = "Sycylia";
+"Rome.Override.Ravenna" = "Rawenna";
+"Rome.Override.Dyrrhachium" = "Dyrrachium";
+"Rome.Override.Ancona" = "Ankona";
+"Rome.Override.Tarquinii" = "Tarkwinie";
+"Rome.Override.Bovianum" = "Bowianum";
+
+/* Klimat i teren */
+"Rome.Override.test_climate" = "Śródziemnomorski";
+"Rome.Override.sandy_desert" = "Pustynia piaszczysta";
+"Rome.Override.rocky_desert" = "Pustynia skalista";
+"Rome.Override.temperate_grassland_fertile" = "Żyzne łąki strefy umiarkowanej";
+"Rome.Override.temperate_grassland_infertile" = "Jałowe łąki strefy umiarkowanej";
+"Rome.Override.temperate_forest_open" = "Rzadki las strefy umiarkowanej";
+"Rome.Override.temperate_forest_deep" = "Gęsty las strefy umiarkowanej";
+"Rome.Override.swamp" = "Bagna";
+"Rome.Override.highland" = "Wyżyny";
+"Rome.Override.alpine" = "Alpejski";
+"Rome.Override.sub_arctic" = "Subarktyczny";
+"Rome.Override.volcanic" = "Wulkaniczny";
+"Rome.Override.semi_arid" = "Półsuchy";
+
+/* Cuda świata */
+"Rome.Override.temple_title" = "Świątynia Artemidy w Efezie";
+"Rome.Override.temple_short_descr" = "Artemidę, boginię płodności, łowów i przyrody, czci się w pięknej, okazałej świątyni w Efezie, pełnej cennych skarbów i dzieł sztuki.";
+"Rome.Override.temple_long_descr" = "Artemidę, boginię płodności, łowów i przyrody, czci się w pięknej, okazałej świątyni w Efezie, pełnej cennych skarbów i dzieł sztuki. Świątynia jest stara, a prace przy niej finansował niegdyś Krezus, król Lidii, którego ogromne bogactwo stało się przysłowiowe. Obecny kształt zawdzięcza jednak odbudowie po straszliwym pożarze wznieconym przez Herostratesa, prostaka, który chciał uwiecznić własne imię. Świątynia spłonęła w 356 r. p.n.e., tej samej nocy, której urodził się Aleksander Wielki. Według Plutarcha bogini zajęta była czuwaniem nad Aleksandrem i nie mogła dopilnować świątyni! Odbudowano ją w 323 r. p.n.e., po śmierci Aleksandra, a zdobiły ją dzieła Fidiasza, Polikleta, Kresilasa i Fradmona. Nadal przyciągała tysiące podróżnych i pielgrzymów z całego świata.";
+"Rome.Override.temple_effects" = "Świątynia obniża koszt nowych budowli religijnych o 30% we wszystkich osadach.";
+"Rome.Override.mausoleum_title" = "Mauzoleum w Halikarnasie";
+"Rome.Override.mausoleum_short_descr" = "Grobowiec Mauzolosa, satrapy Karii, znajduje się w Halikarnasie i należy do najokazalszych i najpiękniejszych budowli świata.";
+"Rome.Override.mausoleum_long_descr" = "Grobowiec Mauzolosa w Halikarnasie jest jedną z najpiękniejszych budowli świata. Mauzolos jako satrapa zarządzał Karią w Azji Mniejszej, należącą wówczas do imperium perskiego. Był jednak tak daleko od ośrodka władzy, że w praktyce rządził jak samodzielny król. Pomysł wzniesienia wspaniałego grobowca wyszedł od Artemizji, jego żony i siostry. Budowę rozpoczęto prawdopodobnie jeszcze za życia Mauzolosa, ale ukończono ją dopiero trzy lata po jego śmierci i rok po śmierci Artemizji. Budowla jest prosta i elegancka, lecz to piękne płaskorzeźby i posągi ściągają podróżnych, którzy przybywają tylko po to, by ją oglądać. Dziesiątki zdobiących ją posągów wykonali czterej utalentowani rzeźbiarze: Bryaksis, Leochares, Skopas i Timoteos. Każdy odpowiadał za jedną stronę budowli. Mauzoleum wyróżnia się zarówno pięknem, jak i tym, że nie poświęcono go bogom starożytnej Grecji.";
+"Rome.Override.mausoleum_effects" = "Mauzoleum skraca czas budowy o 20%. Nie dotyczy to budynków, których wzniesienie trwa krócej niż 5 tur.";
+"Rome.Override.pyramids_and_sphinx_title" = "Wielka Piramida i Sfinks w Gizie";
+"Rome.Override.pyramids_and_sphinx_short_descr" = "Wielka Piramida w Gizie to cud: góra wzniesiona nad grobem wielkiego władcy. Obok tajemniczy Sfinks patrzy w dal ponad pustynią. Co widzi?";
+"Rome.Override.pyramids_and_sphinx_long_descr" = "Wielka Piramida w Gizie to cud: góra wzniesiona nad grobem wielkiego władcy. Zbudowano ją około 2560 r. p.n.e. z rozkazu faraona Cheopsa z IV dynastii. Jej ściany są z niebywałą dokładnością zwrócone ku czterem stronom świata, a różnica ich długości wynosi mniej niż jedną tysięczną! Każda ściana nachylona jest pod równie zdumiewająco dokładnym kątem 51 stopni i 51 minut. Największe wrażenie robią jednak rozmiary piramidy. Od wieków Wielka Piramida i towarzyszące jej budowle budzą podziw wszystkich, którzy stają w ich cieniu.";
+"Rome.Override.pyramids_and_sphinx_effects" = "Wielka Piramida usuwa karę kulturową wynikającą z obecności egipskich budynków w osadach frakcji innych niż Egipt.";
+"Rome.Override.pharos_title" = "Latarnia na Faros w Aleksandrii";
+"Rome.Override.pharos_short_descr" = "Latarnia jest wspaniałym osiągnięciem. Jej światło wskazuje drogę na wiele mil wzdłuż tego niebezpiecznego wybrzeża.";
+"Rome.Override.pharos_long_descr" = "Po śmierci Aleksandra jego imperium się rozpadło, gdy dowódcy podjęli walkę między sobą. W Egipcie Ptolemeusz Soter ogłosił się faraonem i około 290 r. p.n.e. rozpoczął budowę latarni na wyspie u wybrzeży Aleksandrii. Wybrzeże od dawna uchodziło za niebezpieczne dla żeglugi. W projektowaniu i budowie uczestniczyli uczeni z Wielkiej Biblioteki, a prace ukończono za panowania Ptolemeusza Filadelfa. W nocy płonął na szczycie ogień. W dzień układ zwierciadeł odbijał światło słoneczne, by je dostrzegli żeglarze. Latarnia miała ponad 117 metrów wysokości, czyli w przybliżeniu tyle, co 40-piętrowy budynek. Wieńczył ją posąg Posejdona, boga morza. Przetrwała w stosunkowo dobrym stanie do trzęsień ziemi w 1303 i 1323 r. n.e.";
+"Rome.Override.pharos_effects" = "Latarnia na Faros o połowę zmniejsza ryzyko zatonięcia pobliskich okrętów na morzu i zwiększa zasięg ruchu flot.";
+"Rome.Override.colossus_title" = "Kolos Rodyjski";
+"Rome.Override.colossus_short_descr" = "Kolos to olbrzymi posąg boga słońca Heliosa, stojący u wejścia do portu Mandraki na wyspie Rodos.";
+"Rome.Override.colossus_long_descr" = "Kolos to olbrzymi posąg boga słońca Heliosa, stojący u wejścia do portu Mandraki na Rodos. Mieszkańcy sfinansowali posąg, sprzedając sprzęt porzucony przez Macedończyków po nieudanym oblężeniu miasta. Ponadtrzydziestometrowy posąg stworzył rzeźbiarz Chares z Lindos. Prace trwały dwanaście lat i zakończyły się w 282 r. p.n.e. W 226 r. p.n.e. trzęsienie ziemi powaliło posąg, ale jego rozbite części nadal budziły podziw podróżnych. Po upadku Kolosa Pliniusz napisał, że „…mało kto zdoła objąć rękami jego kciuk”. Rozmiary posągu były doprawdy niezwykłe! Nigdy go nie odbudowano, ponieważ wyrocznia tego zabroniła.";
+"Rome.Override.colossus_effects" = "Kolos zwiększa handel morski o 40%.";
+"Rome.Override.statue_title" = "Posąg Zeusa w Olimpii";
+"Rome.Override.statue_short_descr" = "Wielka świątynia w Olimpii mieści wspaniały posąg Zeusa, ojca bogów, wykonany ze złota i kości słoniowej.";
+"Rome.Override.statue_long_descr" = "Wielka świątynia w Olimpii mieści wspaniały posąg Zeusa, ojca bogów, wykonany ze złota i kości słoniowej. Być może to najwspanialsza rzeźba, jaką kiedykolwiek stworzono w greckim świecie. Samą świątynię wzniósł Libon w 450 r. p.n.e. Budowla robiła wrażenie, ale uznano ją za zbyt skromną jak na tak ważne miejsce. Ateńczykowi Fidiaszowi powierzono święte zadanie stworzenia majestatycznego posągu Zeusa. Dokonał tego z taką wprawą, że siedzący Zeus wyglądał, jakby zerwał dach świątyni, gdyby tylko wstał! Trzynastometrowy posąg budził zamierzony zachwyt i nabożny lęk.";
+"Rome.Override.statue_effects" = "Posąg Zeusa zapewnia premię +4 do lojalności ludności we wszystkich osadach.";
+"Rome.Override.gardens_title" = "Wiszące ogrody Babilonu";
+"Rome.Override.gardens_short_descr" = "Ogrody Nabuchodonozora II to dzieło geniuszu pośród pustynnego krajobrazu. Powstały dla jego żony, która „tęskniła za górską okolicą”.";
+"Rome.Override.gardens_long_descr" = "Grecy przypisywali ogrody Nabuchodonozorowi II (604–562 p.n.e.). Miał je założyć, aby sprawić przyjemność swej małżonce lub nałożnicy pochodzącej z Medii, która „tęskniła za górską okolicą”. Jakkolwiek było, po powrocie z Mezopotamii żołnierze Aleksandra opowiadali o cudownej starożytnej krainie i ogrodach, które tam widzieli. Przemyślne kanały nawadniające oraz liczne tarasy pełne roślin i drzew w samym środku pustyni uważano za przejaw niezwykłego zbytku i geniuszu. Co ciekawe, babilońskie zapisy w ogóle nie wspominają o wiszących ogrodach…";
+"Rome.Override.gardens_effects" = "Wiszące ogrody zwiększają dochody z rolnictwa o 20% we wszystkich osadach.";
+
 /* Ogólne przemowy i rzymskie rody */
 "Rome.Override.Arab_Generic_16" = "Bitwa nigdy nie jest łatwa! I właśnie o to chodzi! To próba dla mężów! Dla szlachetnych mężów! I nawet najlichszy z nas jest na nią gotów!";
 "Rome.Override.Barb_Generic_16" = "Bitwa to łatwizna! Trudniej znieść spojrzenie własnej kobiety, gdy okazałeś się słabeuszem! Ale nie widzę tu nikogo, kto musiałby się o to martwić!";
@@ -21639,3 +21695,55 @@
 "Rome.InGame.FirstTime_UnitInField_Title" = "Jednostki";
 "Rome.InGame.FirstTime_ViewAgain_Text" = "Nakładkę pomocy możesz otworzyć w każdej chwili. Dotknij i przytrzymaj przycisk doradcy w lewym górnym rogu. Ekran się przyciemni, a elementy, których można dotknąć, aby uzyskać szczegóły, zostaną wyróżnione. Aby zamknąć nakładkę, ponownie dotknij przycisku doradcy i przytrzymaj. Możesz też dotknąć miejsca poza wyróżnionym obszarem, a następnie wybrać przycisk X.";
 "Rome.InGame.FirstTime_ViewAgain_Title" = "Pomoc i podpowiedzi";
+
+/* Mapy Scipio i Cezar w Galii */
+"Rome.Override.Gothi" = "Goci";
+"Rome.Override.Hyperborealis" = "Hyperborea";
+"Rome.Override.Kwarizm" = "Chorezm";
+"Rome.Override.Rhoxolania" = "Roksolania";
+"Rome.Override.Atrebates" = "Atrebatowie";
+"Rome.Override.Menapii" = "Menapiowie";
+"Rome.Override.Morini" = "Morinowie";
+"Rome.Override.Vangiones" = "Wangionowie";
+"Rome.Override.Osismii" = "Osysmowie";
+"Rome.Override.Thrakes" = "Trakowie";
+"Rome.Override.Eravisci" = "Erawiskowie";
+"Rome.Override.vandali" = "Wandalowie";
+"Rome.Override.Baio(u)arii" = "Bajuwarowie";
+"Rome.Override.Bosporus" = "Bospor";
+"Rome.Override.Lemovices" = "Lemowikowie";
+"Rome.Override.Arevaci" = "Arewakowie";
+"Rome.Override.Aeolis" = "Eolia";
+"Rome.Override.Caria" = "Karia";
+"Rome.Override.Nabataei" = "Nabatejczycy";
+"Rome.Override.Aethiopia" = "Etiopia";
+"Rome.Override.Zgliczyn-Pobodzy" = "Zgliczyn Pobodzy";
+"Rome.Override.Astrakhan" = "Astrachań";
+"Rome.Override.Mognontiacum" = "Mogontiacum";
+"Rome.Override.Giebuttow" = "Giebułtów";
+"Rome.Override.Dioscurias" = "Dioskurias";
+"Rome.Override.Patavuim" = "Patavium";
+"Rome.Override.Col.Narbo_Martius" = "Kolonia Narbo Martius";
+"Rome.Override.Col._Caesaraugusta" = "Kolonia Caesaraugusta";
+"Rome.Override.Constantinopolis" = "Konstantynopol";
+"Rome.Override.Heraclea" = "Heraklea";
+"Rome.Override.carthago_nova" = "Nowa Kartagina";
+"Rome.Override.Taras" = "Tarent";
+"Rome.Override.Croto" = "Kroton";
+"Rome.Override.Athene" = "Ateny";
+"Rome.Override.Wesolki" = "Wesołki";
+"Rome.Override.Carthago" = "Kartagina";
+"Rome.Override.abrotonum" = "Abrotonum";
+"Rome.Override.Britannia" = "Brytania";
+"Rome.Override.Aremorica" = "Armoryka";
+"Rome.Override.Mandubii" = "Mandubiowie";
+"Rome.Override.Aquitani" = "Akwitanowie";
+"Rome.Override.Aduataca" = "Aduatuka";
+"Rome.Override.Samarabriva" = "Samarabriwa";
+"Rome.Override.Lutetia" = "Lutecja";
+"Rome.Override.Avaricum" = "Awarykum";
+"Rome.Override.Bibracte" = "Bibrakte";
+"Rome.Override.Geneva" = "Genewa";
+"Rome.Override.Uxellodunum" = "Uksellodunum";
+"Rome.Override.Gergovia" = "Gergowia";
+"Rome.Override.Tolosa" = "Toloza";
