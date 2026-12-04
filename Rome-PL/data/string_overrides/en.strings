@@ -15182,6 +15182,100 @@
 "Rome.InGame.FirstTime_Scipii_TurnOne_Text" = "Najpierw wzmocnij wojska na Sycylii, a potem zdobądź jedną z dwóch osad należących do rywali. Wybierz ostrożnie, bo to oznacza wojnę.";
 "Rome.InGame.FirstTime_Scipii_TurnTwo_Text" = "Sycylia jest kluczem do panowania na morzu i bazą wypadową do Afryki Północnej.\nOtwórz podsumowanie frakcji w lewym dolnym rogu, by sprawdzić cele i postępy rywali. Ruszaj na podbój, ale nie rozszerzaj granic zbyt szybko.\nBędę ci doradzać. Gdy mój portret zamiga, kliknij go, by zobaczyć poradę.";
 
+/* Ekrany wczytywania bitew */
+"Rome.LoadingTips.battle-01" = "Wskazówka: Armie są najbardziej narażone na atak od tyłu i ze skrzydeł.";
+"Rome.LoadingTips.battle-02" = "Wskazówka: Piechota dobrze walczy wręcz, ale porusza się powoli. Skutecznie odpiera jazdę, lecz jest podatna na ostrzał.";
+"Rome.LoadingTips.battle-03" = "Wskazówka: Szybka jazda świetnie nadaje się do oskrzydlania i okrążania wroga. Uważaj na włóczników i ciężką piechotę.";
+"Rome.LoadingTips.battle-04" = "Wskazówka: Strzelcy są skuteczni na dystans, ale słabi w zwarciu. Wykorzystaj ich, by osłabić wroga przed natarciem piechoty.";
+"Rome.LoadingTips.battle-05" = "Wskazówka: Artyleria najlepiej sprawdza się przy zastraszaniu wroga i kruszeniu umocnień. Gdy wrogie oddziały podejdą zbyt blisko, łatwo ją zniszczą.";
+"Rome.LoadingTips.battle-06" = "Wskazówka: Morale może przesądzić o wyniku bitwy. Zastraszanie, utrata generała i zmęczenie osłabiają morale wojsk wroga.";
+"Rome.LoadingTips.battle-07" = "Wskazówka: Gdy atakujesz, możesz wybrać „Czekaj” i poczekać na lepszą pogodę przed rozstawieniem wojsk.";
+"Rome.LoadingTips.battle-08" = "Wskazówka: Oddziały mogą ukryć się w lasach przed wzrokiem wroga. Wykorzystaj tę osłonę, by zaskoczyć przeciwnika zasadzką.";
+"Rome.LoadingTips.battle-09" = "Wskazówka: Szarża pod górę wymaga sporo wysiłku. Zbiegając ze zbocza, oddziały nabierają rozpędu.";
+"Rome.LoadingTips.battle-10" = "Wskazówka: Wąskie ulice mogą uwięzić oddziały, ale też osłonić ich skrzydła.";
+"Rome.LoadingTips.battle-11" = "Wskazówka: Miasta z kamiennymi murami mają wieże, z których strzelcy prowadzą ciągły ostrzał wrogów w zasięgu.";
+"Rome.LoadingTips.battle-12" = "Wskazówka: Dostosuj taktykę do celu bitwy. Zniszczenie wroga, zmuszenie go do odwrotu i zdobycie osady wymagają różnego podejścia.";
+"Rome.LoadingTips.battle-13" = "Wskazówka: Korzystaj z regulacji tempa bitwy. Przyspiesz, gdy wynik jest przesądzony, lub zwolnij, gdy potrzebujesz czasu do namysłu. Możesz wydawać rozkazy także w czasie pauzy.";
+"Rome.LoadingTips.battle-14" = "Wskazówka: Jeśli rzymscy legioniści są pod ostrzałem, użyj ich specjalnej zdolności szyku żółwia. Osłona z tarcz utrudnia pociskom przebicie się do środka.";
+"Rome.LoadingTips.battle-15" = "Wskazówka: Szarża jazdy prosto na las grotów to szaleństwo! Zanim zaatakujesz włóczników, wyprowadź jazdę na ich skrzydło.";
+"Rome.LoadingTips.battle-16" = "Wskazówka: Słonie wydają się niepowstrzymane, ale płoszą je płonące pociski i oddziały uzbrojone we włócznie.";
+"Rome.LoadingTips.battle-17" = "Wskazówka: Mapa taktyczna pokazuje pole bitwy z góry. Aby ją otworzyć, oddal widok lub kliknij przycisk obok minimapy.";
+"Rome.LoadingTips.battle-18" = "Wskazówka: Menu podręczne bitwy pozwala włączać i wyłączać elementy interfejsu i rozgrywki oraz ustawiać domyślne zachowanie oddziałów. Otworzysz je, przytrzymując spację lub klikając przycisk po prawej stronie ekranu.\n";
+
+
+/* Ekrany wczytywania kampanii — obsługa gry */
+"Rome.LoadingTips.WIN.campaign-01" = "Wskazówka: Naciśnij Esc, aby otworzyć menu pauzy.";
+"Rome.LoadingTips.WIN.campaign-02" = "Wskazówka: Jeśli grasz frakcją rzymską i nie wiesz, od czego zacząć, podejmij misję Senatu. Bieżące zadanie znajdziesz w podsumowaniu frakcji.";
+"Rome.LoadingTips.campaign-02" = "Wskazówka: Jeśli grasz frakcją rzymską i nie wiesz, od czego zacząć, podejmij misję Senatu. Bieżące zadanie znajdziesz w podsumowaniu frakcji.";
+"Rome.LoadingTips.WIN.campaign-03" = "Wskazówka: Najedź kursorem na przycisk lub oddział, by zobaczyć, do czego służy i jak z niego korzystać.";
+"Rome.LoadingTips.WIN.campaign-04" = "Wskazówka: Otwórz wiki przyciskiem obok portretu doradcy. Jeśli podpowiedź wskazuje taką możliwość, przytrzymaj Alt i kliknij element interfejsu lewym przyciskiem myszy, by otworzyć powiązany artykuł.";
+"Rome.LoadingTips.WIN.campaign-05" = "Wskazówka: Wszystkie frakcje możesz odblokować w zakładce ustawień zaawansowanych przed rozpoczęciem gry.";
+"Rome.LoadingTips.campaign-06" = "Wskazówka: Przeciągaj pozycje w kolejkach budowy i rekrutacji, by zmienić ich kolejność.";
+"Rome.LoadingTips.campaign-07" = "Wskazówka: Wieże strażnicze zwiększają zasięg widzenia. Możesz je budować wyłącznie na własnym terytorium.";
+"Rome.LoadingTips.WIN.campaign-08" = "Wskazówka: Aby przenieść członków świty z jednej postaci do drugiej, użyj zakładki przenoszenia świty w podsumowaniu frakcji.";
+"Rome.LoadingTips.campaign-09" = "Wskazówka: Na ekranie szczegółów postaci sprawdzisz premie wynikające z jej cech i świty.";
+"Rome.LoadingTips.WIN.campaign-10" = "Wskazówka: Naciśnij klawisz ` (grawis), aby otworzyć RomeShell. Utoruj sobie kodami drogę do zwycięstwa!";
+"Rome.LoadingTips.Tip" = "Wskazówka: ";
+
+
+/* Ekrany wczytywania kampanii — rozgrywka */
+"Rome.LoadingTips.campaign-11" = "Wskazówka: Droga do zwycięstwa wiedzie przez powiększanie terytorium i rozwijanie gospodarki.";
+"Rome.LoadingTips.campaign-12" = "Wskazówka: W podsumowaniu frakcji sprawdzisz, jak wypadasz na tle rywali.";
+"Rome.LoadingTips.campaign-13" = "Wskazówka: W podsumowaniu frakcji znajdziesz warunki zwycięstwa.";
+"Rome.LoadingTips.campaign-14" = "Wskazówka: Przemarsz przez ziemie innej frakcji może zostać uznany za akt wrogości. Sprawdź przebieg granic, zanim ruszysz wojskami.";
+"Rome.LoadingTips.campaign-15" = "Wskazówka: Prawo przemarszu można wynegocjować. Pozwoli ci bezpiecznie przechodzić przez terytorium innej frakcji.";
+"Rome.LoadingTips.campaign-16" = "Wskazówka: Rozbudowa osad poprawia nastroje mieszkańców. Może też zwiększyć dochody, umożliwić szkolenie lepszych żołnierzy i ulepszyć wyposażenie istniejących oddziałów.";
+"Rome.LoadingTips.campaign-17" = "Wskazówka: Szpiedzy mogą zdobyć ważne informacje o osadach i armiach innych frakcji.";
+"Rome.LoadingTips.campaign-18" = "Wskazówka: W rokowaniach sprawiedliwa albo wyjątkowo hojna oferta ma największą szansę przyjęcia.";
+"Rome.LoadingTips.campaign-19" = "Wskazówka: Z nieznanymi lub wrogimi frakcjami trudno negocjować. Zacznij od drobnych umów, by zdobyć ich zaufanie.";
+"Rome.LoadingTips.campaign-20" = "Wskazówka: Wyślij dyplomatów do postaci lub osad innej frakcji, by negocjować handel, pokój i inne traktaty.";
+"Rome.LoadingTips.campaign-21" = "Wskazówka: Im większe wpływy dyplomaty, tym większa jego szansa na sukces w rokowaniach. Udane negocjacje zwiększają jego wpływy.";
+"Rome.LoadingTips.campaign-22" = "Wskazówka: Szpiedzy i zabójcy z wysokim poziomem podstępu mają większą szansę powodzenia. Udane misje pozwalają im rozwijać tę umiejętność.";
+"Rome.LoadingTips.campaign-23" = "Wskazówka: Łapówka dyplomaty trafia do osoby, z którą rozmawia. Nie obejmuje frakcji, którą ta osoba reprezentuje.";
+"Rome.LoadingTips.campaign-24" = "Wskazówka: Duża odległość od stolicy może obniżyć porządek publiczny w osadzie. Przenieś stolicę, by utrzymać w ryzach niespokojne ziemie.";
+"Rome.LoadingTips.campaign-25" = "Wskazówka: Misje Senatu są dobrowolne. Zignorowanie zbyt wielu osłabi twoją pozycję w Senacie, choć wypełnianie ich nie zawsze leży w twoim interesie.";
+"Rome.LoadingTips.campaign-26" = "Wskazówka: Zabójcy mogą się pozbyć wyjątkowo kłopotliwych rywali. Im wyższy poziom podstępu, tym większa szansa powodzenia.";
+"Rome.LoadingTips.WIN.campaign-27" = "Wskazówka: Kliknij przycisk podsumowania frakcji prawym przyciskiem myszy, by wyśrodkować kamerę na stolicy.";
+"Rome.LoadingTips.campaign-28" = "Wskazówka: Skrzypce nie nadają się do gaszenia pożarów.";
+"Rome.LoadingTips.campaign-29" = "Wskazówka: Im dalej od rodzinnego regionu handluje kupiec, tym większy przynosi dochód.";
+"Rome.LoadingTips.campaign-30" = "Wskazówka: Aby zmaksymalizować dochód kupców, wysyłaj ich do regionów, które jeszcze nie handlują z ich rodzinnymi stronami.";
+"Rome.LoadingTips.campaign-31" = "Wskazówka: Listy podręczne pomagają odnajdywać osady, armie, agentów i floty oraz sprawdzać ich najważniejsze dane. Kliknij prawym przyciskiem myszy odpowiedni przycisk u dołu ekranu, by otworzyć wybraną listę.";
+"Rome.LoadingTips.campaign-32" = "Wskazówka: Nakładka mapy pokazuje szczegółowe informacje o znanym świecie. Otwórz ją przyciskiem w prawym górnym rogu lub oddal widok mapy kampanii.";
+"Rome.LoadingTips.campaign-33" = "Wskazówka: Dostosuj kampanię, łącząc modyfikatory rozgrywki klasycznej i Remastered. Podczas konfiguracji kampanii kliknij przycisk „Modyfikatory” w prawym górnym rogu.";
+"Rome.LoadingTips.campaign-34" = "Wskazówka: Aby wyłączyć wybrane powiadomienia, użyj przycisku filtrowania u góry panelu alertów.";
+"Rome.LoadingTips.campaign-35" = "Wskazówka: Kliknij postać, armię lub osadę innej frakcji i użyj panelu wysyłania agentów. Wyświetli się szansa powodzenia misji i liczba tur potrzebnych na jej wykonanie.";
+"Rome.LoadingTips.campaign-36" = "Wskazówka: Bóstwa czczone w świątyniach rodzinnego regionu kupca wpływają na jego cechy i zdolności finansowe przy handlu określonymi surowcami.";
+"Rome.LoadingTips.campaign-37" = "Wskazówka: Jeśli napisy są zbyt małe, zwiększ rozmiar interfejsu w ustawieniach grafiki.";
+
+/* Opcje launchera i informacje o wydawcy */
+"Rome.Startup.WIN.FeralStartupCredit" = "Opracowano przez Feral Interactive Ltd. Wydano przez SEGA.";
+"Rome.Startup.NoMovies" = "Wyłącz filmy";
+"Rome.Startup.SegaStartupCredit" = "Pierwotny wydawca: SEGA Europe Limited";
+"Rome.Startup.ShowModConflictAlert" = "Pokaż ostrzeżenia o konfliktach modów";
+"Rome.Startup.SilentMode" = "Wyłącz dźwięk";
+"Rome.Startup.UseMinimal" = "Użyj uproszczonego interfejsu";
+
+
+/* Parametry startowe i błędy uruchamiania */
+"Rome.Startup.BattleResTitle" = "Rozdzielczość mapy bitwy";
+"Rome.Startup.CampaignResTitle" = "Rozdzielczość mapy kampanii";
+"Rome.Startup.DataNotWritableMajor" = "Wykryto dane tylko do odczytu przy włączonym edytorze bitew";
+"Rome.Startup.DataNotWritableMinor" = "Wybrano opcję uruchamiania -enable_editor, ale dane znajdują się w obrazie DMG tylko do odczytu albo brakuje uprawnień do ich zapisu.\nEdytor bitew może się nie uruchomić lub nie pozwolić zapisywać utworzonych bitew.";
+"Rome.Startup.EnableConsoleCheckbox" = "Włącz konsolę (RomeShell)";
+"Rome.Startup.EnableHalfSpeed" = "Udostępnij opcję połowy prędkości bitwy (tylko grafika w wysokiej rozdzielczości)";
+"Rome.Startup.EnableHighRes" = "Użyj grafiki w wysokiej rozdzielczości";
+"Rome.Startup.EnableHighZoom" = "Zwiększ maksymalne oddalenie kamery podczas bitew";
+"Rome.Startup.EnablePathDraw" = "Włącz wyznaczanie tras oddziałów w bitwach (tylko grafika w wysokiej rozdzielczości)";
+"Rome.Startup.EnableRetSwap" = "Włącz okno wymiany świty (tylko grafika w wysokiej rozdzielczości)";
+"Rome.Startup.Fsaa4" = "Wysokie (×4)";
+"Rome.Startup.ModManagerBaseMod" = "ROME (gra podstawowa)";
+"Rome.Startup.SelectedGameUnknown" = "Nieznana wersja gry";
+
+
+/* Opisy dodatków w wyborze gry */
+"Rome.DLC.Alexander_Desc" = "Spróbuj dorównać osiągnięciom największego dowódcy starożytności. Poprowadź armię Macedonii w wielkiej kampanii podboju Azji.";
+"Rome.DLC.Alexander_Long" = "• Poprowadź ponad 50 nowych jednostek, w tym perską piechotę Nieśmiertelnych, indyjskie słonie bojowe i słynną macedońską jazdę towarzyszy.\n\n• Podbij znany świat, od wybrzeży Grecji po równiny Indii, w kampanii inspirowanej wyprawami Aleksandra.\n\n• Opanuj taktykę czterech nowych grywalnych frakcji: Macedonii, Persji, Indii i barbarzyńskich Dahów. W kampanii dowodzisz Macedończykami, a w bitwach niestandardowych i rozgrywkach LAN możesz wybrać każdą z czterech frakcji.\n\n• Rozegraj sześć bitew historycznych opartych na największych zwycięstwach Aleksandra.\n\n• Udowodnij, że zasługujesz na miano Króla Królów, rozgrywając bitwy niestandardowe przeciw SI lub w sieci lokalnej.";
+
 /* Napisy zdarzeń bitewnych — dowódcy i stan armii */
 "Rome.Override.Arabic_Allied_Army_Leader_Killed_1" = "Przywódca sojuszników nie żyje.";
 "Rome.Override.Arabic_Allied_Army_Leader_Killed_2" = "Przywódca sojuszników nie żyje.";
