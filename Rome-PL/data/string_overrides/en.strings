@@ -3837,7 +3837,7 @@
 "Rome.Override.SMT_BUILD_QUEUE_FULL" = "Kolejka budowy jest pełna.";
 "Rome.Override.SMT_BUILD_QUEUE_INSUFFICIENT_FUNDS" = "Nie masz wystarczających środków, aby dodać ten budynek do kolejki.";
 "Rome.Override.SMT_AUTOMANAGE_ALL_TOOLTIP" = "Powierz SI podatki, budowę i rekrutację we wszystkich osadach. Ustawienia każdej osady możesz zmienić w panelu jej szczegółów.";
-"Rome.Override.SMT_AUTOMANAGE" = "Zarządzaj\nautomatycznie";
+"Rome.Override.SMT_AUTOMANAGE" = "Zarządzaj automat.";
 "Rome.Override.SMT_PUBLIC_ORDER" = "Porządek publiczny";
 "Rome.Override.SMT_POPULATION_GROWTH" = "Przyrost ludności";
 "Rome.Override.SMT_SHOW_TECH_TREE" = "Pokaż przeglądarkę budynków.";
