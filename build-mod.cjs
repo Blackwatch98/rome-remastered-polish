@@ -20,7 +20,8 @@ function buildTable(originalPath, patchPath) {
   );
   if (translations.size === 0) throw new Error("Brak tłumaczeń w " + patchPath);
   const replaced = new Set();
-  const result = readTable(originalPath).replace(/^(\{([^}\r\n]+)\}[ \t]*)([^\r\n]*)$/gm,
+  // The game stores some values on the line after the key, including building descriptions.
+  const result = readTable(originalPath).replace(/^(\{([^}\r\n]+)\}[ \t]*(?:\r?\n[ \t]*(?=[^\s{¬]))?)([^\r\n]*)$/gm,
     (line, prefix, key) => {
       if (!translations.has(key)) return line;
       if (replaced.has(key)) throw new Error("Powtórzony klucz w tabeli gry: " + key);
