@@ -67,9 +67,22 @@ function buildBi(source) {
   }
 
   const tables = new Map();
+  for (const file of ["export_units.txt", "rebel_faction_descr.txt"]) {
+    const originalRome = entriesByKey(readTable(path.join(source, "data", "text", file)));
+    const polishRome = entriesByKey(readTable(path.join(mod, "data", "text", file)));
+    const originalBi = readTable(path.join(originalDir, file));
+    tables.set(file, replaceEntries(originalBi, (key, value) => {
+      const english = originalRome.get(key);
+      const polish = polishRome.get(key);
+      if (english?.size === 1 && polish?.size === 1 && english.has(value.replaceAll("\r\n", "\n").trim())) {
+        return polish.values().next().value;
+      }
+    }));
+  }
+
   for (const [file, entries] of patchesByTable) {
     const occurrences = new Map();
-    const original = readTable(path.join(originalDir, file));
+    const original = tables.get(file) ?? readTable(path.join(originalDir, file));
     const result = replaceEntries(original, key => {
       if (!entries.has(key)) return;
       const index = occurrences.get(key) ?? 0;
@@ -84,19 +97,6 @@ function buildBi(source) {
       }
     }
     tables.set(file, result);
-  }
-
-  for (const file of ["export_units.txt", "rebel_faction_descr.txt"]) {
-    const originalRome = entriesByKey(readTable(path.join(source, "data", "text", file)));
-    const polishRome = entriesByKey(readTable(path.join(mod, "data", "text", file)));
-    const originalBi = readTable(path.join(originalDir, file));
-    tables.set(file, replaceEntries(originalBi, (key, value) => {
-      const english = originalRome.get(key);
-      const polish = polishRome.get(key);
-      if (english?.size === 1 && polish?.size === 1 && english.has(value.replaceAll("\r\n", "\n").trim())) {
-        return polish.values().next().value;
-      }
-    }));
   }
 
   const dist = path.join(__dirname, "dist");
