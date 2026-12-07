@@ -325,9 +325,10 @@ Szczegółowy wykaz pozostałych grup i źródeł znajduje się w sekcji [Stan p
 | Ekran kampanii i opisy frakcji | 35/35 kluczy | Sprawdzono | `campaign_descriptions.txt` zawiera 37 wystąpień kluczy. Dwa różne opisy Wandalów mają osobne tłumaczenia. |
 | Nazwy na mapie | 62 przejrzane wpisy | Sprawdzono opracowany zakres | Polskie odpowiedniki m.in. Konstantynopola, Italii, Kapadocji i Afryki. Pozostałe nazwy klasyczne są w przeglądzie. |
 | Samouczek i bitwy historyczne | 6 tytułów i opisów oraz 29 kwestii napisów | Sprawdzono | Samouczek bitwy, bitwa pod Badon i bitwa na Polach Katalaunijskich. |
-| Nazwy jednostek i okrętów | 210/210 | Sprawdzono | Pełny zestaw nazw z `export_units.txt`. Zachowano 14 oryginalnych nazw i określeń, m.in. Limitanei i Scholae Palatinae. |
+| Nazwy jednostek i okrętów | 210/210 | Sprawdzono | Pełny zestaw nazw z `export_units.txt`. Zachowano 14 oryginalnych nazw i określeń, w tym łacińskie nazwy jednostek takie jak Limitanei, Comitatenses i Scholae Palatinae. |
 | Opisy jednostek — pierwsza partia | 70 krótkich i 23 pełne opisy | Sprawdzono opracowany zakres | Głównie Hunowie, Sarmaci i sąsiednie ludy. Uwzględniono m.in. warunki rozwiązania oddziałów hordy po zasiedleniu. |
 | Krótkie opisy jednostek — uzupełnienie | 210/210 łącznie | 118 nowych opisów sprawdzono w grze | Do 70 opisów z pierwszej partii i 22 przejętych z podstawki dołączono 118 brakujących opisów z `export_units.txt`. Pełny zestaw krótkich opisów zweryfikowano w paczce. |
+| Pełne opisy jednostek — uzupełnienie | 198/198 łącznie | 198/198 (100%) | Uzupełniono 175 brakujących pełnych opisów jednostek i okrętów. Komplet sprawdzono w paczce oraz w grze. 12 wpisów technicznych nie zawiera opisu dla gracza. |
 
 Paczka `Rome-BI-PL` nakłada te tłumaczenia na pełne tabele dodatku i dołącza 102 kwestie klasycznej dyplomacji Hunów i nomadów. Skrypt wykorzystuje też istniejące tłumaczenia jednostek i buntowników, jeśli klucz i tekst źródłowy są zgodne z podstawką. Zawartość paczki sprawdzono na plikach Steam.
 

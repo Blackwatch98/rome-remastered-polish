@@ -15,7 +15,7 @@ Gracze instalują [gotową paczkę moda](#instalacja-gotowej-paczki). [Budowanie
 | Gra lub dodatek | Podsumowanie | Instrukcja HTML |
 | --- | --- | ---: |
 | **Rome (podstawka)** | Opracowano menu, interfejs bitew i kampanii, jednostki, budynki, dyplomację, doradców, samouczki oraz napisy. Paczka testowa jest gotowa do zbudowania ze źródeł. | 118/118 stron sprawdzonych |
-| **Barbarian Invasion** | W grze sprawdzono opisy kampanii i frakcji, opracowane nazwy na mapie, samouczek bitwy, dwie bitwy historyczne, dyplomację Hunów i nomadów oraz nazwy i krótkie opisy jednostek. | 15/15 stron sprawdzonych |
+| **Barbarian Invasion** | W grze sprawdzono opisy kampanii i frakcji, opracowane nazwy na mapie, samouczek bitwy, dwie bitwy historyczne, dyplomację Hunów i nomadów oraz komplet nazw i opisów jednostek i okrętów. Zachowano oryginalne łacińskie nazwy jednostek. | 15/15 stron sprawdzonych |
 | **Alexander** | Opracowano cztery wpisy z rodziny `Rome.Alex_Override`. W audycie osobnych tabel dodatku wyodrębniono 1549 nowych lub zmienionych kluczy względem Rome. | 3/3 strony sprawdzone |
 
 W tabeli `Localizable_Game.strings` mod ma **9402/9402 kluczy z nadpisaniem**. We wspólnej tabeli Feral `Localizable.strings` opracowano **2016/2016 kluczy**, w tym nazwy i wartości techniczne zachowane w oryginale. Polskie napisy w launcherze Steam na Windowsie sprawdzono po podmianie `Localizable.strings` w lokalnej instalacji gry. Instrukcję sprawdzono w podglądzie HTML.
