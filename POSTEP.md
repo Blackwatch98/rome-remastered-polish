@@ -322,6 +322,11 @@ Szczegółowy wykaz pozostałych grup i źródeł znajduje się w sekcji [Stan p
 | Dyplomacja Hunów | 51/51 (100%) | 51/51 (100%) | Klucze `DRT_HUN_*` z `diplomacy.txt` |
 | Dyplomacja nomadów | 51/51 (100%) | 51/51 (100%) | Klucze `DRT_NOMAD_*` z `diplomacy.txt` |
 | Kwestie dyplomatyczne w Remastered | 2/2 (100%) | 2/2 (100%) | Po jednej zidentyfikowanej dodatkowej kwestii Feral dla Hunów i nomadów. |
+| Ekran kampanii i opisy frakcji | 35/35 kluczy | Sprawdzono | `campaign_descriptions.txt` zawiera 37 wystąpień kluczy. Dwa różne opisy Wandalów mają osobne tłumaczenia. |
+| Nazwy na mapie | 62 przejrzane wpisy | Sprawdzono opracowany zakres | Polskie odpowiedniki m.in. Konstantynopola, Italii, Kapadocji i Afryki. Pozostałe nazwy klasyczne są w przeglądzie. |
+| Samouczek i bitwy historyczne | 6 tytułów i opisów oraz 29 kwestii napisów | Sprawdzono | Samouczek bitwy, bitwa pod Badon i bitwa na Polach Katalaunijskich. |
+
+Paczka `Rome-BI-PL` nakłada te tłumaczenia na pełne tabele dodatku i dołącza 102 kwestie klasycznej dyplomacji Hunów i nomadów. Skrypt wykorzystuje też istniejące tłumaczenia jednostek i buntowników, jeśli klucz i tekst źródłowy są zgodne z podstawką. Zawartość paczki sprawdzono na plikach Steam.
 
 Kwestie zapisano w `en.strings`. Przygotowano tłumaczenia raportów Hunów i nomadów (257 wpisów) oraz wydarzeń o cesarstwie, frakcjach i hordach (101 wpisów). Są odłożone do opracowania Barbarian Invasion. W dodatku klucz `hun_hording` jest współdzielony przez tytuł i opis nadejścia Hunów. Pozostałe grupy dla tego dodatku podano w [kolejce dla Barbarian Invasion i Alexander](#kolejka-dla-barbarian-invasion-i-alexander).
 
@@ -477,4 +482,4 @@ Dodatki mają własne katalogi `Data/bi/data/text` i `Data/alexander/data/text`.
 
 </details>
 
-Dla obu dodatków trzeba sprawdzić wybór dodatku w launcherze, wybór kampanii, wpisy Feral bez jawnego oznaczenia dodatku i działanie nadpisań w osobnej paczce testowej. Obecna paczka w `Rome-PL/modinfo.json` deklaruje obsługę podstawowego Rome.
+Dla obu dodatków trzeba sprawdzić wybór dodatku w launcherze, wybór kampanii, wpisy Feral bez jawnego oznaczenia dodatku i działanie nadpisań w grze. Paczkę testową Barbarian Invasion buduje się poleceniem `node build-mod.cjs "<katalog Contents/Resources/Data z instalacji gry>" --bi`.

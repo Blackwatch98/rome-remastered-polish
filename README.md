@@ -15,7 +15,7 @@ Gracze instalują [gotową paczkę moda](#instalacja-gotowej-paczki). [Budowanie
 | Gra lub dodatek | Podsumowanie | Instrukcja HTML |
 | --- | --- | ---: |
 | **Rome (podstawka)** | Opracowano menu, interfejs bitew i kampanii, jednostki, budynki, dyplomację, doradców, samouczki oraz napisy. Paczka testowa jest gotowa do zbudowania ze źródeł. | 118/118 stron sprawdzonych |
-| **Barbarian Invasion** | **104/104 opracowanych kwestii dyplomatycznych sprawdzono**. W audycie osobnych tabel dodatku wyodrębniono 4643 nowe lub zmienione klucze względem Rome. | 15/15 stron sprawdzonych |
+| **Barbarian Invasion** | W grze sprawdzono opisy kampanii i frakcji, opracowane nazwy na mapie, samouczek bitwy, dwie bitwy historyczne oraz dyplomację Hunów i nomadów. | 15/15 stron sprawdzonych |
 | **Alexander** | Opracowano cztery wpisy z rodziny `Rome.Alex_Override`. W audycie osobnych tabel dodatku wyodrębniono 1549 nowych lub zmienionych kluczy względem Rome. | 3/3 strony sprawdzone |
 
 W tabeli `Localizable_Game.strings` mod ma **9402/9402 kluczy z nadpisaniem**. We wspólnej tabeli Feral `Localizable.strings` opracowano **2016/2016 kluczy**, w tym nazwy i wartości techniczne zachowane w oryginale. Polskie napisy w launcherze Steam na Windowsie sprawdzono po podmianie `Localizable.strings` w lokalnej instalacji gry. Instrukcję sprawdzono w podglądzie HTML.
@@ -48,6 +48,14 @@ node build-mod.cjs "<katalog Contents/Resources/Data z instalacji gry>"
 ```
 
 Skrypt kopiuje mod do nowego podkatalogu w `dist` i uzupełnia go pełnymi tabelami budynków i świty. Podmienia w nich wpisy z `patches/text`, dzięki czemu wspólny klucz może oznaczać „Stocznię” w tabeli budynków i „Szkutnika” w tabeli świty. Zmiany zapisuje w wygenerowanej paczce. Folder `Rome-PL` ze ścieżki wypisanej przez skrypt jest gotowy do lokalnej instalacji, spakowania albo publikacji.
+
+### Budowanie paczki testowej Barbarian Invasion
+
+```powershell
+node build-mod.cjs "<katalog Contents/Resources/Data z instalacji gry>" --bi
+```
+
+Skopiuj folder `Rome-BI-PL` ze ścieżki wypisanej przez skrypt (`dist/mod-bi-*/Rome-BI-PL`) do `My Mods`. Gotowa paczka zawiera `modinfo.json` i folder `data` z tłumaczeniami. Wybierz **Barbarian Invasion** z angielskim językiem gry i włącz **ROME REMASTERED - Barbarian Invasion - Spolszczenie** w Menedżerze modów. Wybierz **Wygeneruj manifest ponownie** po skopiowaniu paczki.
 
 ## 🤝 Współpraca
 
