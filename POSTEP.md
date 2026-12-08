@@ -343,6 +343,7 @@ Szczegółowy wykaz pozostałych grup i źródeł znajduje się w sekcji [Stan p
 | Treść wydarzeń kampanii | 137 kluczy | Sprawdzono w grze | `event_strings.txt`, w tym warianty kulturowe komunikatów o cesarstwie, frakcjach, hordach i religii. Uwzględniono także odpowiadające im nadpisania Remastered. |
 | Wydarzenia historyczne | 104 klucze | Sprawdzono w grze | 52 pary tytułów i opisów z `historic_events.txt`. |
 | Cechy religijne postaci | 171 kluczy | Sprawdzono w grze | Nazwy, opisy i efekty 57 poziomów z `export_vnvs.txt`. Obejmują wyznanie, pobożność, nawracanie, utratę wiary i prześladowania w chrześcijaństwie, pogaństwie i zaratusztrianizmie oraz cztery spory doktrynalne. |
+| Lojalność, sukcesja i cechy wodzów | 103 klucze cech i 2 wpisy porady | Sprawdzono w grze | Uwzględniono efekty lojalności i wpływów właściwe dla BI, tytuły augusta i cezara, cechy wodzów oraz postrach budzony przez huńskich dowódców. Zaktualizowano też opis huńskiej cechy i 14 wariantów porady o lojalności w nadpisaniach Remastered. |
 
 Klasyczna tabela `export_buildings.txt` dodatku obejmuje 1057 kluczy przeznaczonych dla gracza, występujących w 1245 miejscach. Cały ten zakres zweryfikowano w paczce, a każdą partię sprawdzono w grze. Zachowano pozostałe 1144 wystąpienia techniczne.
 
