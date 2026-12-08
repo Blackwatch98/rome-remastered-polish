@@ -326,7 +326,8 @@ Szczegółowy wykaz pozostałych grup i źródeł znajduje się w sekcji [Stan p
 | Wybór frakcji i opisy składów armii | 23 nazwy i 23 krótkie opisy | Sprawdzono w grze | `expanded_bi.txt` zawiera komplet wpisów używanych przez frakcje dodatku. Uzgodniono nazwy buntowników obu cesarstw z tekstami Remastered. |
 | Opisy grywalnych frakcji w kampanii Remastered | 8 opisów przejrzanych | Sprawdzono w grze | Ujednolicono terminologię i nagłówki trudności. Klasyczna tabela uwzględnia grywalność pięciu frakcji, które Remastered udostępnia w kampanii. |
 | Nazwy ludów i buntowników | 65/65 kluczy | Sprawdzono w grze | Osobna tabela dodatku obejmuje ludy lokalne, bandytów i piratów. Zachowano oryginalną nazwę Beronicensis. |
-| Nazwy na mapie | 62 przejrzane wpisy | Sprawdzono opracowany zakres | Polskie odpowiedniki m.in. Konstantynopola, Italii, Kapadocji i Afryki. Pozostałe nazwy klasyczne są w przeglądzie. |
+| Nazwy na mapie — pierwsza partia | 62 wpisy | Sprawdzono opracowany zakres | Polskie odpowiedniki m.in. Konstantynopola, Italii, Kapadocji i Afryki. |
+| Nazwy na mapie — uzupełnienie | 49 wpisów | Sprawdzono w grze | Nazwy ziem plemiennych, obozów i osad, w tym Galia Belgijska, Dacja, Mediolan i Nowa Kartagina. Cztery nazwy ujednolicono również w nadpisaniach Remastered. Klasyczna tabela ma 189 kluczy. Dla 111 zapisano wartości w poprawce, a 78 zachowano w formie źródłowej. |
 | Samouczek i bitwy historyczne | 6 tytułów i opisów oraz 29 kwestii napisów | Sprawdzono | Samouczek bitwy, bitwa pod Badon i bitwa na Polach Katalaunijskich. |
 | Nazwy jednostek i okrętów | 210/210 | Sprawdzono | Pełny zestaw nazw z `export_units.txt`. Zachowano 14 oryginalnych nazw i określeń, w tym łacińskie nazwy jednostek takie jak Limitanei, Comitatenses i Scholae Palatinae. |
 | Opisy jednostek — pierwsza partia | 70 krótkich i 23 pełne opisy | Sprawdzono opracowany zakres | Głównie Hunowie, Sarmaci i sąsiednie ludy. Uwzględniono m.in. warunki rozwiązania oddziałów hordy po zasiedleniu. |
@@ -486,7 +487,7 @@ Dodatki mają własne katalogi `Data/bi/data/text` i `Data/alexander/data/text`.
 
 **Barbarian Invasion**
 
-- Kampania i mapa. Przejrzeć 35 wpisów opisów kampanii i frakcji, 189 nazw regionów i osad oraz różnice w opisach buntowników. Porównać teksty klasyczne z opracowanymi wariantami `Rome.BI_Override` dotyczącymi m.in. hord, lojalności i niepokojów religijnych.
+- Kampania i mapa. Zakres opracowanych opisów kampanii, nazw mapy i ludów podano w sekcji [Barbarian Invasion](#barbarian-invasion). Pozostaje porównać teksty klasyczne z opracowanymi wariantami `Rome.BI_Override` dotyczącymi m.in. hord, lojalności i niepokojów religijnych.
 - Jednostki, budynki i postacie. Przejrzeć 571 nowych lub zmienionych wpisów jednostek, 1701 budynków, 546 imion, 440 wpisów cech i 323 świty. W tabeli budynków występują wpisy techniczne.
 - Doradcy, wydarzenia i interfejs. Przejrzeć 735 nowych lub zmienionych wpisów doradców, teksty o frakcjach BI we wspólnych tabelach wydarzeń i wyników oraz różnice w menu i kampanii. Sprawdzić działanie 104 opracowanych kwestii dyplomatycznych w paczce uruchamianej jako BI.
 - Bitwy i multimedia. Przejrzeć `battle_descriptions.txt` (6 wpisów, w tym Badon Hill i Châlons), `historic_battles_subtitles.txt` (31) oraz użycie wspólnych napisów, cytatów, pomocy i listy twórców.

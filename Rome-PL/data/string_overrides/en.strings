@@ -23772,9 +23772,9 @@
 "Rome.Override.iOS.Build_Siege_Equipment_4_Text_01_Text1" = "Jeśli nie trzeba żadnego sprzętu oblężeń do ataku, dotknij przycisk Ustalenie zamachu[1|sprite:144|page:campaign|border] Inaczej trzeba poczekać na obelgację.\n\nWycofać się z osady, klikając przycisk Usuń[2|sprite:145|page:campaign|border], niezależnie od tego, czy czeka na budowę sprzętu.";
 "Rome.Override.SWI.Build_Siege_Equipment_4_Text_01_Text1" = "Jeśli nie trzeba żadnego sprzętu oblężeń do ataku, dotknij przycisk Ustalenie zamachu[1|sprite:144|page:campaign|border] Inaczej trzeba poczekać na obelgację.\n\nWycofać się z osady, klikając przycisk Usuń[2|sprite:145|page:campaign|border], niezależnie od tego, czy czeka na budowę sprzętu.";
 "Rome.Override.tvOS.Build_Siege_Equipment_4_Text_01_Text1" = "Jeśli nie trzeba żadnego sprzętu oblężeń do ataku, dotknij przycisk Ustalenie zamachu[1|sprite:144|page:campaign|border] Inaczej trzeba poczekać na obelgację.\n\nWycofać się z osady, klikając przycisk Usuń[2|sprite:145|page:campaign|border], niezależnie od tego, czy czeka na budowę sprzętu.";
-"Rome.Override.Campus_Lombardi" = "Campus Lombardi";
-"Rome.Override.Campus_Marcomanni" = "Campus Marcomanni";
-"Rome.Override.Campus_Roxolani" = "Campus Roxolani";
+"Rome.Override.Campus_Lombardi" = "Obóz Longobardów";
+"Rome.Override.Campus_Marcomanni" = "Obóz Markomanów";
+"Rome.Override.Campus_Roxolani" = "Obóz Roksolanów";
 "Rome.Override.LNX.Cancel_Order_Button_Text_01_Text1" = "Używasz przycisku „Zatrzymaj”. Szybko anulujesz nim rozkazy wybranych oddziałów i zatrzymasz je w miejscu.";
 "Rome.Override.OSX.Cancel_Order_Button_Text_01_Text1" = "Używasz przycisku „Zatrzymaj”. Szybko anulujesz nim rozkazy wybranych oddziałów i zatrzymasz je w miejscu.";
 "Rome.Override.LNX.Cancel_Order_Button_Text_01_Title" = "Zatrzymaj";
@@ -25037,7 +25037,7 @@
 "Rome.Override.tvOS.Using_Elephants_Alternate_Attack_Text_01_Text1" = "Twoje słonia mają łuczniczki zamontowane na plecach. Jeśli chcesz strzelać do wroga zanim je skaczesz, dotknij przycisk Przełącz broń[1|sprite:134|page:battle|border] aby przełączyć się na atak zastępczy jednostki.";
 "Rome.Override.LNX.Using_Pila_Text_01_Text1" = "Oddziały uzbrojone w pila rzucają ciężkimi oszczepami tuż przed szarżą. Po włączeniu swobodnego ostrzału mogą obrzucać oszczepami wszystkich wrogów w zasięgu. Pamiętaj, że mają ograniczony zapas.";
 "Rome.Override.OSX.Using_Pila_Text_01_Text1" = "Oddziały uzbrojone w pila rzucają ciężkimi oszczepami tuż przed szarżą. Po włączeniu swobodnego ostrzału mogą obrzucać oszczepami wszystkich wrogów w zasięgu. Pamiętaj, że mają ograniczony zapas.";
-"Rome.Override.Vicus_Alemanni" = "Vicus Alemanni";
+"Rome.Override.Vicus_Alemanni" = "Osada Alemanów";
 "Rome.Override.AND.Wedge_Formation_Change_Loose_Warning_Text_01_Text1" = "Twoja kawaleria jest pod atakiem oddziału rakietowego wroga! Obecnie używasz bliskiej formacji, która czyni twoich ludzi siedzącym celem, kiedy pod ogień. Zmiana na luźne formowanie, które jest trudniejsze do celu, kliknięcie na przycisk Formacji Przełączenie[1|sprite:6|page:battle|border] na dole ekranu. Kliknij przycisk „Pokaż jak”[2|sprite:222|page:shared|border] by zobaczyć, jak zmienić formację.";
 "Rome.Override.iOS.Wedge_Formation_Change_Loose_Warning_Text_01_Text1" = "Twoja kawaleria jest pod atakiem oddziału rakietowego wroga! Obecnie używasz bliskiej formacji, która czyni twoich ludzi siedzącym celem, kiedy pod ogień. Zmiana na luźne formowanie, które jest trudniejsze do celu, kliknięcie na przycisk Formacji Przełączenie[1|sprite:6|page:battle|border] na dole ekranu. Kliknij przycisk „Pokaż jak”[2|sprite:222|page:shared|border] by zobaczyć, jak zmienić formację.";
 "Rome.Override.SWI.Wedge_Formation_Change_Loose_Warning_Text_01_Text1" = "Twoja kawaleria jest pod atakiem oddziału rakietowego wroga! Obecnie używasz bliskiej formacji, która czyni twoich ludzi siedzącym celem, kiedy pod ogień. Zmiana na luźne formowanie, które jest trudniejsze do celu, kliknięcie na przycisk Formacji Przełączenie[1|sprite:6|page:battle|border] na dole ekranu. Kliknij przycisk „Pokaż jak”[2|sprite:222|page:shared|border] by zobaczyć, jak zmienić formację.";
