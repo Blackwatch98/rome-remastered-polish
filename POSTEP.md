@@ -338,12 +338,15 @@ Szczegółowy wykaz pozostałych grup i źródeł znajduje się w sekcji [Stan p
 | Budynki gospodarki i transportu | 233 wpisy | Sprawdzono w grze | Gospodarstwa, targi i fora, szlaki karawanowe, porty, drogi oraz kopalnie. Uwzględniono m.in. majątki feudalne, siedzibę gildii kupieckiej i Drogę królewską Sasanidów. Komplet zweryfikowano w paczce. |
 | Budynki wojskowe i umocnienia | 268 wpisów | Sprawdzono w grze | Mury, koszary, stajnie, strzelnice, warsztaty oblężnicze i kuźnie. Uwzględniono m.in. Salę stu wojowników, stajnie wielkiego króla i kuźnię mieczy. Komplet zweryfikowano w paczce. |
 | Pozostałe budynki cywilne i rozbudowa osad | 137 wpisów | Sprawdzono w grze | Kanalizacja, łaźnie, akwedukty, szkoły, amfiteatry, karczmy, budynki porządkowe oraz etykiety kategorii, naprawy, rozbiórki i rozbudowy osad. |
+| Tytuły wydarzeń kampanii | 163 klucze | Sprawdzono w grze | `event_titles.txt`, w tym nadejście Hunów, sukcesja cesarska i spory między frakcjami. |
+| Treść wydarzeń kampanii | 137 kluczy | Sprawdzono w grze | `event_strings.txt`, w tym warianty kulturowe komunikatów o cesarstwie, frakcjach, hordach i religii. Uwzględniono także odpowiadające im nadpisania Remastered. |
+| Wydarzenia historyczne | 104 klucze | Sprawdzono w grze | 52 pary tytułów i opisów z `historic_events.txt`. |
 
 Klasyczna tabela `export_buildings.txt` dodatku obejmuje 1057 kluczy przeznaczonych dla gracza, występujących w 1245 miejscach. Cały ten zakres zweryfikowano w paczce, a każdą partię sprawdzono w grze. Zachowano pozostałe 1144 wystąpienia techniczne.
 
 Paczka `Rome-BI-PL` nakłada te tłumaczenia na pełne tabele dodatku i dołącza 102 kwestie klasycznej dyplomacji Hunów i nomadów. Skrypt wykorzystuje też istniejące tłumaczenia jednostek i buntowników, jeśli klucz i tekst źródłowy są zgodne z podstawką. Zawartość paczki sprawdzono na plikach Steam.
 
-Kwestie zapisano w `en.strings`. Przygotowano tłumaczenia raportów Hunów i nomadów (257 wpisów) oraz wydarzeń o cesarstwie, frakcjach i hordach (101 wpisów). Są odłożone do opracowania Barbarian Invasion. W dodatku klucz `hun_hording` jest współdzielony przez tytuł i opis nadejścia Hunów. Pozostałe grupy dla tego dodatku podano w [kolejce dla Barbarian Invasion i Alexander](#kolejka-dla-barbarian-invasion-i-alexander).
+Tytuł i opis nadejścia Hunów mają klucz `hun_hording` w osobnych tabelach. Do przeglądu pozostają m.in. pozostałe raporty Hunów i nomadów. Dalsze grupy dla tego dodatku podano w [kolejce dla Barbarian Invasion i Alexander](#kolejka-dla-barbarian-invasion-i-alexander).
 
 ## Stan prac i dalsza kolejka
 
