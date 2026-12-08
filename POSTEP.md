@@ -342,6 +342,7 @@ Szczegółowy wykaz pozostałych grup i źródeł znajduje się w sekcji [Stan p
 | Tytuły wydarzeń kampanii | 163 klucze | Sprawdzono w grze | `event_titles.txt`, w tym nadejście Hunów, sukcesja cesarska i spory między frakcjami. |
 | Treść wydarzeń kampanii | 137 kluczy | Sprawdzono w grze | `event_strings.txt`, w tym warianty kulturowe komunikatów o cesarstwie, frakcjach, hordach i religii. Uwzględniono także odpowiadające im nadpisania Remastered. |
 | Wydarzenia historyczne | 104 klucze | Sprawdzono w grze | 52 pary tytułów i opisów z `historic_events.txt`. |
+| Cechy religijne postaci | 171 kluczy | Sprawdzono w grze | Nazwy, opisy i efekty 57 poziomów z `export_vnvs.txt`. Obejmują wyznanie, pobożność, nawracanie, utratę wiary i prześladowania w chrześcijaństwie, pogaństwie i zaratusztrianizmie oraz cztery spory doktrynalne. |
 
 Klasyczna tabela `export_buildings.txt` dodatku obejmuje 1057 kluczy przeznaczonych dla gracza, występujących w 1245 miejscach. Cały ten zakres zweryfikowano w paczce, a każdą partię sprawdzono w grze. Zachowano pozostałe 1144 wystąpienia techniczne.
 
@@ -488,7 +489,7 @@ Dodatki mają własne katalogi `Data/bi/data/text` i `Data/alexander/data/text`.
 **Barbarian Invasion**
 
 - Kampania i mapa. Zakres opracowanych opisów kampanii, nazw mapy i ludów podano w sekcji [Barbarian Invasion](#barbarian-invasion). Pozostaje porównać teksty klasyczne z opracowanymi wariantami `Rome.BI_Override` dotyczącymi m.in. hord, lojalności i niepokojów religijnych.
-- Jednostki, budynki i postacie. Przejrzeć 571 nowych lub zmienionych wpisów jednostek, 1701 budynków, 546 imion, 440 wpisów cech i 323 świty. W tabeli budynków występują wpisy techniczne.
+- Jednostki, budynki i postacie. Opracowany zakres jednostek, budynków i cech religijnych podano w sekcji [Barbarian Invasion](#barbarian-invasion). Do przeglądu pozostają imiona, dalsze cechy postaci oraz świta.
 - Doradcy, wydarzenia i interfejs. Przejrzeć 735 nowych lub zmienionych wpisów doradców, teksty o frakcjach BI we wspólnych tabelach wydarzeń i wyników oraz różnice w menu i kampanii. Sprawdzić działanie 104 opracowanych kwestii dyplomatycznych w paczce uruchamianej jako BI.
 - Bitwy i multimedia. Przejrzeć `battle_descriptions.txt` (6 wpisów, w tym Badon Hill i Châlons), `historic_battles_subtitles.txt` (31) oraz użycie wspólnych napisów, cytatów, pomocy i listy twórców.
 
