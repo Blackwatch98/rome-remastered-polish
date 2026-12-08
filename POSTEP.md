@@ -337,6 +337,9 @@ Szczegółowy wykaz pozostałych grup i źródeł znajduje się w sekcji [Stan p
 | Budowle religijne — pozostałe kulty pogańskie | 201 wpisów | Sprawdzono w grze | Nazwy oraz krótkie i pełne opisy 11 linii świątyń, w tym miejsc kultu Donara, Jarowita, Frigg, Papaja, Morrigan i Wodana. Komplet zweryfikowano w paczce. |
 | Budynki gospodarki i transportu | 233 wpisy | Sprawdzono w grze | Gospodarstwa, targi i fora, szlaki karawanowe, porty, drogi oraz kopalnie. Uwzględniono m.in. majątki feudalne, siedzibę gildii kupieckiej i Drogę królewską Sasanidów. Komplet zweryfikowano w paczce. |
 | Budynki wojskowe i umocnienia | 268 wpisów | Sprawdzono w grze | Mury, koszary, stajnie, strzelnice, warsztaty oblężnicze i kuźnie. Uwzględniono m.in. Salę stu wojowników, stajnie wielkiego króla i kuźnię mieczy. Komplet zweryfikowano w paczce. |
+| Pozostałe budynki cywilne i rozbudowa osad | 137 wpisów | Sprawdzono w grze | Kanalizacja, łaźnie, akwedukty, szkoły, amfiteatry, karczmy, budynki porządkowe oraz etykiety kategorii, naprawy, rozbiórki i rozbudowy osad. |
+
+Klasyczna tabela `export_buildings.txt` dodatku obejmuje 1057 kluczy przeznaczonych dla gracza, występujących w 1245 miejscach. Cały ten zakres zweryfikowano w paczce, a każdą partię sprawdzono w grze. Zachowano pozostałe 1144 wystąpienia techniczne.
 
 Paczka `Rome-BI-PL` nakłada te tłumaczenia na pełne tabele dodatku i dołącza 102 kwestie klasycznej dyplomacji Hunów i nomadów. Skrypt wykorzystuje też istniejące tłumaczenia jednostek i buntowników, jeśli klucz i tekst źródłowy są zgodne z podstawką. Zawartość paczki sprawdzono na plikach Steam.
 
