@@ -323,6 +323,9 @@ Szczegółowy wykaz pozostałych grup i źródeł znajduje się w sekcji [Stan p
 | Dyplomacja nomadów | 51/51 (100%) | 51/51 (100%) | Klucze `DRT_NOMAD_*` z `diplomacy.txt` |
 | Kwestie dyplomatyczne w Remastered | 2/2 (100%) | 2/2 (100%) | Po jednej zidentyfikowanej dodatkowej kwestii Feral dla Hunów i nomadów. |
 | Ekran kampanii i opisy frakcji | 35/35 kluczy | Sprawdzono | `campaign_descriptions.txt` zawiera 37 wystąpień kluczy. Dwa różne opisy Wandalów mają osobne tłumaczenia. |
+| Wybór frakcji i opisy składów armii | 23 nazwy i 23 krótkie opisy | Sprawdzono w grze | `expanded_bi.txt` zawiera komplet wpisów używanych przez frakcje dodatku. Uzgodniono nazwy buntowników obu cesarstw z tekstami Remastered. |
+| Opisy grywalnych frakcji w kampanii Remastered | 8 opisów przejrzanych | Sprawdzono w grze | Ujednolicono terminologię i nagłówki trudności. Klasyczna tabela uwzględnia grywalność pięciu frakcji, które Remastered udostępnia w kampanii. |
+| Nazwy ludów i buntowników | 65/65 kluczy | Sprawdzono w grze | Osobna tabela dodatku obejmuje ludy lokalne, bandytów i piratów. Zachowano oryginalną nazwę Beronicensis. |
 | Nazwy na mapie | 62 przejrzane wpisy | Sprawdzono opracowany zakres | Polskie odpowiedniki m.in. Konstantynopola, Italii, Kapadocji i Afryki. Pozostałe nazwy klasyczne są w przeglądzie. |
 | Samouczek i bitwy historyczne | 6 tytułów i opisów oraz 29 kwestii napisów | Sprawdzono | Samouczek bitwy, bitwa pod Badon i bitwa na Polach Katalaunijskich. |
 | Nazwy jednostek i okrętów | 210/210 | Sprawdzono | Pełny zestaw nazw z `export_units.txt`. Zachowano 14 oryginalnych nazw i określeń, w tym łacińskie nazwy jednostek takie jak Limitanei, Comitatenses i Scholae Palatinae. |
