@@ -344,6 +344,7 @@ Szczegółowy wykaz pozostałych grup i źródeł znajduje się w sekcji [Stan p
 | Wydarzenia historyczne | 104 klucze | Sprawdzono w grze | 52 pary tytułów i opisów z `historic_events.txt`. |
 | Cechy religijne postaci | 171 kluczy | Sprawdzono w grze | Nazwy, opisy i efekty 57 poziomów z `export_vnvs.txt`. Obejmują wyznanie, pobożność, nawracanie, utratę wiary i prześladowania w chrześcijaństwie, pogaństwie i zaratusztrianizmie oraz cztery spory doktrynalne. |
 | Lojalność, sukcesja i cechy wodzów | 103 klucze cech i 2 wpisy porady | Sprawdzono w grze | Uwzględniono efekty lojalności i wpływów właściwe dla BI, tytuły augusta i cezara, cechy wodzów oraz postrach budzony przez huńskich dowódców. Zaktualizowano też opis huńskiej cechy i 14 wariantów porady o lojalności w nadpisaniach Remastered. |
+| Świta i przedmioty — religia, lojalność i dowodzenie | 162 klucze | Sprawdzono w grze | Nazwy, opisy i efekty 54 pozycji z `export_ancillaries.txt`, w tym duchownych, relikwii, zbiegów, doradców wojskowych i przyjaciół cesarza. Nazwy Myrddyn i Excalibur zachowano w oryginale. |
 
 Klasyczna tabela `export_buildings.txt` dodatku obejmuje 1057 kluczy przeznaczonych dla gracza, występujących w 1245 miejscach. Cały ten zakres zweryfikowano w paczce, a każdą partię sprawdzono w grze. Zachowano pozostałe 1144 wystąpienia techniczne.
 
@@ -490,7 +491,7 @@ Dodatki mają własne katalogi `Data/bi/data/text` i `Data/alexander/data/text`.
 **Barbarian Invasion**
 
 - Kampania i mapa. Zakres opracowanych opisów kampanii, nazw mapy i ludów podano w sekcji [Barbarian Invasion](#barbarian-invasion). Pozostaje porównać teksty klasyczne z opracowanymi wariantami `Rome.BI_Override` dotyczącymi m.in. hord, lojalności i niepokojów religijnych.
-- Jednostki, budynki i postacie. Opracowany zakres jednostek, budynków i cech religijnych podano w sekcji [Barbarian Invasion](#barbarian-invasion). Do przeglądu pozostają imiona, dalsze cechy postaci oraz świta.
+- Jednostki, budynki i postacie. Opracowany zakres jednostek, budynków, cech i świty podano w sekcji [Barbarian Invasion](#barbarian-invasion). Do przeglądu pozostają imiona oraz dalsze cechy i pozycje świty.
 - Doradcy, wydarzenia i interfejs. Przejrzeć 735 nowych lub zmienionych wpisów doradców, teksty o frakcjach BI we wspólnych tabelach wydarzeń i wyników oraz różnice w menu i kampanii. Sprawdzić działanie 104 opracowanych kwestii dyplomatycznych w paczce uruchamianej jako BI.
 - Bitwy i multimedia. Przejrzeć `battle_descriptions.txt` (6 wpisów, w tym Badon Hill i Châlons), `historic_battles_subtitles.txt` (31) oraz użycie wspólnych napisów, cytatów, pomocy i listy twórców.
 
