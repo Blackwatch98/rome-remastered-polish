@@ -109,7 +109,14 @@ function buildBi(source) {
   for (const [file, table] of tables) {
     fs.writeFileSync(path.join(textDir, file), "\ufeff" + table, "utf16le");
   }
-  fs.copyFileSync(overridesPath, path.join(overridesDir, "en.strings"));
+  const buildings = patchesByTable.get("export_buildings.txt");
+  const biOverrides = overrides.replace(/^("Rome\.(?:BI_)?Override\.([^"\r\n]+)" = ").*(";)$/gm,
+    (line, prefix, key, suffix) => {
+      const value = buildings?.get(key);
+      if (typeof value !== "string") return line;
+      return prefix + value.replaceAll('"', '\\"').replace(/\r?\n/g, "\\n") + suffix;
+    });
+  fs.writeFileSync(path.join(overridesDir, "en.strings"), biOverrides);
   fs.copyFileSync(path.join(patchDir, "modinfo.json"), path.join(output, "modinfo.json"));
   return output;
 }

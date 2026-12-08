@@ -332,6 +332,8 @@ Szczegółowy wykaz pozostałych grup i źródeł znajduje się w sekcji [Stan p
 | Opisy jednostek — pierwsza partia | 70 krótkich i 23 pełne opisy | Sprawdzono opracowany zakres | Głównie Hunowie, Sarmaci i sąsiednie ludy. Uwzględniono m.in. warunki rozwiązania oddziałów hordy po zasiedleniu. |
 | Krótkie opisy jednostek — uzupełnienie | 210/210 łącznie | 118 nowych opisów sprawdzono w grze | Do 70 opisów z pierwszej partii i 22 przejętych z podstawki dołączono 118 brakujących opisów z `export_units.txt`. Pełny zestaw krótkich opisów zweryfikowano w paczce. |
 | Pełne opisy jednostek — uzupełnienie | 198/198 łącznie | 198/198 (100%) | Uzupełniono 175 brakujących pełnych opisów jednostek i okrętów. Komplet sprawdzono w paczce oraz w grze. 12 wpisów technicznych nie zawiera opisu dla gracza. |
+| Siedziby zarządców | 87 wpisów | Sprawdzono w grze | Nazwy i opisy wszystkich pięciu poziomów administracji osad, w tym warianty rzymskie, wschodnie, barbarzyńskie, huńskie, koczownicze i berberyjskie. |
+| Budowle religijne — pierwsza partia | 131 wpisów | Sprawdzono w grze | Kapliczki, kaplice, kościoły, katedry, bazyliki, pustelnie, klasztory, opactwa, świątynie zaratusztriańskie i Mitry oraz miejsca kultu Sol Invictus, Mogonsa i Swaroga. |
 
 Paczka `Rome-BI-PL` nakłada te tłumaczenia na pełne tabele dodatku i dołącza 102 kwestie klasycznej dyplomacji Hunów i nomadów. Skrypt wykorzystuje też istniejące tłumaczenia jednostek i buntowników, jeśli klucz i tekst źródłowy są zgodne z podstawką. Zawartość paczki sprawdzono na plikach Steam.
 
