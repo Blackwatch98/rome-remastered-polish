@@ -335,6 +335,7 @@ Szczegółowy wykaz pozostałych grup i źródeł znajduje się w sekcji [Stan p
 | Siedziby zarządców | 87 wpisów | Sprawdzono w grze | Nazwy i opisy wszystkich pięciu poziomów administracji osad, w tym warianty rzymskie, wschodnie, barbarzyńskie, huńskie, koczownicze i berberyjskie. |
 | Budowle religijne — pierwsza partia | 131 wpisów | Sprawdzono w grze | Kapliczki, kaplice, kościoły, katedry, bazyliki, pustelnie, klasztory, opactwa, świątynie zaratusztriańskie i Mitry oraz miejsca kultu Sol Invictus, Mogonsa i Swaroga. |
 | Budowle religijne — pozostałe kulty pogańskie | 201 wpisów | Sprawdzono w grze | Nazwy oraz krótkie i pełne opisy 11 linii świątyń, w tym miejsc kultu Donara, Jarowita, Frigg, Papaja, Morrigan i Wodana. Komplet zweryfikowano w paczce. |
+| Budynki gospodarki i transportu | 233 wpisy | Sprawdzono w grze | Gospodarstwa, targi i fora, szlaki karawanowe, porty, drogi oraz kopalnie. Uwzględniono m.in. majątki feudalne, siedzibę gildii kupieckiej i Drogę królewską Sasanidów. Komplet zweryfikowano w paczce. |
 
 Paczka `Rome-BI-PL` nakłada te tłumaczenia na pełne tabele dodatku i dołącza 102 kwestie klasycznej dyplomacji Hunów i nomadów. Skrypt wykorzystuje też istniejące tłumaczenia jednostek i buntowników, jeśli klucz i tekst źródłowy są zgodne z podstawką. Zawartość paczki sprawdzono na plikach Steam.
 
