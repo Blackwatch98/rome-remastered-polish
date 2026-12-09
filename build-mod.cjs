@@ -50,6 +50,50 @@ function entriesByKey(contents) {
   return entries;
 }
 
+function formatTokens(value) {
+  return (value.match(/\\[nr]|%(?:\d+\$)?[\d.]*[a-z@%]|#?\{[^{}]+\}|<[^<>]+>|\[[^\]\r\n]*\|[^\]\r\n]*\]/gi) ?? [])
+    .sort().join("\0");
+}
+
+function buildSharedBiTables(source, originalDir, overrides) {
+  const polish = new Map();
+  for (const [, namespace, key, value] of overrides.matchAll(
+    /^"Rome\.(InGame|Override)\.([^"\r\n]+)" = "((?:\\.|[^"\\\r\n])*)";$/gm,
+  )) {
+    if (namespace === "Override" || !polish.has(key)) polish.set(key, value.replaceAll('\\"', '"'));
+  }
+
+  const common = ["battle", "battle_ed", "shared", "tooltips", "strat", "expanded_bi", "export_advice",
+    "export_ancillaries", "export_vnvs", "menu_english", "menu_english_stm"];
+  const fallback = ["battle_event_subtitles", "prebattle_speeches_subtitles", "quotes", "factionintrosubtitles"];
+  const tables = new Map();
+  for (const name of [...common, ...fallback]) {
+    const file = name + ".txt";
+    const biPath = path.join(originalDir, file);
+    const originalRome = readTable(path.join(source, "data", "text", file));
+    const originalBi = fallback.includes(name) && !fs.existsSync(biPath) ? originalRome : readTable(biPath);
+    const english = entriesByKey(originalRome);
+    tables.set(file, replaceEntries(originalBi, (key, value) => {
+      const base = english.get(key);
+      const original = value.replaceAll("\r\n", "\n").trim();
+      const translation = polish.get(key);
+      if (base?.size !== 1 || !base.has(original) || !original || translation === undefined) return;
+      if (formatTokens(original) !== formatTokens(translation)) return;
+      return translation;
+    }));
+  }
+  return tables;
+}
+
+function buildBiCredits(source, patchDir) {
+  const credits = new Map(Object.entries(JSON.parse(fs.readFileSync(path.join(patchDir, "credits.json"), "utf8"))));
+  return readTable(path.join(source, "bi", "data", "credits.txt")).replace(/^[^\S\r\n]*(\S[^\r\n]*?)[^\S\r\n]*$/gm,
+    (line, content) => {
+      const translation = credits.get(content);
+      return translation === undefined ? line : line.replace(content, () => translation);
+    });
+}
+
 function buildBi(source) {
   const originalDir = path.join(source, "bi", "data", "text");
   const patchDir = path.join(__dirname, "patches", "bi");
@@ -60,14 +104,15 @@ function buildBi(source) {
       ([, key, value]) => [key, value]),
   );
   const patchesByTable = new Map([["diplomacy.txt", translations]]);
-  const nonTableFiles = new Set(["modinfo.json", "string_overrides.json"]);
+  const nonTableFiles = new Set(["credits.json", "modinfo.json", "string_overrides.json"]);
   for (const file of fs.readdirSync(patchDir).filter(name => name.endsWith(".json") && !nonTableFiles.has(name))) {
     patchesByTable.set(file.replace(/\.json$/, ".txt"), new Map(Object.entries(
       JSON.parse(fs.readFileSync(path.join(patchDir, file), "utf8")),
     )));
   }
 
-  const tables = new Map();
+  const tables = buildSharedBiTables(source, originalDir, overrides);
+  tables.set("shortcut.txt", readTable(path.join(mod, "data", "text", "shortcut.txt")));
   for (const file of ["export_units.txt", "rebel_faction_descr.txt"]) {
     const originalRome = entriesByKey(readTable(path.join(source, "data", "text", file)));
     const polishRome = entriesByKey(readTable(path.join(mod, "data", "text", file)));
@@ -110,13 +155,14 @@ function buildBi(source) {
   for (const [file, table] of tables) {
     fs.writeFileSync(path.join(textDir, file), "\ufeff" + table, "utf16le");
   }
+  fs.writeFileSync(path.join(output, "data", "credits.txt"), "\ufeff" + buildBiCredits(source, patchDir), "utf16le");
   const buildings = patchesByTable.get("export_buildings.txt");
   const addonOverrides = new Map(Object.entries(
     JSON.parse(fs.readFileSync(path.join(patchDir, "string_overrides.json"), "utf8")),
   ));
-  const biOverrides = overrides.replace(/^("(Rome\.(?:BI_)?Override\.([^"\r\n]+))" = ").*(";)$/gm,
-    (line, prefix, fullKey, key, suffix) => {
-      const value = addonOverrides.get(fullKey) ?? buildings?.get(key);
+  const biOverrides = overrides.replace(/^("(Rome\.(InGame|(?:BI_)?Override)\.([^"\r\n]+))" = ").*(";)$/gm,
+    (line, prefix, fullKey, namespace, key, suffix) => {
+      const value = addonOverrides.get(fullKey) ?? (namespace === "InGame" ? undefined : buildings?.get(key));
       if (typeof value !== "string") return line;
       addonOverrides.delete(fullKey);
       return prefix + value.replaceAll('"', '\\"').replace(/\r?\n/g, "\\n") + suffix;
