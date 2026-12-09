@@ -1,0 +1,25 @@
+{
+  "SMT_CAPABILITY_TRADE_LEVEL_BONUS": [
+    "Modyfikator poziomu handlu",
+    "Wzrost handlu"
+  ],
+  "SMT_BELIEFS": "Siła nawracania poszczególnych religii",
+  "SMT_CURRENT_COMMITMENT": "Obecna siła wyznania:",
+  "SMT_PREDICTED_COMMITMENT": "Przewidywana siła wyznania:",
+  "SMT_ABANDON_SETTLEMENT": "Opuść tę osadę i przemień się w hordę",
+  "SMT_CANNOT_ABANDON_SETTLEMENT_UNDER_SIEGE": "Nie możesz opuścić osady podczas oblężenia",
+  "SMT_CANNOT_ABANDON_SETTLEMENT_NOT_LAST_SETTLEMENT": "Możesz opuścić osadę tylko wtedy, gdy jest twoją ostatnią",
+  "SMT_CANNOT_ABANDON_SETTLEMENT_ALREADY_ABANDONED": "Twój lud jest zmęczony ciągłą wędrówką i chce przez jakiś czas pozostać na miejscu",
+  "SMT_CANNOT_ABANDON_SETTLEMENT_HORDE_UNITS": "Nie możesz opuścić osady, ponieważ nie ma możliwości zebrania wojsk hordy",
+  "SMT_CURRENT_CONVERSTION_STRENGTH": "Obecna siła nawracania: %d",
+  "SMT_BELIEF_BREAKDOWN": "Udział poszczególnych wyznań",
+  "SMT_FACTION_BUTTON_TOOLTIP": "Otwórz podsumowanie frakcji\\nKliknij prawym przyciskiem myszy, by odnaleźć stolicę frakcji",
+  "SMT_RITES_OF_BACCHUS_BANNED_TITLE": [
+    "Zakaz obrzędów ku czci Bachusa",
+    "Sobór chalcedoński"
+  ],
+  "SMT_RITES_OF_BACCHUS_BANNED_BODY": [
+    "Senat Rzymu uznał, że pijackie orgie bachanaliów zaszły za daleko. Rozpusta i rozwiązłość oburzyły patrycjuszy i skłoniły ich do działania. Od tej pory za odprawianie obrzędów ku czci Bachusa grozi wygnanie i utrata obywatelstwa rzymskiego.",
+    "Sobór powszechny zebrał się w Chalcedonie, by uściślić naukę Kościoła o osobie i dziele Chrystusa. Po rozpatrzeniu wszystkich argumentów przyjęto, że był on „prawdziwym człowiekiem i prawdziwym Bogiem”. Sobór podniósł także rangę patriarchatu Konstantynopola, przekazując mu zwierzchnictwo nad Pontem, Azją i Tracją."
+  ]
+}

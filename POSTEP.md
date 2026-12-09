@@ -11,7 +11,7 @@
 
 Pokrycie liczy klucze, w tym warianty platformowe, nazwy własne i wpisy techniczne. Sekcje poniżej podają zakres testów poszczególnych grup. Grupy mogą się pokrywać, a liczniki instrukcji dotyczą stron HTML.
 
-Pliki źródłowe moda zawierają łącznie **27 593 kluczy**, liczonych osobno w obrębie każdego pliku. To 26 363 w `en.strings`, 190 w `shortcut.txt`, 795 w `export_units.txt`, 146 w `rebel_faction_descr.txt` i 99 w poprawkach do tabel budynków i świty w `patches/text`. Ta liczba obejmuje także rozpoczęte obszary i uwzględnia sytuacje, w których ten sam napis ma klucze w kilku plikach lub wariantach platformowych.
+Wspólne pliki źródłowe moda i poprawki podstawki zawierają łącznie **27 593 klucze**, liczone osobno w obrębie każdego pliku. To 26 363 w `en.strings`, 190 w `shortcut.txt`, 795 w `export_units.txt`, 146 w `rebel_faction_descr.txt` i 99 w poprawkach do tabel budynków i świty w `patches/text`. Osobne poprawki w `patches/bi` opisano w [sekcji Barbarian Invasion](#barbarian-invasion).
 
 ## Rome (gra podstawowa)
 
@@ -317,13 +317,58 @@ Szczegółowy wykaz pozostałych grup i źródeł znajduje się w sekcji [Stan p
 
 ## Barbarian Invasion
 
+Spolszczenie dodatku jest gotowe w osobnej paczce `Rome-BI-PL` i zostało sprawdzone w grze na Steam na Windowsie. [Budowanie paczki](README.md#budowanie-paczki-barbarian-invasion) i [aktualizacja moda](README.md#instalacja-gotowej-paczki).
+
 | Obszar | Opracowane | Sprawdzone w grze | Zakres |
 | --- | ---: | ---: | --- |
 | Dyplomacja Hunów | 51/51 (100%) | 51/51 (100%) | Klucze `DRT_HUN_*` z `diplomacy.txt` |
 | Dyplomacja nomadów | 51/51 (100%) | 51/51 (100%) | Klucze `DRT_NOMAD_*` z `diplomacy.txt` |
 | Kwestie dyplomatyczne w Remastered | 2/2 (100%) | 2/2 (100%) | Po jednej zidentyfikowanej dodatkowej kwestii Feral dla Hunów i nomadów. |
+| Ekran kampanii i opisy frakcji | 35/35 kluczy | Sprawdzono | `campaign_descriptions.txt` zawiera 37 wystąpień kluczy. Dwa różne opisy Wandalów mają osobne tłumaczenia. |
+| Wybór frakcji i opisy składów armii | 23 nazwy i 23 krótkie opisy | Sprawdzono w grze | `expanded_bi.txt` zawiera komplet wpisów używanych przez frakcje dodatku. Uzgodniono nazwy buntowników obu cesarstw z tekstami Remastered. |
+| Opisy grywalnych frakcji w kampanii Remastered | 8 opisów przejrzanych | Sprawdzono w grze | Ujednolicono terminologię i nagłówki trudności. Klasyczna tabela uwzględnia grywalność pięciu frakcji, które Remastered udostępnia w kampanii. |
+| Nazwy ludów i buntowników | 65/65 kluczy | Sprawdzono w grze | Osobna tabela dodatku obejmuje ludy lokalne, bandytów i piratów. Zachowano oryginalną nazwę Beronicensis. |
+| Nazwy na mapie — pierwsza partia | 62 wpisy | Sprawdzono opracowany zakres | Polskie odpowiedniki m.in. Konstantynopola, Italii, Kapadocji i Afryki. |
+| Nazwy na mapie — uzupełnienie | 49 wpisów | Sprawdzono w grze | Nazwy ziem plemiennych, obozów i osad, w tym Galia Belgijska, Dacja, Mediolan i Nowa Kartagina. Cztery nazwy ujednolicono również w nadpisaniach Remastered. Klasyczna tabela ma 189 kluczy. Dla 111 zapisano wartości w poprawce, a 78 zachowano w formie źródłowej. |
+| Samouczek i bitwy historyczne | 6 tytułów i opisów oraz 29 kwestii napisów | Sprawdzono | Samouczek bitwy, bitwa pod Badon i bitwa na Polach Katalaunijskich. Dwa znaczniki otwierające pliki napisów są oznaczone jako nieużywane i zachowane w formie źródłowej. |
+| Nazwy jednostek i okrętów | 210/210 | Sprawdzono | Pełny zestaw nazw z `export_units.txt`. Zachowano 14 oryginalnych nazw i określeń, w tym łacińskie nazwy jednostek takie jak Limitanei, Comitatenses i Scholae Palatinae. |
+| Opisy jednostek — pierwsza partia | 70 krótkich i 23 pełne opisy | Sprawdzono opracowany zakres | Głównie Hunowie, Sarmaci i sąsiednie ludy. Uwzględniono m.in. warunki rozwiązania oddziałów hordy po zasiedleniu. |
+| Krótkie opisy jednostek — uzupełnienie | 210/210 łącznie | 118 nowych opisów sprawdzono w grze | Do 70 opisów z pierwszej partii i 22 przejętych z podstawki dołączono 118 brakujących opisów z `export_units.txt`. Pełny zestaw krótkich opisów zweryfikowano w paczce. |
+| Pełne opisy jednostek — uzupełnienie | 198/198 łącznie | 198/198 (100%) | Uzupełniono 175 brakujących pełnych opisów jednostek i okrętów. Komplet sprawdzono w paczce oraz w grze. 12 wpisów technicznych nie zawiera opisu dla gracza. |
+| Siedziby zarządców | 87 wpisów | Sprawdzono w grze | Nazwy i opisy wszystkich pięciu poziomów administracji osad, w tym warianty rzymskie, wschodnie, barbarzyńskie, huńskie, koczownicze i berberyjskie. |
+| Budowle religijne — pierwsza partia | 131 wpisów | Sprawdzono w grze | Kapliczki, kaplice, kościoły, katedry, bazyliki, pustelnie, klasztory, opactwa, świątynie zaratusztriańskie i Mitry oraz miejsca kultu Sol Invictus, Mogonsa i Swaroga. |
+| Budowle religijne — pozostałe kulty pogańskie | 201 wpisów | Sprawdzono w grze | Nazwy oraz krótkie i pełne opisy 11 linii świątyń, w tym miejsc kultu Donara, Jarowita, Frigg, Papaja, Morrigan i Wodana. Komplet zweryfikowano w paczce. |
+| Budynki gospodarki i transportu | 233 wpisy | Sprawdzono w grze | Gospodarstwa, targi i fora, szlaki karawanowe, porty, drogi oraz kopalnie. Uwzględniono m.in. majątki feudalne, siedzibę gildii kupieckiej i Drogę królewską Sasanidów. Komplet zweryfikowano w paczce. |
+| Budynki wojskowe i umocnienia | 268 wpisów | Sprawdzono w grze | Mury, koszary, stajnie, strzelnice, warsztaty oblężnicze i kuźnie. Uwzględniono m.in. Salę stu wojowników, stajnie wielkiego króla i kuźnię mieczy. Komplet zweryfikowano w paczce. |
+| Pozostałe budynki cywilne i rozbudowa osad | 137 wpisów | Sprawdzono w grze | Kanalizacja, łaźnie, akwedukty, szkoły, amfiteatry, karczmy, budynki porządkowe oraz etykiety kategorii, naprawy, rozbiórki i rozbudowy osad. |
+| Tytuły wydarzeń kampanii | 163 klucze | Sprawdzono w grze | `event_titles.txt`, w tym nadejście Hunów, sukcesja cesarska i spory między frakcjami. |
+| Treść wydarzeń kampanii | 137 kluczy | Sprawdzono w grze | `event_strings.txt`, w tym warianty kulturowe komunikatów o cesarstwie, frakcjach, hordach i religii. Uwzględniono także odpowiadające im nadpisania Remastered. |
+| Wydarzenia historyczne | 104 klucze | Sprawdzono w grze | 52 pary tytułów i opisów z `historic_events.txt`. |
+| Cechy religijne postaci | 171 kluczy | Sprawdzono w grze | Nazwy, opisy i efekty 57 poziomów z `export_vnvs.txt`. Obejmują wyznanie, pobożność, nawracanie, utratę wiary i prześladowania w chrześcijaństwie, pogaństwie i zaratusztrianizmie oraz cztery spory doktrynalne. |
+| Lojalność, sukcesja i cechy wodzów | 103 klucze cech i 2 wpisy porady | Sprawdzono w grze | Uwzględniono efekty lojalności i wpływów właściwe dla BI, tytuły augusta i cezara, cechy wodzów oraz postrach budzony przez huńskich dowódców. Zaktualizowano też opis huńskiej cechy i 14 wariantów porady o lojalności w nadpisaniach Remastered. |
+| Świta i przedmioty — religia, lojalność i dowodzenie | 162 klucze | Sprawdzono w grze | Nazwy, opisy i efekty 54 pozycji z `export_ancillaries.txt`, w tym duchownych, relikwii, zbiegów, doradców wojskowych i przyjaciół cesarza. Nazwy Myrddyn i Excalibur zachowano w oryginale. |
+| Świta — urzędy i tytuły | 96 kluczy | Sprawdzono w grze | Uzupełniono 32 pozycje z `export_ancillaries.txt`, w tym urzędy obu cesarstw rzymskich i Sasanidów, tytuł Syna Chinglu oraz tytuły wodzów plemiennych. Zachowano oryginalne łacińskie i perskie nazwy urzędów. Wraz z dwoma wcześniej sprawdzonymi wariantami Przyjaciela cesarza opracowano wszystkie 34 pozycje urzędów i tytułów z konfiguracji dodatku. |
+| Świta — doradcy wojskowi, straż i dworzanie | 57 kluczy | Sprawdzono w grze | Nazwy, opisy i efekty 19 pozycji z `export_ancillaries.txt`, w tym pilota morskiego, weterana legionu, zbiegów z szeregów Sasanidów i Berberów oraz ochrony osobistej. Wspólne teksty przejęto z podstawki tam, gdzie pasowały do BI. |
+| Cechy — stosunek do Hunów, koczowników, Berberów i Maurów | 56 kluczy | Sprawdzono w grze | Nazwy, opisy i efekty 18 poziomów cech oraz dwa komunikaty o ich zdobyciu. W komunikatach ujednolicono nazwy ludów z opisami cech. Poprawiono także wariant opisu Remastered. |
+| Porady — hordy, migracja i niepokoje religijne | 16 kluczy | Sprawdzono w grze | Osiem par tytułów i opisów z `export_advice.txt` oraz warianty porad Remastered, w tym instrukcje sterowania właściwe dla platformy. |
+| Świta — uzupełnienie różnic względem podstawki | 44 klucze | Sprawdzono w grze | Uzupełniono pozostałe zmienione i nowe klucze świty. Uwzględniono m.in. dworzan, gwardzistę pałacowego i efekty kwatermistrza. |
+| Cechy postaci — uzupełnienie różnic względem podstawki | 170 kluczy | Sprawdzono w grze | Uzupełniono m.in. cechy kibiców wyścigów, komunikaty o utracie umiejętności agentów i opisy efektów właściwe dla BI. Zachowano 18 kluczy sześciu ukrytych cech technicznych. |
+| Porady — uzupełnienie różnic względem podstawki | 717 kluczy | Sprawdzono w grze | Uzupełniono porady o budowie, rekrutacji, bitwach, zarządzaniu kampanią i religii. Porady o budowie i rekrutacji wykorzystują polskie nazwy z tabel budynków i jednostek. |
+| Raporty Hunów i koczowników — uzupełnienie | 242 klucze | Sprawdzono w grze | Pozostałe teksty powiadomień z `event_strings.txt` dla tych dwóch kultur. Zachowano warianty powtórzonych kluczy i 32 wpisy techniczne w oryginale. Uzgodniono siedem nadpisań Remastered. |
+| Menu wieloosobowe i etykieta handlu | 14 kluczy | Sprawdzono w grze | Różnice względem podstawki w `menu_english.txt`, `menu_english_stm.txt` i `strat.txt`. Zachowano osobne komunikaty GameSpy, GameRangera i wersji Steam. |
+| Raporty kampanii — komplet treści | 800 kluczy | Sprawdzono w grze | Uzupełniono pozostałe wpisy z `event_strings.txt`. Uwzględniono m.in. raporty o frakcjach, dyplomacji, agentach, osadach i klęskach oraz osobne warianty powtórzonych kluczy. |
+| Imiona postaci i przydomki | 546 kluczy nowych lub zmienionych | Sprawdzono w grze | Pełna tabela `names.txt` ma 1449 kluczy. Z 546 pozycji właściwych dla BI spolszczono 76, a 470 zachowano w formie źródłowej. Dla 260 wspólnych kluczy zastosowano istniejące polskie formy z podstawki. |
+| Wyniki kampanii i etykiety frakcji | Tytuły, opisy i komunikaty | Sprawdzono w grze | Poprawiono opisy zwycięstw i porażek w tabeli klasycznej i w nadpisaniach Remastered. Uzupełniono nazwy postaci, osad i komunikaty o starciach poszczególnych frakcji. |
+| Świta, pomoc i interfejs | Pozostałe wpisy oraz treści wspólne | Sprawdzono w grze | Uzupełniono nazwę i opis szkutnika, nazwę inżyniera oblężniczego, podpowiedzi hordy, ekran religii i klasyczne warianty porad. Dołączono polskie menu, podpowiedzi, interfejs bitew i kampanii oraz etykiety skrótów z `shortcut.txt`. Poprawiono etykietę dostępnych ulepszeń oddziałów. |
+| Napisy, cytaty i lista twórców | Teksty wspólne i lista twórców BI | Sprawdzono w grze | Dołączono napisy wprowadzeń, przemów i zdarzeń bitewnych oraz cytaty. Spolszczono nagłówki, stanowiska i podziękowania w napisach końcowych z zachowaniem nazwisk. |
 
-Kwestie zapisano w `en.strings`. Przygotowano tłumaczenia raportów Hunów i nomadów (257 wpisów) oraz wydarzeń o cesarstwie, frakcjach i hordach (101 wpisów). Są odłożone do opracowania Barbarian Invasion. W dodatku klucz `hun_hording` jest współdzielony przez tytuł i opis nadejścia Hunów. Pozostałe grupy dla tego dodatku podano w [kolejce dla Barbarian Invasion i Alexander](#kolejka-dla-barbarian-invasion-i-alexander).
+Klasyczna tabela `export_buildings.txt` dodatku obejmuje 1057 kluczy przeznaczonych dla gracza, występujących w 1245 miejscach. Cały ten zakres zweryfikowano w paczce, a każdą partię sprawdzono w grze. Zachowano pozostałe 1144 wystąpienia techniczne.
+
+W tabelach `export_ancillaries.txt`, `export_vnvs.txt` i `export_advice.txt` opracowano wszystkie klucze, które w BI są nowe lub mają inną treść niż w podstawce. To odpowiednio 327 kluczy świty, 440 cech i 735 porad, w tym klucze techniczne zachowane w oryginale. Paczka BI ma też własne nadpisania Remastered dla porad i efektów, które różnią się od podstawki.
+
+Paczka `Rome-BI-PL` zawiera 28 tabel tekstowych, listę twórców, nadpisania Remastered i metadane moda. Zweryfikowano kolejność i kompletność kluczy wszystkich tabel względem plików Steam oraz zawartość wszystkich 31 plików w ZIP-ie. Tabele obejmują m.in. 102 klasyczne kwestie dyplomacji Hunów i nomadów. Skrypt wykorzystuje też istniejące tłumaczenia wspólne, gdy klucz i tekst źródłowy są zgodne z podstawką.
+
+Tytuł i opis nadejścia Hunów mają klucz `hun_hording` w osobnych tabelach. W `event_strings.txt` opracowano wszystkie 1179 kluczy z treścią dla gracza oraz zachowano 119 kluczy technicznych. Wpisy techniczne występujące obok właściwej treści pod tym samym kluczem również zachowano.
 
 ## Stan prac i dalsza kolejka
 
@@ -339,7 +384,7 @@ Liczniki poniżej obejmują wskazane pliki lub rodziny kluczy. Opracowane wpisy 
 | --- | ---: | ---: | --- |
 | Klasyczne ustawienia grafiki | 104/104 (100%) | 104/104 (100%) | Przeliczono klucze rodzin bezpośrednio w plikach Steam. Uzupełniono 71 brakujących etykiet i komunikatów rodzin UI_VIDEO, ST_VIDEO, ST_GFX i ST_SCREEN. Potwierdzono w grze całą partię uzupełnień. |
 | Menu gry wieloosobowej i komunikaty sieciowe | 324/324 (100%) | 324/324 (100%) | 272 unikalne klucze z rodzin menu Steam i Feral oraz 57 dodatkowych okien i podpowiedzi. Pięć oznaczeń, m.in. MB i nazwy gier, zachowano poza licznikiem tłumaczeń. |
-| Interfejs kampanii i dyplomacji — klasyczne tabele | 2588/3277 z nadpisaniem (79,0%) | 2194 wpisy w dotychczasowym zestawieniu testów | `strat.txt`, `expanded.txt` i `expanded_bi.txt`. Mianownik obejmuje również warianty Barbarian Invasion. Nowsze testy uzupełnień interfejsu zapisano osobno w sekcji Feral, ponieważ część sprawdzanych ekranów i kluczy się pokrywa. |
+| Interfejs kampanii i dyplomacji — klasyczne tabele | 2588/3277 z nadpisaniem (79,0%) w audycie podstawki | 2194 wpisy w zestawieniu testów podstawki | `strat.txt`, `expanded.txt` i `expanded_bi.txt`. Mianownik obejmuje również warianty Barbarian Invasion. Wyniki testów osobnej paczki BI podano w sekcji dodatku. |
 | Etykiety i komunikaty kampanii z expanded.txt | 567/567 (100%) | 567/567 (100%) | 546 etykiet i komunikatów dla 21 frakcji oraz 21 epilogów. |
 | Dodatkowe warianty etykiet podstawki z expanded_bi.txt | 209/209 (100%) | 209/209 (100%) | 188 alternatywnych kluczy dla armii, flot, agentów i osad oraz 21 nazw kupców. |
 | Interfejs bitwy | 440/440 (100%) | 440/440 (100%) | Klucze z battle.txt i building_battle.txt. Przypisane testy obejmują rozstawianie, rozkazy, posiłki, odwrót, zakończenie bitwy, stany oddziałów i zdolności specjalne oraz wcześniejsze wpisy kart i typów jednostek. Opracowano wszystkie 292 wpisy z battle.txt i 148 nazw z building_battle.txt, w tym cztery zatwierdzone w oryginale. |
@@ -377,7 +422,7 @@ W 43 angielskich plikach z `data/text` jest **23 895 kluczy**, liczonych osobno 
 | Menu, ustawienia i wspólne okna | 1432 | 20 | `menu_english_stm.txt` i `shared.txt`. W liczniku ujęto także nazwy zatwierdzone w oryginale i warianty obsługiwane przez klucze Feral. |
 | Interfejs kampanii i dyplomacji | 3277 | 689 | `strat.txt`, `expanded.txt` i `expanded_bi.txt`. W `expanded.txt` pokryto 567/567 kluczy. Z 689 kluczy bez bezpośredniego pokrycia 664 pochodzą z `expanded_bi.txt`, a 25 ze `strat.txt`. Tabele obejmują także teksty dodatku i alternatywne warianty etykiet. |
 | Interfejs bitwy | 440 | 5 | `battle.txt` i `building_battle.txt`. Cztery nazwy obiektów zatwierdzono w oryginale. `siege_engineer` ma oddzielne tłumaczenia w poprawkach do tabel budynków i świty. |
-| Podpowiedzi sterowania i interfejsu | 241 | 3 | `cursor_action_tooltips.txt` i `tooltips.txt`. Trzy klucze bez bezpośredniego pokrycia dotyczą hord Barbarian Invasion. |
+| Podpowiedzi sterowania i interfejsu | 241 | 3 | `cursor_action_tooltips.txt` i `tooltips.txt`. Trzy klucze spoza pokrycia podstawki dotyczą hord i mają tłumaczenia w paczce Barbarian Invasion. |
 | Wydarzenia kampanii | 1575 | 460 | `event_strings.txt`, `event_titles.txt`, `historic_events.txt` i `major_events.txt`. Tabele są współdzielone przez podstawowe Rome i dodatki. Zakres ich użycia w dodatkach opisano w kolejce poniżej. |
 | Cechy postaci | 1944 | 0 | `export_vnvs.txt`. Cechy kupców mają osobny licznik Remastered. |
 | Świta i przedmioty | 756 | 0 | `export_ancillaries.txt`. Szkutnik i inżynier oblężniczy mają oddzielne poprawki w `patches/text`, które skrypt nanosi na pełne tabele. |
@@ -435,16 +480,12 @@ Poniższe liczby dotyczą angielskiego `en.lproj/Localizable_Game.strings` z ins
 
 </details>
 
-### Kolejka dla Barbarian Invasion i Alexander
+### Kolejka dla Alexander
 
-Poniżej podano rozmiar puli do przeglądu w osobnych angielskich tabelach dodatków. Liczymy klucze nowe lub zmienione względem podstawowego Rome. Część tekstów ma już polskie odpowiedniki w tabeli Feral. Instrukcja HTML i opracowana dyplomacja Barbarian Invasion mają osobne liczniki.
+Poniżej podano rozmiar puli do przeglądu w angielskich tabelach dodatku Alexander. Liczymy klucze nowe lub zmienione względem podstawowego Rome. Część tekstów ma już polskie odpowiedniki w tabeli Feral. Instrukcja HTML ma osobny licznik.
 
 | Obszar | Klucze do przeglądu | Zakres |
 | --- | ---: | --- |
-| Kampania i mapa BI | 287 | Opisy kampanii i frakcji, regiony i osady oraz zmienione opisy buntowników. |
-| Jednostki, budynki i postacie BI | 3581 | Nazwy i opisy jednostek i budynków, imiona, cechy oraz świta. |
-| Doradcy i zmiany w interfejsie BI | 739 | Porady i różnice w menu Steam i tabeli interfejsu kampanii. |
-| Bitwy historyczne i ich napisy BI | 36 | Opisy scenariuszy i napisy, w tym Badon Hill i Châlons. |
 | Kampania i mapa Alexander | 315 | Wybór kampanii, regiony i osady, buntownicy i wydarzenia. Potwierdzić użycie mapy battlefields. |
 | Bitwy i turnieje Alexander | 74 | Scenariusze jednoosobowe i wieloosobowe oraz turnieje Zeusa, Aresa i Królów. |
 | Jednostki, budynki i postacie Alexander | 332 | Nazwy i opisy jednostek i budynków, imiona, cechy i świta. |
@@ -461,13 +502,6 @@ Dodatki mają własne katalogi `Data/bi/data/text` i `Data/alexander/data/text`.
 | Barbarian Invasion | 17 128 | 12 485 | 4643 |
 | Alexander | 19 815 | 18 266 | 1549 |
 
-**Barbarian Invasion**
-
-- Kampania i mapa. Przejrzeć 35 wpisów opisów kampanii i frakcji, 189 nazw regionów i osad oraz różnice w opisach buntowników. Porównać teksty klasyczne z opracowanymi wariantami `Rome.BI_Override` dotyczącymi m.in. hord, lojalności i niepokojów religijnych.
-- Jednostki, budynki i postacie. Przejrzeć 571 nowych lub zmienionych wpisów jednostek, 1701 budynków, 546 imion, 440 wpisów cech i 323 świty. W tabeli budynków występują wpisy techniczne.
-- Doradcy, wydarzenia i interfejs. Przejrzeć 735 nowych lub zmienionych wpisów doradców, teksty o frakcjach BI we wspólnych tabelach wydarzeń i wyników oraz różnice w menu i kampanii. Sprawdzić działanie 104 opracowanych kwestii dyplomatycznych w paczce uruchamianej jako BI.
-- Bitwy i multimedia. Przejrzeć `battle_descriptions.txt` (6 wpisów, w tym Badon Hill i Châlons), `historic_battles_subtitles.txt` (31) oraz użycie wspólnych napisów, cytatów, pomocy i listy twórców.
-
 **Alexander**
 
 - Kampania i mapa. Przejrzeć 3 wyróżniające się wpisy kampanii Aleksandra, 63 nazwy w tabeli jego kampanii i 207 w tabeli `battlefields_regions_and_settlement_names.txt`. Potwierdzić użycie mapy `battlefields`. Przejrzeć zmienione opisy buntowników, wydarzenia i ustawienia kampanii.
@@ -477,4 +511,4 @@ Dodatki mają własne katalogi `Data/bi/data/text` i `Data/alexander/data/text`.
 
 </details>
 
-Dla obu dodatków trzeba sprawdzić wybór dodatku w launcherze, wybór kampanii, wpisy Feral bez jawnego oznaczenia dodatku i działanie nadpisań w osobnej paczce testowej. Obecna paczka w `Rome-PL/modinfo.json` deklaruje obsługę podstawowego Rome.
+Dla Alexander trzeba sprawdzić wybór dodatku w launcherze, wybór kampanii, wpisy Feral bez jawnego oznaczenia dodatku i działanie nadpisań w grze. Paczkę Barbarian Invasion buduje się poleceniem `node build-mod.cjs "<katalog Contents/Resources/Data z instalacji gry>" --bi`.

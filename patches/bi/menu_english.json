@@ -1,0 +1,21 @@
+{
+  "UI_MP_ONLINE": "BITWY W GAMERANGERZE",
+  "UI_ADVICE_MULTIPLAYER": "Wpisz nazwę gracza w polu tekstowym. Wybierz bitwy w GameRangerze, aby grać przez internet, albo bitwy LAN, aby grać w sieci lokalnej.",
+  "UI_NW_PLAYER_LEFT_CD_KEY_REUSED": [
+    "KOMUNIKAT SYSTEMOWY: Gracz został wylogowany, ponieważ ktoś użył tego samego klucza CD.",
+    "KOMUNIKAT SYSTEMOWY: Gracz został rozłączony. Utracił połączenie z GameSpy lub inny gracz zalogował się przy użyciu tego samego klucza CD."
+  ],
+  "UI_NW_HOST_LEFT_CD_KEY_REUSED": [
+    "KOMUNIKAT SYSTEMOWY: Gospodarz został wylogowany, ponieważ ktoś użył tego samego klucza CD. Rozgrywkę zakończono.",
+    "KOMUNIKAT SYSTEMOWY: Gospodarz został rozłączony, więc rozgrywkę zakończono. Utracił połączenie z GameSpy lub inny gracz zalogował się przy użyciu tego samego klucza CD."
+  ],
+  "UI_NW_LOGGED_OFF_AS_CDKEY_REUSED": "Rozłączono. Utracono połączenie z GameSpy lub inny gracz zalogował się przy użyciu tego samego klucza CD.",
+  "UI_NW_LOGGED_OFF_AS_DISCONNECTED": "Rozłączono. Utracono połączenie z GameSpy.",
+  "UI_NW_WARN_OF_SOFT_GS_DISCONNECTION": "UWAGA: Utracono połączenie z GameSpy. Rozgrywka będzie kontynuowana, ale jeśli jesteś gospodarzem, wynik tej bitwy nie zostanie zapisany.",
+  "UI_GAMESPY_HOSTING_PROBLEM": "GameSpy napotkał problem podczas tworzenia rozgrywki. Przyczyną może być zapora sieciowa. Wskazówki dotyczące konfiguracji znajdziesz w dokumentacji GameSpy.",
+  "UI_ADVICE_MULTIPLAYER_GAMERANGER": "Wpisz nazwę gracza w polu tekstowym. Wybierz bitwy w GameRangerze, aby grać przez internet, albo bitwy LAN, aby grać w sieci lokalnej.",
+  "UI_GAME_RANGER_LAUNCH_ERROR": "Podczas uruchamiania GameRangera wystąpił błąd.",
+  "UI_MP_HOST": "(GOSPODARZ)",
+  "UI_NEW_GAME_BARBI_CAMPAIGN_INFO": "ZAGRAJ W KAMPANIĘ BARBARIAN INVASION",
+  "UI_NEW_GAME_BARBI_CAMPAIGN": "KAMPANIA GŁÓWNA"
+}
