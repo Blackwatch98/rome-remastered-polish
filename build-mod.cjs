@@ -60,7 +60,8 @@ function buildBi(source) {
       ([, key, value]) => [key, value]),
   );
   const patchesByTable = new Map([["diplomacy.txt", translations]]);
-  for (const file of fs.readdirSync(patchDir).filter(name => name.endsWith(".json") && name !== "modinfo.json")) {
+  const nonTableFiles = new Set(["modinfo.json", "string_overrides.json"]);
+  for (const file of fs.readdirSync(patchDir).filter(name => name.endsWith(".json") && !nonTableFiles.has(name))) {
     patchesByTable.set(file.replace(/\.json$/, ".txt"), new Map(Object.entries(
       JSON.parse(fs.readFileSync(path.join(patchDir, file), "utf8")),
     )));
@@ -110,12 +111,19 @@ function buildBi(source) {
     fs.writeFileSync(path.join(textDir, file), "\ufeff" + table, "utf16le");
   }
   const buildings = patchesByTable.get("export_buildings.txt");
-  const biOverrides = overrides.replace(/^("Rome\.(?:BI_)?Override\.([^"\r\n]+)" = ").*(";)$/gm,
-    (line, prefix, key, suffix) => {
-      const value = buildings?.get(key);
+  const addonOverrides = new Map(Object.entries(
+    JSON.parse(fs.readFileSync(path.join(patchDir, "string_overrides.json"), "utf8")),
+  ));
+  const biOverrides = overrides.replace(/^("(Rome\.(?:BI_)?Override\.([^"\r\n]+))" = ").*(";)$/gm,
+    (line, prefix, fullKey, key, suffix) => {
+      const value = addonOverrides.get(fullKey) ?? buildings?.get(key);
       if (typeof value !== "string") return line;
+      addonOverrides.delete(fullKey);
       return prefix + value.replaceAll('"', '\\"').replace(/\r?\n/g, "\\n") + suffix;
     });
+  if (addonOverrides.size) {
+    throw new Error("Brak kluczy nadpisań BI w en.strings: " + [...addonOverrides.keys()].join(", "));
+  }
   fs.writeFileSync(path.join(overridesDir, "en.strings"), biOverrides);
   fs.copyFileSync(path.join(patchDir, "modinfo.json"), path.join(output, "modinfo.json"));
   return output;
