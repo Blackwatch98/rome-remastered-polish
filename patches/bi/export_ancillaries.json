@@ -357,5 +357,8 @@
   "charioteer_effects_desc": "+1 do wpływów, 5% zniżki na szkolenie oddziałów ze zwierzętami",
   "pet_lion_effects_desc": "+5% do nawracania na pogaństwo, -1 do niepokojów (poprawia porządek publiczny)",
   "pontifex_effects_desc": "+1 do wpływów, +1 do dowodzenia, +2 do ładu prawnego (poprawia porządek publiczny)",
-  "tribune_of_the_plebs_effects_desc": "+1 do wpływów, +2 do ładu prawnego (poprawia porządek publiczny)"
+  "tribune_of_the_plebs_effects_desc": "+1 do wpływów, +2 do ładu prawnego (poprawia porządek publiczny)",
+  "shipwright": "Szkutnik",
+  "shipwright_desc": "Ma niezwykły talent do dostrzegania kształtu przyszłego okrętu już w samym drewnie.",
+  "siege_engineer": "Inżynier oblężniczy"
 }

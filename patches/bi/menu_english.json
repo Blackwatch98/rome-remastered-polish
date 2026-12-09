@@ -14,5 +14,8 @@
   "UI_NW_WARN_OF_SOFT_GS_DISCONNECTION": "UWAGA: Utracono połączenie z GameSpy. Rozgrywka będzie kontynuowana, ale jeśli jesteś gospodarzem, wynik tej bitwy nie zostanie zapisany.",
   "UI_GAMESPY_HOSTING_PROBLEM": "GameSpy napotkał problem podczas tworzenia rozgrywki. Przyczyną może być zapora sieciowa. Wskazówki dotyczące konfiguracji znajdziesz w dokumentacji GameSpy.",
   "UI_ADVICE_MULTIPLAYER_GAMERANGER": "Wpisz nazwę gracza w polu tekstowym. Wybierz bitwy w GameRangerze, aby grać przez internet, albo bitwy LAN, aby grać w sieci lokalnej.",
-  "UI_GAME_RANGER_LAUNCH_ERROR": "Podczas uruchamiania GameRangera wystąpił błąd."
+  "UI_GAME_RANGER_LAUNCH_ERROR": "Podczas uruchamiania GameRangera wystąpił błąd.",
+  "UI_MP_HOST": "(GOSPODARZ)",
+  "UI_NEW_GAME_BARBI_CAMPAIGN_INFO": "ZAGRAJ W KAMPANIĘ BARBARIAN INVASION",
+  "UI_NEW_GAME_BARBI_CAMPAIGN": "KAMPANIA GŁÓWNA"
 }

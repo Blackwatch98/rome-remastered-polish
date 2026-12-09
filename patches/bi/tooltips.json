@@ -1,0 +1,6 @@
+{
+  "TMT_HORDE_OCCUPY_SETTLEMENT_TOOLTIP": "Zajmij osadę i okoliczny region, by zapewnić swojemu ludowi nową ojczyznę. Twoje hordy zostaną rozwiązane.{TMT_HORDE_SACK_SETTLEMENT_TOOLTIP}\t\tZabierz z osady wszystko, co się da, zburz jej budynki i ruszaj dalej w poszukiwaniu nowej ojczyzny dla swoich hord.",
+  "TMT_HORDE_SACK_SETTLEMENT_TOOLTIP": "Zabierz z osady wszystko, co się da. Siej zniszczenie i ruszaj dalej w poszukiwaniu nowej ojczyzny dla swoich hord.",
+  "TMT_CANNOT_FLEE_HORDE_PLAYER": "Ta armia nie może się wycofać z bitwy. Jeśli przegra, stracisz osadę, a twój lud będzie musiał znaleźć inną ojczyznę.",
+  "TMT_CANNOT_LEAD_NIGHT_BATTLE": "Dowódca nie może poprowadzić nocnego ataku w tej bitwie"
+}
