@@ -352,6 +352,7 @@ Szczegółowy wykaz pozostałych grup i źródeł znajduje się w sekcji [Stan p
 | Świta — uzupełnienie różnic względem podstawki | 44 klucze | Sprawdzono w grze | Uzupełniono pozostałe zmienione i nowe klucze świty. Uwzględniono m.in. dworzan, gwardzistę pałacowego i efekty kwatermistrza. |
 | Cechy postaci — uzupełnienie różnic względem podstawki | 170 kluczy | Sprawdzono w grze | Uzupełniono m.in. cechy kibiców wyścigów, komunikaty o utracie umiejętności agentów i opisy efektów właściwe dla BI. Zachowano 18 kluczy sześciu ukrytych cech technicznych. |
 | Porady — uzupełnienie różnic względem podstawki | 717 kluczy | Sprawdzono w grze | Uzupełniono porady o budowie, rekrutacji, bitwach, zarządzaniu kampanią i religii. Porady o budowie i rekrutacji wykorzystują polskie nazwy z tabel budynków i jednostek. |
+| Raporty Hunów i koczowników — uzupełnienie | 242 klucze | Sprawdzono w grze | Pozostałe teksty powiadomień z `event_strings.txt` dla tych dwóch kultur. Zachowano warianty powtórzonych kluczy i 32 wpisy techniczne w oryginale. Uzgodniono siedem nadpisań Remastered. |
 
 Klasyczna tabela `export_buildings.txt` dodatku obejmuje 1057 kluczy przeznaczonych dla gracza, występujących w 1245 miejscach. Cały ten zakres zweryfikowano w paczce, a każdą partię sprawdzono w grze. Zachowano pozostałe 1144 wystąpienia techniczne.
 
