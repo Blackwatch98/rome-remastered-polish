@@ -11,7 +11,7 @@
 
 Pokrycie liczy klucze, w tym warianty platformowe, nazwy własne i wpisy techniczne. Sekcje poniżej podają zakres testów poszczególnych grup. Grupy mogą się pokrywać, a liczniki instrukcji dotyczą stron HTML.
 
-Pliki źródłowe moda zawierają łącznie **27 593 kluczy**, liczonych osobno w obrębie każdego pliku. To 26 363 w `en.strings`, 190 w `shortcut.txt`, 795 w `export_units.txt`, 146 w `rebel_faction_descr.txt` i 99 w poprawkach do tabel budynków i świty w `patches/text`. Ta liczba obejmuje także rozpoczęte obszary i uwzględnia sytuacje, w których ten sam napis ma klucze w kilku plikach lub wariantach platformowych.
+Wspólne pliki źródłowe moda i poprawki podstawki zawierają łącznie **27 593 klucze**, liczone osobno w obrębie każdego pliku. To 26 363 w `en.strings`, 190 w `shortcut.txt`, 795 w `export_units.txt`, 146 w `rebel_faction_descr.txt` i 99 w poprawkach do tabel budynków i świty w `patches/text`. Osobne poprawki w `patches/bi` opisano w [sekcji Barbarian Invasion](#barbarian-invasion).
 
 ## Rome (gra podstawowa)
 
@@ -317,6 +317,8 @@ Szczegółowy wykaz pozostałych grup i źródeł znajduje się w sekcji [Stan p
 
 ## Barbarian Invasion
 
+Spolszczenie dodatku jest gotowe w osobnej paczce `Rome-BI-PL` i zostało sprawdzone w grze na Steam na Windowsie. [Budowanie paczki](README.md#budowanie-paczki-barbarian-invasion) i [aktualizacja moda](README.md#instalacja-gotowej-paczki).
+
 | Obszar | Opracowane | Sprawdzone w grze | Zakres |
 | --- | ---: | ---: | --- |
 | Dyplomacja Hunów | 51/51 (100%) | 51/51 (100%) | Klucze `DRT_HUN_*` z `diplomacy.txt` |
@@ -364,7 +366,7 @@ Klasyczna tabela `export_buildings.txt` dodatku obejmuje 1057 kluczy przeznaczon
 
 W tabelach `export_ancillaries.txt`, `export_vnvs.txt` i `export_advice.txt` opracowano wszystkie klucze, które w BI są nowe lub mają inną treść niż w podstawce. To odpowiednio 327 kluczy świty, 440 cech i 735 porad, w tym klucze techniczne zachowane w oryginale. Paczka BI ma też własne nadpisania Remastered dla porad i efektów, które różnią się od podstawki.
 
-Paczka `Rome-BI-PL` nakłada te tłumaczenia na pełne tabele dodatku i dołącza 102 kwestie klasycznej dyplomacji Hunów i nomadów. Skrypt wykorzystuje też istniejące tłumaczenia wspólne, gdy klucz i tekst źródłowy są zgodne z podstawką. Zawartość paczki sprawdzono na plikach Steam.
+Paczka `Rome-BI-PL` zawiera 28 tabel tekstowych, listę twórców, nadpisania Remastered i metadane moda. Zweryfikowano kolejność i kompletność kluczy wszystkich tabel względem plików Steam oraz zawartość wszystkich 31 plików w ZIP-ie. Tabele obejmują m.in. 102 klasyczne kwestie dyplomacji Hunów i nomadów. Skrypt wykorzystuje też istniejące tłumaczenia wspólne, gdy klucz i tekst źródłowy są zgodne z podstawką.
 
 Tytuł i opis nadejścia Hunów mają klucz `hun_hording` w osobnych tabelach. W `event_strings.txt` opracowano wszystkie 1179 kluczy z treścią dla gracza oraz zachowano 119 kluczy technicznych. Wpisy techniczne występujące obok właściwej treści pod tym samym kluczem również zachowano.
 
@@ -382,7 +384,7 @@ Liczniki poniżej obejmują wskazane pliki lub rodziny kluczy. Opracowane wpisy 
 | --- | ---: | ---: | --- |
 | Klasyczne ustawienia grafiki | 104/104 (100%) | 104/104 (100%) | Przeliczono klucze rodzin bezpośrednio w plikach Steam. Uzupełniono 71 brakujących etykiet i komunikatów rodzin UI_VIDEO, ST_VIDEO, ST_GFX i ST_SCREEN. Potwierdzono w grze całą partię uzupełnień. |
 | Menu gry wieloosobowej i komunikaty sieciowe | 324/324 (100%) | 324/324 (100%) | 272 unikalne klucze z rodzin menu Steam i Feral oraz 57 dodatkowych okien i podpowiedzi. Pięć oznaczeń, m.in. MB i nazwy gier, zachowano poza licznikiem tłumaczeń. |
-| Interfejs kampanii i dyplomacji — klasyczne tabele | 2588/3277 z nadpisaniem (79,0%) | 2194 wpisy w dotychczasowym zestawieniu testów | `strat.txt`, `expanded.txt` i `expanded_bi.txt`. Mianownik obejmuje również warianty Barbarian Invasion. Nowsze testy uzupełnień interfejsu zapisano osobno w sekcji Feral, ponieważ część sprawdzanych ekranów i kluczy się pokrywa. |
+| Interfejs kampanii i dyplomacji — klasyczne tabele | 2588/3277 z nadpisaniem (79,0%) w audycie podstawki | 2194 wpisy w zestawieniu testów podstawki | `strat.txt`, `expanded.txt` i `expanded_bi.txt`. Mianownik obejmuje również warianty Barbarian Invasion. Wyniki testów osobnej paczki BI podano w sekcji dodatku. |
 | Etykiety i komunikaty kampanii z expanded.txt | 567/567 (100%) | 567/567 (100%) | 546 etykiet i komunikatów dla 21 frakcji oraz 21 epilogów. |
 | Dodatkowe warianty etykiet podstawki z expanded_bi.txt | 209/209 (100%) | 209/209 (100%) | 188 alternatywnych kluczy dla armii, flot, agentów i osad oraz 21 nazw kupców. |
 | Interfejs bitwy | 440/440 (100%) | 440/440 (100%) | Klucze z battle.txt i building_battle.txt. Przypisane testy obejmują rozstawianie, rozkazy, posiłki, odwrót, zakończenie bitwy, stany oddziałów i zdolności specjalne oraz wcześniejsze wpisy kart i typów jednostek. Opracowano wszystkie 292 wpisy z battle.txt i 148 nazw z building_battle.txt, w tym cztery zatwierdzone w oryginale. |
@@ -420,7 +422,7 @@ W 43 angielskich plikach z `data/text` jest **23 895 kluczy**, liczonych osobno 
 | Menu, ustawienia i wspólne okna | 1432 | 20 | `menu_english_stm.txt` i `shared.txt`. W liczniku ujęto także nazwy zatwierdzone w oryginale i warianty obsługiwane przez klucze Feral. |
 | Interfejs kampanii i dyplomacji | 3277 | 689 | `strat.txt`, `expanded.txt` i `expanded_bi.txt`. W `expanded.txt` pokryto 567/567 kluczy. Z 689 kluczy bez bezpośredniego pokrycia 664 pochodzą z `expanded_bi.txt`, a 25 ze `strat.txt`. Tabele obejmują także teksty dodatku i alternatywne warianty etykiet. |
 | Interfejs bitwy | 440 | 5 | `battle.txt` i `building_battle.txt`. Cztery nazwy obiektów zatwierdzono w oryginale. `siege_engineer` ma oddzielne tłumaczenia w poprawkach do tabel budynków i świty. |
-| Podpowiedzi sterowania i interfejsu | 241 | 3 | `cursor_action_tooltips.txt` i `tooltips.txt`. Trzy klucze bez bezpośredniego pokrycia dotyczą hord Barbarian Invasion. |
+| Podpowiedzi sterowania i interfejsu | 241 | 3 | `cursor_action_tooltips.txt` i `tooltips.txt`. Trzy klucze spoza pokrycia podstawki dotyczą hord i mają tłumaczenia w paczce Barbarian Invasion. |
 | Wydarzenia kampanii | 1575 | 460 | `event_strings.txt`, `event_titles.txt`, `historic_events.txt` i `major_events.txt`. Tabele są współdzielone przez podstawowe Rome i dodatki. Zakres ich użycia w dodatkach opisano w kolejce poniżej. |
 | Cechy postaci | 1944 | 0 | `export_vnvs.txt`. Cechy kupców mają osobny licznik Remastered. |
 | Świta i przedmioty | 756 | 0 | `export_ancillaries.txt`. Szkutnik i inżynier oblężniczy mają oddzielne poprawki w `patches/text`, które skrypt nanosi na pełne tabele. |
