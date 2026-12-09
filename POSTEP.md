@@ -354,6 +354,7 @@ Szczegółowy wykaz pozostałych grup i źródeł znajduje się w sekcji [Stan p
 | Porady — uzupełnienie różnic względem podstawki | 717 kluczy | Sprawdzono w grze | Uzupełniono porady o budowie, rekrutacji, bitwach, zarządzaniu kampanią i religii. Porady o budowie i rekrutacji wykorzystują polskie nazwy z tabel budynków i jednostek. |
 | Raporty Hunów i koczowników — uzupełnienie | 242 klucze | Sprawdzono w grze | Pozostałe teksty powiadomień z `event_strings.txt` dla tych dwóch kultur. Zachowano warianty powtórzonych kluczy i 32 wpisy techniczne w oryginale. Uzgodniono siedem nadpisań Remastered. |
 | Menu wieloosobowe i etykieta handlu | 14 kluczy | Sprawdzono w grze | Różnice względem podstawki w `menu_english.txt`, `menu_english_stm.txt` i `strat.txt`. Zachowano osobne komunikaty GameSpy, GameRangera i wersji Steam. |
+| Raporty kampanii — komplet treści | 800 kluczy | Sprawdzono w grze | Uzupełniono pozostałe wpisy z `event_strings.txt`. Uwzględniono m.in. raporty o frakcjach, dyplomacji, agentach, osadach i klęskach oraz osobne warianty powtórzonych kluczy. |
 
 Klasyczna tabela `export_buildings.txt` dodatku obejmuje 1057 kluczy przeznaczonych dla gracza, występujących w 1245 miejscach. Cały ten zakres zweryfikowano w paczce, a każdą partię sprawdzono w grze. Zachowano pozostałe 1144 wystąpienia techniczne.
 
@@ -361,7 +362,7 @@ W tabelach `export_ancillaries.txt`, `export_vnvs.txt` i `export_advice.txt` opr
 
 Paczka `Rome-BI-PL` nakłada te tłumaczenia na pełne tabele dodatku i dołącza 102 kwestie klasycznej dyplomacji Hunów i nomadów. Skrypt wykorzystuje też istniejące tłumaczenia jednostek i buntowników, jeśli klucz i tekst źródłowy są zgodne z podstawką. Zawartość paczki sprawdzono na plikach Steam.
 
-Tytuł i opis nadejścia Hunów mają klucz `hun_hording` w osobnych tabelach. Uzupełniono też wszystkie pozostałe treści powiadomień z sufiksami `_body_hun` i `_body_nomad`. Dalsze grupy dla tego dodatku podano w [kolejce dla Barbarian Invasion i Alexander](#kolejka-dla-barbarian-invasion-i-alexander).
+Tytuł i opis nadejścia Hunów mają klucz `hun_hording` w osobnych tabelach. W `event_strings.txt` opracowano wszystkie 1179 kluczy z treścią dla gracza oraz zachowano 119 kluczy technicznych. Wpisy techniczne występujące obok właściwej treści pod tym samym kluczem również zachowano. Dalsze grupy dla tego dodatku podano w [kolejce dla Barbarian Invasion i Alexander](#kolejka-dla-barbarian-invasion-i-alexander).
 
 ## Stan prac i dalsza kolejka
 
@@ -503,7 +504,7 @@ Dodatki mają własne katalogi `Data/bi/data/text` i `Data/alexander/data/text`.
 
 - Kampania i mapa. Zakres opracowanych opisów kampanii, nazw mapy i ludów podano w sekcji [Barbarian Invasion](#barbarian-invasion). Pozostaje porównać teksty klasyczne z opracowanymi wariantami `Rome.BI_Override` dotyczącymi m.in. hord, lojalności i niepokojów religijnych.
 - Jednostki, budynki i postacie. Opracowany zakres jednostek, budynków, cech i świty podano w sekcji [Barbarian Invasion](#barbarian-invasion). Do przeglądu pozostają imiona oraz sposób wczytywania części tekstów wspólnych z podstawką.
-- Doradcy, wydarzenia i interfejs. Zakres nowych i zmienionych porad oraz menu podano w sekcji [Barbarian Invasion](#barbarian-invasion). Do przeglądu pozostają wspólne raporty innych kultur, teksty wyników i działanie nadpisań na ekranach kampanii.
+- Doradcy, wydarzenia i interfejs. Zakres porad, menu i raportów podano w sekcji [Barbarian Invasion](#barbarian-invasion). Do przeglądu pozostają teksty wyników i działanie nadpisań na ekranach kampanii.
 - Bitwy i multimedia. Do przeglądu pozostaje użycie wspólnych napisów, cytatów, pomocy i listy twórców. Tytuły, opisy i napisy właściwe dla bitew BI są wymienione w sekcji dodatku.
 
 **Alexander**

@@ -16,5 +16,8 @@
   "Rome.Override.player_faction_advanced_body_hun": "Wszyscy drżą przed nami z trwogi! Żaden lud od świtu po zmierzch nie dorównuje nam rozwojem!",
   "Rome.Override.player_faction_advanced_body_nomad": "Wszyscy drżą przed nami z podziwu! Żaden lud od świtu po zmierzch nie dorównuje nam rozwojem!",
   "Rome.Override.settlement_surrenders_own_body_nomad": "Czarny to dzień! Hańba, gdy choć jeden wojownik składa broń, a tu wszyscy ją odrzucili i wybrali służbę u najeźdźcy…",
-  "Rome.Override.small_army_disbands_body_hun": "Wrogowie uciekli i schowali się pod stepową trawą niczym robaki i króliki! Wiedzieli, że przy tak małej liczebności nam nie sprostają!"
+  "Rome.Override.small_army_disbands_body_hun": "Wrogowie uciekli i schowali się pod stepową trawą niczym robaki i króliki! Wiedzieli, że przy tak małej liczebności nam nie sprostają!",
+  "Rome.Override.settlements_affected": "Osady dotknięte klęską:",
+  "Rome.Override.characters_affected": "Poszkodowane postacie:",
+  "Rome.Override.war_declared_body_greek": "Wojna to szlachetne zajęcie dla odważnych. Wypada zacząć ją od uczciwego wypowiedzenia wojny, jak przystało na cywilizowanych ludzi!"
 }
