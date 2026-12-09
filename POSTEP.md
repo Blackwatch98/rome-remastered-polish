@@ -328,7 +328,7 @@ Szczegółowy wykaz pozostałych grup i źródeł znajduje się w sekcji [Stan p
 | Nazwy ludów i buntowników | 65/65 kluczy | Sprawdzono w grze | Osobna tabela dodatku obejmuje ludy lokalne, bandytów i piratów. Zachowano oryginalną nazwę Beronicensis. |
 | Nazwy na mapie — pierwsza partia | 62 wpisy | Sprawdzono opracowany zakres | Polskie odpowiedniki m.in. Konstantynopola, Italii, Kapadocji i Afryki. |
 | Nazwy na mapie — uzupełnienie | 49 wpisów | Sprawdzono w grze | Nazwy ziem plemiennych, obozów i osad, w tym Galia Belgijska, Dacja, Mediolan i Nowa Kartagina. Cztery nazwy ujednolicono również w nadpisaniach Remastered. Klasyczna tabela ma 189 kluczy. Dla 111 zapisano wartości w poprawce, a 78 zachowano w formie źródłowej. |
-| Samouczek i bitwy historyczne | 6 tytułów i opisów oraz 29 kwestii napisów | Sprawdzono | Samouczek bitwy, bitwa pod Badon i bitwa na Polach Katalaunijskich. |
+| Samouczek i bitwy historyczne | 6 tytułów i opisów oraz 29 kwestii napisów | Sprawdzono | Samouczek bitwy, bitwa pod Badon i bitwa na Polach Katalaunijskich. Dwa znaczniki otwierające pliki napisów są oznaczone jako nieużywane i zachowane w formie źródłowej. |
 | Nazwy jednostek i okrętów | 210/210 | Sprawdzono | Pełny zestaw nazw z `export_units.txt`. Zachowano 14 oryginalnych nazw i określeń, w tym łacińskie nazwy jednostek takie jak Limitanei, Comitatenses i Scholae Palatinae. |
 | Opisy jednostek — pierwsza partia | 70 krótkich i 23 pełne opisy | Sprawdzono opracowany zakres | Głównie Hunowie, Sarmaci i sąsiednie ludy. Uwzględniono m.in. warunki rozwiązania oddziałów hordy po zasiedleniu. |
 | Krótkie opisy jednostek — uzupełnienie | 210/210 łącznie | 118 nowych opisów sprawdzono w grze | Do 70 opisów z pierwszej partii i 22 przejętych z podstawki dołączono 118 brakujących opisów z `export_units.txt`. Pełny zestaw krótkich opisów zweryfikowano w paczce. |
@@ -353,12 +353,15 @@ Szczegółowy wykaz pozostałych grup i źródeł znajduje się w sekcji [Stan p
 | Cechy postaci — uzupełnienie różnic względem podstawki | 170 kluczy | Sprawdzono w grze | Uzupełniono m.in. cechy kibiców wyścigów, komunikaty o utracie umiejętności agentów i opisy efektów właściwe dla BI. Zachowano 18 kluczy sześciu ukrytych cech technicznych. |
 | Porady — uzupełnienie różnic względem podstawki | 717 kluczy | Sprawdzono w grze | Uzupełniono porady o budowie, rekrutacji, bitwach, zarządzaniu kampanią i religii. Porady o budowie i rekrutacji wykorzystują polskie nazwy z tabel budynków i jednostek. |
 | Raporty Hunów i koczowników — uzupełnienie | 242 klucze | Sprawdzono w grze | Pozostałe teksty powiadomień z `event_strings.txt` dla tych dwóch kultur. Zachowano warianty powtórzonych kluczy i 32 wpisy techniczne w oryginale. Uzgodniono siedem nadpisań Remastered. |
+| Menu wieloosobowe i etykieta handlu | 14 kluczy | Sprawdzono w grze | Różnice względem podstawki w `menu_english.txt`, `menu_english_stm.txt` i `strat.txt`. Zachowano osobne komunikaty GameSpy, GameRangera i wersji Steam. |
 
 Klasyczna tabela `export_buildings.txt` dodatku obejmuje 1057 kluczy przeznaczonych dla gracza, występujących w 1245 miejscach. Cały ten zakres zweryfikowano w paczce, a każdą partię sprawdzono w grze. Zachowano pozostałe 1144 wystąpienia techniczne.
 
+W tabelach `export_ancillaries.txt`, `export_vnvs.txt` i `export_advice.txt` opracowano wszystkie klucze, które w BI są nowe lub mają inną treść niż w podstawce. To odpowiednio 327 kluczy świty, 440 cech i 735 porad, w tym klucze techniczne zachowane w oryginale. Paczka BI ma też własne nadpisania Remastered dla porad i efektów, które różnią się od podstawki.
+
 Paczka `Rome-BI-PL` nakłada te tłumaczenia na pełne tabele dodatku i dołącza 102 kwestie klasycznej dyplomacji Hunów i nomadów. Skrypt wykorzystuje też istniejące tłumaczenia jednostek i buntowników, jeśli klucz i tekst źródłowy są zgodne z podstawką. Zawartość paczki sprawdzono na plikach Steam.
 
-Tytuł i opis nadejścia Hunów mają klucz `hun_hording` w osobnych tabelach. Do przeglądu pozostają m.in. pozostałe raporty Hunów i nomadów. Dalsze grupy dla tego dodatku podano w [kolejce dla Barbarian Invasion i Alexander](#kolejka-dla-barbarian-invasion-i-alexander).
+Tytuł i opis nadejścia Hunów mają klucz `hun_hording` w osobnych tabelach. Uzupełniono też wszystkie pozostałe treści powiadomień z sufiksami `_body_hun` i `_body_nomad`. Dalsze grupy dla tego dodatku podano w [kolejce dla Barbarian Invasion i Alexander](#kolejka-dla-barbarian-invasion-i-alexander).
 
 ## Stan prac i dalsza kolejka
 
@@ -499,9 +502,9 @@ Dodatki mają własne katalogi `Data/bi/data/text` i `Data/alexander/data/text`.
 **Barbarian Invasion**
 
 - Kampania i mapa. Zakres opracowanych opisów kampanii, nazw mapy i ludów podano w sekcji [Barbarian Invasion](#barbarian-invasion). Pozostaje porównać teksty klasyczne z opracowanymi wariantami `Rome.BI_Override` dotyczącymi m.in. hord, lojalności i niepokojów religijnych.
-- Jednostki, budynki i postacie. Opracowany zakres jednostek, budynków, cech i świty podano w sekcji [Barbarian Invasion](#barbarian-invasion). Do przeglądu pozostają imiona oraz dalsze cechy i pozycje świty.
-- Doradcy, wydarzenia i interfejs. Przejrzeć 735 nowych lub zmienionych wpisów doradców, teksty o frakcjach BI we wspólnych tabelach wydarzeń i wyników oraz różnice w menu i kampanii. Sprawdzić działanie 104 opracowanych kwestii dyplomatycznych w paczce uruchamianej jako BI.
-- Bitwy i multimedia. Przejrzeć `battle_descriptions.txt` (6 wpisów, w tym Badon Hill i Châlons), `historic_battles_subtitles.txt` (31) oraz użycie wspólnych napisów, cytatów, pomocy i listy twórców.
+- Jednostki, budynki i postacie. Opracowany zakres jednostek, budynków, cech i świty podano w sekcji [Barbarian Invasion](#barbarian-invasion). Do przeglądu pozostają imiona oraz sposób wczytywania części tekstów wspólnych z podstawką.
+- Doradcy, wydarzenia i interfejs. Zakres nowych i zmienionych porad oraz menu podano w sekcji [Barbarian Invasion](#barbarian-invasion). Do przeglądu pozostają wspólne raporty innych kultur, teksty wyników i działanie nadpisań na ekranach kampanii.
+- Bitwy i multimedia. Do przeglądu pozostaje użycie wspólnych napisów, cytatów, pomocy i listy twórców. Tytuły, opisy i napisy właściwe dla bitew BI są wymienione w sekcji dodatku.
 
 **Alexander**
 
